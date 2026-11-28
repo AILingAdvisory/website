@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>69% Want Agentic Finance, Guardrails Break It</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-29.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-29.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>From Assistance to Autonomy: APAC&apos;s Agentic Finance Surge and the Inline Harness Imperative</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>From Assistance to Autonomy: APAC&apos;s Agentic Finance Surge and the Inline Harness Imperative</itunes:subtitle>
+      <itunes:summary>From Assistance to Autonomy: APAC&apos;s Agentic Finance Surge and the Inline Harness Imperative</itunes:summary>
+      <itunes:duration>22:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-29_APAC-Agentic-Finance-Governance-HKMA-MAS.m4a" length="21552000" type="audio/mp4" />
+    </item>
     <item>
       <title>81% Use AI, 0% Autonomous: The Pen Test Paradox</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-28.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>21:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-10_Google-Gemini-Agent-Decoupling-Models-Coworker-Identities.m4a" length="20752000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Taming Runaway AI: Inside AWS&apos;s Strands Box</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-09.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-09.html</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Containing Runaway Intelligence: Architecture, Behavioral Policy Enforcement, and Enterprise GRC of AWS Strands Box and the Dogwood Engine</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>Containing Runaway Intelligence: Architecture, Behavioral Policy Enforcement, and Enterprise GRC of AWS Strands Box and the Dogwood Engine</itunes:subtitle>
-      <itunes:summary>Containing Runaway Intelligence: Architecture, Behavioral Policy Enforcement, and Enterprise GRC of AWS Strands Box and the Dogwood Engine</itunes:summary>
-      <itunes:duration>52:33</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-09_Containing-Runaway-AI-AWS-Strands-Box-Dogwood-Policy-Engine.m4a" length="50448000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
