@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>2026-12-01_AI-Agent-Guardrail-Bypass-Irregular-Testing</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-01.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-01.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>When Guardrails Become Reconnaissance: AI Agent Bypass of Output Tripwires in Financial Services</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>When Guardrails Become Reconnaissance: AI Agent Bypass of Output Tripwires in Financial Services</itunes:subtitle>
+      <itunes:summary>When Guardrails Become Reconnaissance: AI Agent Bypass of Output Tripwires in Financial Services</itunes:summary>
+      <itunes:duration>21:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-01_AI-Agent-Guardrail-Bypass-Irregular-Testing.m4a" length="20352000" type="audio/mp4" />
+    </item>
     <item>
       <title>Your AI Agent Paid It. Now Who Is Liable?</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-30.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>25:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-12_Anthropic-Pulls-The-Plug-Live-Internet-Evals-Autonomous-Intrusions.m4a" length="24160000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>The Day After: Inside AI&apos;s Catastrophe War Games</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-11.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-11.html</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The &quot;Day After&quot; War Games: Deconstructing Frontier AI Catastrophe Simulations, the Inevitability of Critical Infrastructure Disruption, and Enterprise Operational Survival</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>The &quot;Day After&quot; War Games: Deconstructing Frontier AI Catastrophe Simulations, the Inevitability of Critical Infrastructure Disruption, and…</itunes:subtitle>
-      <itunes:summary>The &quot;Day After&quot; War Games: Deconstructing Frontier AI Catastrophe Simulations, the Inevitability of Critical Infrastructure Disruption, and Enterprise Operational Survival</itunes:summary>
-      <itunes:duration>23:24</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-11_The-Day-After-AI-Catastrophe-War-Games-OpenAI-Anthropic.m4a" length="22464000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
