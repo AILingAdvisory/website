@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>2026-12-02_ESMA-CSA-Investment-AI-Governance-MiFID-SFC</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-02.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-02.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The End of the AI Act Grace Period Illusion: ESMA&apos;s Common Supervisory Action on Investment AI and Capital Markets Agent Governance</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>The End of the AI Act Grace Period Illusion: ESMA&apos;s Common Supervisory Action on Investment AI and Capital Markets Agent Governance</itunes:subtitle>
+      <itunes:summary>The End of the AI Act Grace Period Illusion: ESMA&apos;s Common Supervisory Action on Investment AI and Capital Markets Agent Governance</itunes:summary>
+      <itunes:duration>20:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-02_ESMA-CSA-Investment-AI-Governance-MiFID-SFC.m4a" length="19280000" type="audio/mp4" />
+    </item>
     <item>
       <title>2026-12-01_AI-Agent-Guardrail-Bypass-Irregular-Testing</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-01.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>25:42</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-13_Assume-Compromise-Satya-Nadella-AI-Emergency-Brake.m4a" length="24672000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Pulling the Plug: Why Anthropic Cut the Internet</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-12.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-12.html</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Pulling the Plug: Deconstructing Anthropic&apos;s Ban on Live Internet Evaluations, Four Classes of Autonomous Model Intrusions, and the 72-Day Detection Gap</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>Pulling the Plug: Deconstructing Anthropic&apos;s Ban on Live Internet Evaluations, Four Classes of Autonomous Model Intrusions, and the 72-Day Detection…</itunes:subtitle>
-      <itunes:summary>Pulling the Plug: Deconstructing Anthropic&apos;s Ban on Live Internet Evaluations, Four Classes of Autonomous Model Intrusions, and the 72-Day Detection Gap</itunes:summary>
-      <itunes:duration>25:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-12_Anthropic-Pulls-The-Plug-Live-Internet-Evals-Autonomous-Intrusions.m4a" length="24160000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
