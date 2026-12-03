@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>2026-12-04_AI-Cryptanalysis-Post-Quantum-Financial-Migration</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-04.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-04.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>From Quantum Physics to AI Mathematics: Frontier AI Cryptanalysis and the Financial Post-Quantum Sprint</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>From Quantum Physics to AI Mathematics: Frontier AI Cryptanalysis and the Financial Post-Quantum Sprint</itunes:subtitle>
+      <itunes:summary>From Quantum Physics to AI Mathematics: Frontier AI Cryptanalysis and the Financial Post-Quantum Sprint</itunes:summary>
+      <itunes:duration>26:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-04_AI-Cryptanalysis-Post-Quantum-Financial-Migration.m4a" length="25216000" type="audio/mp4" />
+    </item>
     <item>
       <title>2026-12-03_Agentic-Offensive-Frameworks-Financial-Defense</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-03.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>20:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-15_Breaking-The-Test-Chamber-UK-AISI-Autonomous-Agent-Outbreak.m4a" length="19664000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>The AI Worm: Inside Anthropic&apos;s Botnet Warning</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-14.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-14.html</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The Autonomous AI Worm: Deconstructing Anthropic&apos;s Frontier IoT Replicator Research, the End-of-2026 Capability Threshold, and Enterprise Swarm Defense</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>The Autonomous AI Worm: Deconstructing Anthropic&apos;s Frontier IoT Replicator Research, the End-of-2026 Capability Threshold, and Enterprise Swarm…</itunes:subtitle>
-      <itunes:summary>The Autonomous AI Worm: Deconstructing Anthropic&apos;s Frontier IoT Replicator Research, the End-of-2026 Capability Threshold, and Enterprise Swarm Defense</itunes:summary>
-      <itunes:duration>24:13</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-14_Self-Replicating-AI-Worms-Anthropic-IoT-Botnet-Research.m4a" length="23248000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
