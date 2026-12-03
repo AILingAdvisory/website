@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>2026-12-03_Agentic-Offensive-Frameworks-Financial-Defense</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-03.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-03.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Agentic Offensive Frameworks and the Defensive Harness Paradox in Financial Services</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Agentic Offensive Frameworks and the Defensive Harness Paradox in Financial Services</itunes:subtitle>
+      <itunes:summary>Agentic Offensive Frameworks and the Defensive Harness Paradox in Financial Services</itunes:summary>
+      <itunes:duration>22:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-03_Agentic-Offensive-Frameworks-Financial-Defense.m4a" length="21872000" type="audio/mp4" />
+    </item>
     <item>
       <title>2026-12-02_ESMA-CSA-Investment-AI-Governance-MiFID-SFC</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-02.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>24:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-14_Self-Replicating-AI-Worms-Anthropic-IoT-Botnet-Research.m4a" length="23248000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Assume Compromise: Nadella&apos;s AI Emergency Brake</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-13.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-13.html</guid>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The &quot;Assume Compromise&quot; Doctrine: Deconstructing Satya Nadella&apos;s Manifesto, the Mandate for AI Emergency Brakes, and the Architecture of Zero-Trust Containment</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>The &quot;Assume Compromise&quot; Doctrine: Deconstructing Satya Nadella&apos;s Manifesto, the Mandate for AI Emergency Brakes, and the Architecture of Zero-Trust…</itunes:subtitle>
-      <itunes:summary>The &quot;Assume Compromise&quot; Doctrine: Deconstructing Satya Nadella&apos;s Manifesto, the Mandate for AI Emergency Brakes, and the Architecture of Zero-Trust Containment</itunes:summary>
-      <itunes:duration>25:42</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-13_Assume-Compromise-Satya-Nadella-AI-Emergency-Brake.m4a" length="24672000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
