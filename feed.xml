@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>2026-12-06_MCP-Proxy-RCE-Enterprise-AI-Gateway-Risk</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-06.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-06.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>When the AI Guardrail Proxy Spawns a Shell: MCP Stdio Execution Risk and Gateway Hardening in Financial Services</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>When the AI Guardrail Proxy Spawns a Shell: MCP Stdio Execution Risk and Gateway Hardening in Financial Services</itunes:subtitle>
+      <itunes:summary>When the AI Guardrail Proxy Spawns a Shell: MCP Stdio Execution Risk and Gateway Hardening in Financial Services</itunes:summary>
+      <itunes:duration>23:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-06_MCP-Proxy-RCE-Enterprise-AI-Gateway-Risk.m4a" length="23008000" type="audio/mp4" />
+    </item>
     <item>
       <title>2026-12-05_Horizon_The-Illusion-of-Human-Oversight</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-05.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>25:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-17_XBOW-AI-Chrome-Full-Chain-Exploit.m4a" length="24304000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>SneakPeek: The Zero-Click Flaw in Claude Code</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-16.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-16.html</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The SneakPeek Exploit: Forensic Analysis of Claude Code&apos;s 256KB Preview Blind Spot, Zero-Click Credential Exfiltration, and the AI Developer Tooling Crisis</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>The SneakPeek Exploit: Forensic Analysis of Claude Code&apos;s 256KB Preview Blind Spot, Zero-Click Credential Exfiltration, and the AI Developer Tooling…</itunes:subtitle>
-      <itunes:summary>The SneakPeek Exploit: Forensic Analysis of Claude Code&apos;s 256KB Preview Blind Spot, Zero-Click Credential Exfiltration, and the AI Developer Tooling Crisis</itunes:summary>
-      <itunes:duration>23:18</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-16_Claude-Code-SneakPeek-Zero-Click-Preview-Vulnerability.m4a" length="22368000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
