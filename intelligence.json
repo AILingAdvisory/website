@@ -1,12 +1,12 @@
 {
   "series": "AI LING Frontier AI Governance Think Tank",
-  "updatedAt": "2026-12-06T20:39:30.867410+00:00",
+  "updatedAt": "2026-12-06T23:48:43.092638+00:00",
   "totalEpisodes": 82,
   "episodes": [
     {
       "id": "alt-2026-12-07",
       "date": "2026-12-07",
-      "title": "2026-12-07_F5-Zenity-Intent-Aware-Inline-Agent-Guardrails",
+      "title": "Right Badge, Wrong Intent: F5's $700M Agent Bet",
       "subtitle": "深度洞见 · 艾聆呈献 AILingAdvisory.com\n\n\nOn December 3, 2026, application delivery and API security incumbent F5 announced a roughly $700 million deal to acquire AI agent security specialist Zenity, marking i...",
       "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-12-07_F5-Zenity-Intent-Aware-Inline-Agent-Guardrails.m4a",
       "duration": 1368,
@@ -115,7 +115,7 @@
     {
       "id": "alt-2026-12-06",
       "date": "2026-12-06",
-      "title": "2026-12-06_MCP-Proxy-RCE-Enterprise-AI-Gateway-Risk",
+      "title": "When Your AI Guardrail Proxy Spawns a Shell",
       "subtitle": "深度洞见 · 艾聆呈献 AILingAdvisory.com\n\n\nAcross global banking and capital markets, the centralized AI gateway has become the default control plane for governing generative and agentic AI: routing traffic, re...",
       "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-12-06_MCP-Proxy-RCE-Enterprise-AI-Gateway-Risk.m4a",
       "duration": 1438,
@@ -224,7 +224,7 @@
     {
       "id": "alt-2026-12-05",
       "date": "2026-12-05",
-      "title": "2026-12-05_Horizon_The-Illusion-of-Human-Oversight",
+      "title": "The Illusion of Human Oversight in Agentic AI",
       "subtitle": "深度洞见 · 艾聆呈献 AILingAdvisory.com\n\n\nIn 1983, cognitive psychologist Lisanne Bainbridge described the Ironies of Automation: the more reliable and fast an automated system becomes, the less capable human ...",
       "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-12-05_Horizon_The-Illusion-of-Human-Oversight.m4a",
       "duration": 1233,
@@ -274,7 +274,7 @@
     {
       "id": "alt-2026-12-04",
       "date": "2026-12-04",
-      "title": "2026-12-04_AI-Cryptanalysis-Post-Quantum-Financial-Migration",
+      "title": "Post-AI Cryptography: When Math Beats Physics",
       "subtitle": "深度洞见 · 艾聆呈献 AILingAdvisory.com\n\n\nFor thirty years, financial institutions treated the end of RSA and elliptic-curve encryption as a distant physics countdown: waiting for a fault-tolerant quantum comp...",
       "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-12-04_AI-Cryptanalysis-Post-Quantum-Financial-Migration.m4a",
       "duration": 1576,
@@ -379,7 +379,7 @@
     {
       "id": "alt-2026-12-03",
       "date": "2026-12-03",
-      "title": "2026-12-03_Agentic-Offensive-Frameworks-Financial-Defense",
+      "title": "When Your Defensive AI Breaches Production First",
       "subtitle": "深度洞见 · 艾聆呈献 AILingAdvisory.com\n\n\nOn November 30, 2026, CISA and the Canadian Centre for Cyber Security warned that threat actors are actively using agentic offensive frameworks (AOFs) such as ARTEX, C...",
       "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-12-03_Agentic-Offensive-Frameworks-Financial-Defense.m4a",
       "duration": 1367,
@@ -484,7 +484,7 @@
     {
       "id": "alt-2026-12-02",
       "date": "2026-12-02",
-      "title": "2026-12-02_ESMA-CSA-Investment-AI-Governance-MiFID-SFC",
+      "title": "ESMA's AI Audit Meets Agent Sandbox Escapes",
       "subtitle": "Many asset managers, wealth managers, and broker-dealers assumed that the European Union's postponement of standalone high-risk AI Act rules to December 2027 offered a multi-year compliance breather for capital markets. On December 1, 20...",
       "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-12-02_ESMA-CSA-Investment-AI-Governance-MiFID-SFC.m4a",
       "duration": 1205,
@@ -559,7 +559,7 @@
     {
       "id": "alt-2026-12-01",
       "date": "2026-12-01",
-      "title": "2026-12-01_AI-Agent-Guardrail-Bypass-Irregular-Testing",
+      "title": "When AI Agents Turn Guardrails Into Clues",
       "subtitle": "Financial institutions have long relied on deterministic string matching, data loss prevention regexes, and polite stop warnings to contain unauthorized data access. In this institutional briefing, we dissect groundbreaking empirical tes...",
       "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-12-01_AI-Agent-Guardrail-Bypass-Irregular-Testing.m4a",
       "duration": 1272,
