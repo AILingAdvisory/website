@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>2026-12-07_F5-Zenity-Intent-Aware-Inline-Agent-Guardrails</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-07.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-07.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Right Badge, Wrong Intent: F5&apos;s $700 Million Zenity Acquisition and the Consolidation of Inline Agentic Guardrails</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Right Badge, Wrong Intent: F5&apos;s $700 Million Zenity Acquisition and the Consolidation of Inline Agentic Guardrails</itunes:subtitle>
+      <itunes:summary>Right Badge, Wrong Intent: F5&apos;s $700 Million Zenity Acquisition and the Consolidation of Inline Agentic Guardrails</itunes:summary>
+      <itunes:duration>22:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-07_F5-Zenity-Intent-Aware-Inline-Agent-Guardrails.m4a" length="21888000" type="audio/mp4" />
+    </item>
     <item>
       <title>2026-12-06_MCP-Proxy-RCE-Enterprise-AI-Gateway-Risk</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-06.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>22:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-18_Anthropic-Self-Replicating-AI-IoT-Worms.m4a" length="22064000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>The Six-Day Zero-Day: How AI Hacked Chrome</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-17.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-17.html</guid>
-      <pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The Six-Day Zero-Day: Forensic Analysis of XBOW&apos;s AI-Synthesized Chrome Full-Chain Exploit, Frontier Reasoning Capabilities, and the Collapse of Defensive Asymmetry</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>The Six-Day Zero-Day: Forensic Analysis of XBOW&apos;s AI-Synthesized Chrome Full-Chain Exploit, Frontier Reasoning Capabilities, and the Collapse of…</itunes:subtitle>
-      <itunes:summary>The Six-Day Zero-Day: Forensic Analysis of XBOW&apos;s AI-Synthesized Chrome Full-Chain Exploit, Frontier Reasoning Capabilities, and the Collapse of Defensive Asymmetry</itunes:summary>
-      <itunes:duration>25:19</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-17_XBOW-AI-Chrome-Full-Chain-Exploit.m4a" length="24304000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
