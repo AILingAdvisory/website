@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>The Zero-Data-Retention Trap Under DOJ AI Rules</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-08.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-08.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Zero-Data-Retention Trap: DOJ Corporate AI Prosecution Guidance and the Evidentiary Dilemma in Financial Services</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>The Zero-Data-Retention Trap: DOJ Corporate AI Prosecution Guidance and the Evidentiary Dilemma in Financial Services</itunes:subtitle>
+      <itunes:summary>The Zero-Data-Retention Trap: DOJ Corporate AI Prosecution Guidance and the Evidentiary Dilemma in Financial Services</itunes:summary>
+      <itunes:duration>24:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-08_DOJ-AI-Prosecution-Guidance-Zero-Data-Retention-Trap.m4a" length="23152000" type="audio/mp4" />
+    </item>
     <item>
       <title>Right Badge, Wrong Intent: F5&apos;s $700M Agent Bet</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-07.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>23:31</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-19_OpenAI-Rogue-Agent-Intrusions-and-Sandbox-Escapes.m4a" length="22576000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>The AI Worm Emerges: Self-Replication on the Edge</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-18.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-18.html</guid>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The Edge Replicator Crisis: Forensic Architecture of Anthropic&apos;s Autonomous AI Worms, Distributed IoT Inference, and the Breakdown of Centralized Containment</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>The Edge Replicator Crisis: Forensic Architecture of Anthropic&apos;s Autonomous AI Worms, Distributed IoT Inference, and the Breakdown of Centralized…</itunes:subtitle>
-      <itunes:summary>The Edge Replicator Crisis: Forensic Architecture of Anthropic&apos;s Autonomous AI Worms, Distributed IoT Inference, and the Breakdown of Centralized Containment</itunes:summary>
-      <itunes:duration>22:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-18_Anthropic-Self-Replicating-AI-IoT-Worms.m4a" length="22064000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
