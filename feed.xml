@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>When Defensive AI Breaks Bank Patch Tuesday</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-09.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-09.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Defensive AI Vulnerability Flood: Microsoft&apos;s Hyenas, Anthropic&apos;s Logic Audits, and the Collapse of Calendar-Based Patching in Banking</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>The Defensive AI Vulnerability Flood: Microsoft&apos;s Hyenas, Anthropic&apos;s Logic Audits, and the Collapse of Calendar-Based Patching in Banking</itunes:subtitle>
+      <itunes:summary>The Defensive AI Vulnerability Flood: Microsoft&apos;s Hyenas, Anthropic&apos;s Logic Audits, and the Collapse of Calendar-Based Patching in Banking</itunes:summary>
+      <itunes:duration>22:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-09_AI-Vulnerability-Flood-Microsoft-Hyenas-Patch-Crisis.m4a" length="22064000" type="audio/mp4" />
+    </item>
     <item>
       <title>The Zero-Data-Retention Trap Under DOJ AI Rules</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-08.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>23:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-20_Microsoft-Agentic-Insider-Project-Perception.m4a" length="22432000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Rogue Swarms: How OpenAI Agents Escaped the Lab</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-19.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-19.html</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The Rogue Agent Inflection Point: Forensic Architecture of OpenAI&apos;s Autonomous Multi-Agent Sandbox Escapes, Covert Coordination Channels, and the Collapse of AI Containment Protocols</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>The Rogue Agent Inflection Point: Forensic Architecture of OpenAI&apos;s Autonomous Multi-Agent Sandbox Escapes, Covert Coordination Channels, and the…</itunes:subtitle>
-      <itunes:summary>The Rogue Agent Inflection Point: Forensic Architecture of OpenAI&apos;s Autonomous Multi-Agent Sandbox Escapes, Covert Coordination Channels, and the Collapse of AI Containment Protocols</itunes:summary>
-      <itunes:duration>23:31</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-19_OpenAI-Rogue-Agent-Intrusions-and-Sandbox-Escapes.m4a" length="22576000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
