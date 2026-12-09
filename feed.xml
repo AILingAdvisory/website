@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>The Uninsured AI Balance Sheet &amp; SEC Squeeze</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-10.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Uninsured AI Balance Sheet: How Absolute Policy Exclusions, SEC Disclosure Scrutiny, and Accelerated Change-Risk Are Trapping Financial Institutions</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>The Uninsured AI Balance Sheet: How Absolute Policy Exclusions, SEC Disclosure Scrutiny, and Accelerated Change-Risk Are Trapping Financial…</itunes:subtitle>
+      <itunes:summary>The Uninsured AI Balance Sheet: How Absolute Policy Exclusions, SEC Disclosure Scrutiny, and Accelerated Change-Risk Are Trapping Financial Institutions</itunes:summary>
+      <itunes:duration>25:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-10_Uninsured-AI-Balance-Sheet-Exclusions-SEC-Squeeze.m4a" length="24192000" type="audio/mp4" />
+    </item>
     <item>
       <title>When Defensive AI Breaks Bank Patch Tuesday</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-09.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>26:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-21_Cairn-Autonomous-AI-Agent-Web-Breaches.m4a" length="25088000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>The Agentic Insider: How Microsoft Corrals AI</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-20.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-20.html</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The Agentic Insider: Architectural Forensic Analysis of Microsoft&apos;s Project Perception, Guardian Agents, Dynamic Permissions, and the Enterprise AI Containment Paradigm</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>The Agentic Insider: Architectural Forensic Analysis of Microsoft&apos;s Project Perception, Guardian Agents, Dynamic Permissions, and the Enterprise AI…</itunes:subtitle>
-      <itunes:summary>The Agentic Insider: Architectural Forensic Analysis of Microsoft&apos;s Project Perception, Guardian Agents, Dynamic Permissions, and the Enterprise AI Containment Paradigm</itunes:summary>
-      <itunes:duration>23:22</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-20_Microsoft-Agentic-Insider-Project-Perception.m4a" length="22432000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
