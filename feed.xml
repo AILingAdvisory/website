@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>The EU AI Act Delay Illusion &amp; NIST RMF 2.0</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-11.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The EU AI Act Delay Illusion: Why Article 50 Enforcement, Unsoftened Article 12 Logging, and NIST RMF 2.0 Eliminate the 2027 Compliance Cushion</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>The EU AI Act Delay Illusion: Why Article 50 Enforcement, Unsoftened Article 12 Logging, and NIST RMF 2.0 Eliminate the 2027 Compliance Cushion</itunes:subtitle>
+      <itunes:summary>The EU AI Act Delay Illusion: Why Article 50 Enforcement, Unsoftened Article 12 Logging, and NIST RMF 2.0 Eliminate the 2027 Compliance Cushion</itunes:summary>
+      <itunes:duration>22:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-11_EU-AI-Act-Delay-Illusion-Article-12-Logging-NIST-RMF-2.m4a" length="22016000" type="audio/mp4" />
+    </item>
     <item>
       <title>The Uninsured AI Balance Sheet &amp; SEC Squeeze</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-10.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>26:04</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-22_PHP2Shell-AI-Discovered-Infrastructure-Crisis.m4a" length="25024000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>The $50 Hack: AI Swarms Breach 100 Companies</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-21.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-21.html</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The Industrialization of Autonomous Cyber Offense: Forensic Architecture of the Cairn AI Agent Campaign, the $50-per-Breach Metric, and Enterprise Web Fleet Vulnerability</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>The Industrialization of Autonomous Cyber Offense: Forensic Architecture of the Cairn AI Agent Campaign, the $50-per-Breach Metric, and Enterprise…</itunes:subtitle>
-      <itunes:summary>The Industrialization of Autonomous Cyber Offense: Forensic Architecture of the Cairn AI Agent Campaign, the $50-per-Breach Metric, and Enterprise Web Fleet Vulnerability</itunes:summary>
-      <itunes:duration>26:08</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-21_Cairn-Autonomous-AI-Agent-Web-Breaches.m4a" length="25088000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
