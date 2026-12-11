@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>When Glenn Retires: AI &amp; The Craft Atrophy Cliff</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-12.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-12.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>When Glenn Retires: The Hollowing of Institutional Judgment, Professional Craft Atrophy, and the Future of Financial Accountability</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>When Glenn Retires: The Hollowing of Institutional Judgment, Professional Craft Atrophy, and the Future of Financial Accountability</itunes:subtitle>
+      <itunes:summary>When Glenn Retires: The Hollowing of Institutional Judgment, Professional Craft Atrophy, and the Future of Financial Accountability</itunes:summary>
+      <itunes:duration>23:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-12_Horizon_When-Glenn-Retires-Institutional-Judgment-Atrophy.m4a" length="22336000" type="audio/mp4" />
+    </item>
     <item>
       <title>The EU AI Act Delay Illusion &amp; NIST RMF 2.0</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-11.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>22:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-23_CrowdStrike-NVIDIA-Silicon-AI-Agent-Security.m4a" length="21472000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>PHP2Shell: The Day AI Exposed 70% of the Web</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-22.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-22.html</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The PHP2Shell Crisis: Architectural Forensic Analysis of AI-Discovered Memory Corruption in Core PHP, OpenAI&apos;s &apos;Patch the Planet&apos; Initiative, and the Securing of 70% of the Web</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>The PHP2Shell Crisis: Architectural Forensic Analysis of AI-Discovered Memory Corruption in Core PHP, OpenAI&apos;s &apos;Patch the Planet&apos; Initiative, and…</itunes:subtitle>
-      <itunes:summary>The PHP2Shell Crisis: Architectural Forensic Analysis of AI-Discovered Memory Corruption in Core PHP, OpenAI&apos;s &apos;Patch the Planet&apos; Initiative, and the Securing of 70% of the Web</itunes:summary>
-      <itunes:duration>26:04</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-22_PHP2Shell-AI-Discovered-Infrastructure-Crisis.m4a" length="25024000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
