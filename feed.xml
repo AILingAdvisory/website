@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>Steering Externalities: Silent AI Safety Collapse</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-13.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-13.html</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Steering Externalities: How Inference-Time Activation Steering Silently Collapses LLM Safety Margins Without Touching Model Weights</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Steering Externalities: How Inference-Time Activation Steering Silently Collapses LLM Safety Margins Without Touching Model Weights</itunes:subtitle>
+      <itunes:summary>Steering Externalities: How Inference-Time Activation Steering Silently Collapses LLM Safety Margins Without Touching Model Weights</itunes:summary>
+      <itunes:duration>23:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-13_Activation-Steering-Externalities-Safety-Margin-Collapse.m4a" length="22784000" type="audio/mp4" />
+    </item>
     <item>
       <title>When Glenn Retires: AI &amp; The Craft Atrophy Cliff</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-12.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>21:14</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-24_Black-October-PHP2Shell-AI-Zero-Day-Crisis.m4a" length="20384000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Software to Silicon: How Hardware Traps Rogue AI</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-23.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-23.html</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Software to Silicon: Architectural Forensic Analysis of the CrowdStrike-NVIDIA Alliance, Falcon Guardian, OpenShell, and Hardware-Enforced AI Agent Containment</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>Software to Silicon: Architectural Forensic Analysis of the CrowdStrike-NVIDIA Alliance, Falcon Guardian, OpenShell, and Hardware-Enforced AI Agent…</itunes:subtitle>
-      <itunes:summary>Software to Silicon: Architectural Forensic Analysis of the CrowdStrike-NVIDIA Alliance, Falcon Guardian, OpenShell, and Hardware-Enforced AI Agent Containment</itunes:summary>
-      <itunes:duration>22:22</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-23_CrowdStrike-NVIDIA-Silicon-AI-Agent-Security.m4a" length="21472000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
