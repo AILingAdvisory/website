@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>The One-Hour Agent Revocation Gap &amp; $10M+ Losses</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-14.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-14.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The One-Hour Revocation Gap: Why Machine-Identity Latency and Agent Sprawl Are Driving $10 Million-Plus Financial Losses</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>The One-Hour Revocation Gap: Why Machine-Identity Latency and Agent Sprawl Are Driving $10 Million-Plus Financial Losses</itunes:subtitle>
+      <itunes:summary>The One-Hour Revocation Gap: Why Machine-Identity Latency and Agent Sprawl Are Driving $10 Million-Plus Financial Losses</itunes:summary>
+      <itunes:duration>23:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-14_AI-Agent-Identity-Revocation-Gap-10M-Compound-Loss.m4a" length="22848000" type="audio/mp4" />
+    </item>
     <item>
       <title>Steering Externalities: Silent AI Safety Collapse</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-13.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>26:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-25_Anthropic-Sandbox-Runtime-OS-AI-Agent-Containment.m4a" length="24960000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Black October: When Frontier AI Broke the Web</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-24.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-24.html</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Autonomous Frontier AI Unearths 22-Year Core Zero-Days, Triggering Global Web Panic and the &quot;Vulnpocalypse&quot; Defense Shift</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>Autonomous Frontier AI Unearths 22-Year Core Zero-Days, Triggering Global Web Panic and the &quot;Vulnpocalypse&quot; Defense Shift</itunes:subtitle>
-      <itunes:summary>Autonomous Frontier AI Unearths 22-Year Core Zero-Days, Triggering Global Web Panic and the &quot;Vulnpocalypse&quot; Defense Shift</itunes:summary>
-      <itunes:duration>21:14</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-24_Black-October-PHP2Shell-AI-Zero-Day-Crisis.m4a" length="20384000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
