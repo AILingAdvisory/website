@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vite CVE-2026-140097: Stealing AI Coding Logins | AI LING Think Tank</title>
+    <meta name="description" content="The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points">
+    <meta name="keywords" content="Agentic Security, SOC Automation, Sandbox Escapes, Financial AI Compliance, Model Risk Management Hong Kong, SFC GenAI, HKMA B1/15C ART Framework, AI LING ADVISORY">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html">
+    <link rel="alternate" type="application/rss+xml" title="AI LING Think Tank &amp; Executive Audio Briefings" href="https://www.ailingadvisory.com/feed.xml">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html">
+    <meta property="og:title" content="Vite CVE-2026-140097: Stealing AI Coding Logins | AI LING Think Tank">
+    <meta property="og:description" content="The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points">
+    <meta property="og:image" content="https://www.ailingadvisory.com/images/og-preview.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="article:published_time" content="2026-12-15">
+    <meta property="article:author" content="AI LING ADVISORY LIMITED">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html">
+    <meta name="twitter:title" content="Vite CVE-2026-140097: Stealing AI Coding Logins | AI LING Think Tank">
+    <meta name="twitter:description" content="The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points">
+    <meta name="twitter:image" content="https://www.ailingadvisory.com/images/og-preview.png">
+
+    <!-- JSON-LD Structured Data for Search Engines & LLMs -->
+    <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Vite CVE-2026-140097: Stealing AI Coding Logins",
+      "description": "The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points",
+      "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "author": {
+        "@type": "Organization",
+        "name": "AI LING ADVISORY LIMITED",
+        "url": "https://www.ailingadvisory.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "AI LING ADVISORY LIMITED",
+        "url": "https://www.ailingadvisory.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.ailingadvisory.com/images/og-preview.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Securities and Futures Commission",
+          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
+        },
+        {
+          "@type": "Thing",
+          "name": "Hong Kong Monetary Authority",
+          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
+        },
+        {
+          "@type": "Thing",
+          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
+          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+        }
+      ],
+      "keywords": "Agentic Security, SOC Automation, Sandbox Escapes",
+      "wordCount": 5124,
+      "audio": {
+        "@type": "AudioObject",
+        "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-15_AI-Coding-CLI-Credential-Harvesting-Vite-CVE-2026-140097.m4a",
+        "duration": "24:19",
+        "name": "Vite CVE-2026-140097: Stealing AI Coding Logins (Executive Audio Briefing)"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the key compliance requirements regarding Executive Overview?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points AI LING ADVISORY | Financial Services AI Governance, Risk & Compliance Research"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the key compliance requirements regarding Executive Summary and Core Thesis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An active in-the-wild exploitation campaign disclosed between December 13 and 15, 2026, has exposed an unmanaged Tier-1 attack surface embedded deep within financial engineering operations: privileged artificial intelligence coding command-line interface (CLI) credentials deposited directly into local developer home directories."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the key compliance requirements regarding Evidence and Ecosystem Context: Why AI Coding CLIs Changed the Economics of Dev-Server Compromise?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "To understand why this vulnerability triggered emergency intervention from CISA and financial regulators, risk committees must evaluate how the explosive adoption of autonomous and semi-autonomous coding agents has fundamentally transformed the economics of developer-workstation compromise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the key compliance requirements regarding Technical Architecture, Kill Chain, and Failure Modes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A forensic analysis of the CVE-2026-140097 exploitation chain demonstrates how contemporary application-layer exploits bypass traditional Security Operations Center (SOC) perimeter and endpoint telemetry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the key compliance requirements regarding Strategic Trade-Offs and Counter-Perspectives?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Addressing the security risks exposed by CVE-2026-140097 requires financial institutions to navigate three fundamental engineering and governance trade-offs. Blunt technical bans often introduce operational friction that can impair developer productivity or incentivize shadow IT workarounds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the key compliance requirements regarding Financial Regulatory and GRC Implications: Four Substantive Collisions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The exploitation of CVE-2026-140097 and the compromise of local developer AI credentials create direct non-compliance risks across major financial regulatory jurisdictions. These failures expose critical gaps across four primary regulatory regimes: ┌────────────────────────────────────────────────────────────────────────────────────────┐ │…"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: '#070b14',
+                        'navy-card': '#0c1322',
+                        cyan: { 400: '#22d3ee', 500: '#06b6d4', 600: '#0891b2' },
+                        emerald: { 400: '#34d399', 500: '#10b981' }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #070b14; color: #F8FAFC; -webkit-font-smoothing: antialiased; }
+        .bg-regtech-grid {
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .btn-cyan {
+            background-color: #06b6d4;
+            color: #070b14;
+            font-weight: 700;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .btn-cyan:hover {
+            background-color: #22d3ee;
+            transform: translateY(-1px);
+            box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.3);
+        }
+        html, body { overflow-x: hidden; }
+        .min-w-0 { min-width: 0 !important; }
+        .max-w-full { max-width: 100% !important; }
+    </style>
+</head>
+<body class="selection:bg-cyan-500 selection:text-midnight overflow-x-hidden bg-regtech-grid font-sans text-slate-100">
+
+    <!-- Global Navigation Header -->
+    <header class="h-20 flex items-center border-b border-white/5 bg-midnight/90 backdrop-blur-md sticky top-0 z-[100]">
+        <div class="max-w-[90rem] mx-auto w-full px-6 md:px-12 flex justify-between items-center">
+            <a href="../index.html" class="flex items-center gap-3 group">
+                <svg class="w-8 h-8 rounded-sm shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition-transform flex-shrink-0" viewBox="0 0 256 256" fill="none">
+                    <rect width="256" height="256" rx="56" fill="#070b14" />
+                    <rect width="254" height="254" x="1" y="1" rx="55" stroke="rgba(255,255,255,0.12)" stroke-width="2" />
+                    <path d="M 128 42 L 52 204 L 144 204" stroke="#06b6d4" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M 136 56 L 204 204" stroke="#ffffff" stroke-width="28" stroke-linecap="round" />
+                </svg>
+                <div>
+                    <span class="text-sm font-black tracking-[0.2em] uppercase text-white">
+                        AI LING <span class="text-cyan-400 font-bold">ADVISORY</span>
+                    </span>
+                    <span class="text-[10px] text-slate-400 block font-mono -mt-1 tracking-wider uppercase">
+                        THINK TANK INTELLIGENCE
+                    </span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-[11px] font-mono tracking-widest uppercase text-slate-300">
+                <a href="../index.html#dilemma" class="hover:text-cyan-400 transition-colors">The Dilemma</a>
+                <a href="../index.html#deliverables" class="hover:text-cyan-400 transition-colors">Deliverables</a>
+                <a href="../index.html#comparison" class="hover:text-cyan-400 transition-colors">Comparison</a>
+                <a href="./index.html" class="text-cyan-400 font-bold">Think Tank Vault</a>
+                <a href="../about.html" class="hover:text-cyan-400 transition-colors">About</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="../contact.html?ref=alt-2026-12-15&focus=Enterprise%20Financial%20AI%20Governance%20%26%20Containment%20Baseline" class="btn-cyan px-5 py-2 text-xs font-mono uppercase tracking-wider rounded-sm shadow-md">
+                    Get First Compilation Free
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-7xl mx-auto px-6 md:px-12 py-12">
+        <!-- Breadcrumb -->
+        <nav class="mb-8 flex items-center gap-2 text-xs font-mono text-slate-400">
+            <a href="../index.html" class="hover:text-white transition-colors">Home</a>
+            <span>/</span>
+            <a href="./index.html" class="hover:text-white transition-colors">Think Tank</a>
+            <span>/</span>
+            <span class="text-cyan-400">2026-12-15</span>
+        </nav>
+
+        <div class="grid lg:grid-cols-12 gap-12 items-start min-w-0 w-full">
+            <!-- Left Column: Table of Contents & Sticky Intake Widget (3 cols) -->
+            <aside class="hidden lg:block lg:col-span-3 sticky top-28 space-y-6">
+                <!-- TOC -->
+                <div class="p-5 bg-navy-card/60 border border-white/10 rounded-sm space-y-3 font-mono text-xs">
+                    <div class="text-[10px] uppercase tracking-widest text-slate-400 font-bold border-b border-white/10 pb-2">
+                        Whitepaper Outline
+                    </div>
+                    <ul class="space-y-1 max-h-80 overflow-y-auto pr-1">
+                        
+        <li>
+          <a href="#sec-1" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            1. Executive Overview
+          </a>
+        </li>
+        <li>
+          <a href="#sec-2" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            2. Executive Summary and Core Thesis
+          </a>
+        </li>
+        <li>
+          <a href="#sec-3" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            3. Evidence and Ecosystem Context: Why AI Coding CLIs Changed the Economics of Dev-Server Compromise
+          </a>
+        </li>
+        <li>
+          <a href="#sec-4" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            4. Technical Architecture, Kill Chain, and Failure Modes
+          </a>
+        </li>
+        <li>
+          <a href="#sec-5" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            5. Strategic Trade-Offs and Counter-Perspectives
+          </a>
+        </li>
+        <li>
+          <a href="#sec-6" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            6. Financial Regulatory and GRC Implications: Four Substantive Collisions
+          </a>
+        </li>
+        <li>
+          <a href="#sec-7" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            7. Falsification Signals and Practical Playbook
+          </a>
+        </li>
+        <li>
+          <a href="#sec-8" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            8. Transition to Hardware-Backed, Ephemeral AI CLI Authentication
+          </a>
+        </li>
+        <li>
+          <a href="#sec-9" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            9. Acceleration of Developer Tool Exploitation for AI Quota Monetization
+          </a>
+        </li>
+        <li>
+          <a href="#sec-10" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            10. Expansion of Regulatory Audit Scopes to Development Dependencies
+          </a>
+        </li>
+        <li>
+          <a href="#sec-11" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            11. Discover Exposed Development Interfaces: Execute enterprise-wide vulnerability scans across developer workstation subnets, virtual desktop infrastructure (VDI) pools, cloud development environments, and CI/CD runners to detect active processes listening on ports associated with Vite (default 5173, or custom allocations) bound to 0.0.0.0 or public interfaces.
+          </a>
+        </li>
+        <li>
+          <a href="#sec-12" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            12. Forensic Log and Sensor Audit: Query internal network telemetry, reverse proxy logs, and host event histories for inbound HTTP requests directed at /_sw_rpc or matching anomalous import.meta.glob payload structures, cross-referencing against the 48 identified adversary relay IPs and Lupovis indicator-of-compromise (IoC) lists.
+          </a>
+        </li>
+        <li>
+          <a href="#sec-13" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            13. Enforce Localhost Binding by Policy: Deploy unified endpoint management (UEM/MDM) configuration profiles that prohibit non-loopback network bindings (0.0.0.0) for Node.js development processes, blocking unauthorized flags via corporate configuration defaults.
+          </a>
+        </li>
+        <li>
+          <a href="#sec-14" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            14. Deploy Centralized AI Model Gateways: Implement an internal enterprise AI proxy through which all coding agent traffic must route. Configure the gateway to ingest short-lived, corporate SSO-backed tokens, removing persistent, static provider API keys from local developer filesystems.
+          </a>
+        </li>
+        <li>
+          <a href="#sec-15" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
+            15. Expand SBOM Scopes to Development Dependencies: Update third-party software governance and application risk management standards to require comprehensive SBOM tracking for both production runtime libraries and development-phase dependencies (devDependencies). Ensure this inventory aligns with HKMA C-RAF 2.0, SFC Circular 26EC32, and MAS TRM compliance baselines.
+          </a>
+        </li>
+                    </ul>
+                </div>
+
+                <!-- Sticky Lead Capture Mini Card -->
+                <div class="p-5 bg-gradient-to-br from-navy-card to-midnight border border-cyan-500/30 rounded-sm space-y-3">
+                    <span class="text-[10px] font-mono text-cyan-400 font-bold uppercase tracking-wider block">
+                        Enterprise Pilot
+                    </span>
+                    <h3 class="text-sm font-bold text-white font-mono leading-snug">
+                        Operationalise this architecture in your stack.
+                    </h3>
+                    <p class="text-[11px] text-slate-300 font-light leading-relaxed">
+                        Complimentary regulatory compilation mapping SFC, HKMA, PCPD &amp; IA requirements to unified controls and negative proofs.
+                    </p>
+                    <a href="../contact.html?ref=alt-2026-12-15&focus=Enterprise%20Financial%20AI%20Governance%20%26%20Containment%20Baseline" class="w-full block text-center btn-cyan py-2.5 text-xs font-mono uppercase tracking-wider rounded-sm">
+                        Get First Compilation Free →
+                    </a>
+                </div>
+            </aside>
+
+            <!-- Main Content Area (9 cols) -->
+            <article class="lg:col-span-9 space-y-8 min-w-0 w-full">
+                <!-- Article Header -->
+                <header class="space-y-4 border-b border-white/10 pb-8">
+                    <div class="flex flex-wrap items-center gap-3 text-xs font-mono">
+                        <span class="px-2.5 py-0.5 rounded bg-cyan-950/80 border border-cyan-500/40 text-cyan-300 font-bold">
+                            2026-12-15
+                        </span>
+                        <span class="text-slate-400">•</span><span class="text-slate-300">24:19 Audio Briefing</span>
+                        <span class="text-slate-400">•</span>
+                        <span class="text-slate-300">20 Min Read (5124 words)</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
+                        Vite CVE-2026-140097: Stealing AI Coding Logins
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-cyan-300/90 font-light leading-relaxed font-sans">
+                        The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points
+                    </p>
+
+                    <!-- Tags & Dark-Social Sharing Bar -->
+                    <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-[10px] font-mono px-2.5 py-1 rounded bg-white/5 border border-white/10 text-slate-300">Agentic Security</span><span class="text-[10px] font-mono px-2.5 py-1 rounded bg-white/5 border border-white/10 text-slate-300">SOC Automation</span><span class="text-[10px] font-mono px-2.5 py-1 rounded bg-white/5 border border-white/10 text-slate-300">Sandbox Escapes</span>
+                        </div>
+                        <div class="flex items-center gap-2 font-mono text-[11px]">
+                            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.ailingadvisory.com%2Fdispatches%2Falt-2026-12-15.html" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-sm bg-white/5 hover:bg-cyan-500/15 border border-white/10 hover:border-cyan-400/50 text-slate-200 hover:text-cyan-300 transition-colors">
+                                Share on LinkedIn ↗
+                            </a>
+                            <button type="button" onclick="navigator.clipboard && navigator.clipboard.writeText('https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html').then(() => { this.textContent = '✓ Link Copied'; setTimeout(() => { this.textContent = 'Copy Citation Link'; }, 2000); })" class="px-3 py-1.5 rounded-sm bg-white/5 hover:bg-white/10 border border-white/10 hover:border-cyan-400/50 text-slate-300 hover:text-white transition-colors cursor-pointer">
+                                Copy Citation Link
+                            </button>
+                        </div>
+                    </div>
+                </header>
+
+                <!-- Answer-First Supervisory Executive Summary (Statutory Ground Truth) — GEO/AEO Optimization -->
+                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                    <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
+                        <span>⚡</span>
+                        <span>Supervisory Executive Summary (Statutory Ground Truth)</span>
+                    </div>
+                    <p class="text-xs sm:text-sm md:text-base text-slate-200 leading-relaxed font-sans font-normal">
+                        The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3 text-xs font-mono text-slate-400 border-t border-white/10">
+                        <div><span class="text-slate-500">Statutory Framework:</span> <span class="text-cyan-300 font-bold">Agentic Security</span></div>
+                        <div><span class="text-slate-500">Regulatory Focus:</span> <span class="text-white font-bold">Enterprise Financial AI Governance &amp; Containment Baseline</span></div>
+                        <div><span class="text-slate-500">Supervisory Status:</span> <span class="text-emerald-400 font-bold">In-VPC Compliant</span></div>
+                    </div>
+                </div>
+
+                
+                <!-- Audio Briefing Player (Bilingual EN / 中文) -->
+                <div class="p-6 bg-navy-card/80 border border-cyan-500/30 rounded-sm space-y-3" id="audio-briefing-card">
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+                        <span class="text-cyan-400 font-bold flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                            <span id="audio-briefing-label">EXECUTIVE AUDIO BRIEFING (24:19)</span>
+                        </span>
+                        <div class="flex items-center gap-3">
+                            
+                            <div class="inline-flex rounded-sm border border-white/15 bg-midnight/80 p-0.5 text-[11px]" role="group" aria-label="Audio Language">
+                                <button type="button" id="audio-lang-en" data-lang="en" class="px-2.5 py-0.5 rounded-sm bg-cyan-500 text-midnight font-bold transition-colors cursor-pointer">EN</button>
+                                <button type="button" id="audio-lang-cn" data-lang="cn" class="px-2.5 py-0.5 rounded-sm text-slate-300 hover:text-white transition-colors cursor-pointer">中文</button>
+                            </div>
+                            <a id="audio-briefing-download" href="https://audio.ailingadvisory.com/episodes/2026-12-15_AI-Coding-CLI-Credential-Harvesting-Vite-CVE-2026-140097.m4a" download class="text-slate-400 hover:text-white transition-colors">
+                                Download Audio ⬇
+                            </a>
+                        </div>
+                    </div>
+                    <div id="audio-briefing-cn-title" class="hidden text-xs text-slate-300 font-sans">生产金库锁死了，开发者的家目录却敞着门：从 Vite 高危漏洞看 AI 编程 CLI 如何沦为金融供应链跳板</div>
+                    <audio id="audio-briefing-player" controls class="w-full accent-cyan-400" preload="metadata">
+                        <source src="https://audio.ailingadvisory.com/episodes/2026-12-15_AI-Coding-CLI-Credential-Harvesting-Vite-CVE-2026-140097.m4a" type="audio/mp4">
+                        <source src="https://audio.ailingadvisory.com/episodes/2026-12-15_AI-Coding-CLI-Credential-Harvesting-Vite-CVE-2026-140097.m4a" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                    
+                    <script>
+                    (function () {
+                        var tracks = {
+                            en: { url: "https://audio.ailingadvisory.com/episodes/2026-12-15_AI-Coding-CLI-Credential-Harvesting-Vite-CVE-2026-140097.m4a", label: "EXECUTIVE AUDIO BRIEFING (24:19)" },
+                            cn: { url: "https://audio.ailingadvisory.com/episodes/2026-12-15-cn_AI-Coding-CLI-Credential-Harvesting-Vite-CVE-2026-140097.m4a", label: "中文深度音频导读 (19:49)" }
+                        };
+                        var player = document.getElementById('audio-briefing-player');
+                        var labelEl = document.getElementById('audio-briefing-label');
+                        var dlEl = document.getElementById('audio-briefing-download');
+                        var cnTitleEl = document.getElementById('audio-briefing-cn-title');
+                        var btnEn = document.getElementById('audio-lang-en');
+                        var btnCn = document.getElementById('audio-lang-cn');
+                        if (!player || !btnEn || !btnCn) return;
+                        function setLang(lang) {
+                            var t = tracks[lang] || tracks.en;
+                            var wasPlaying = !player.paused;
+                            player.pause();
+                            player.src = t.url;
+                            player.load();
+                            if (labelEl) labelEl.textContent = t.label;
+                            if (dlEl) dlEl.href = t.url;
+                            if (cnTitleEl) cnTitleEl.classList.toggle('hidden', lang !== 'cn');
+                            btnEn.className = lang === 'en' ? 'px-2.5 py-0.5 rounded-sm bg-cyan-500 text-midnight font-bold transition-colors cursor-pointer' : 'px-2.5 py-0.5 rounded-sm text-slate-300 hover:text-white transition-colors cursor-pointer';
+                            btnCn.className = lang === 'cn' ? 'px-2.5 py-0.5 rounded-sm bg-cyan-500 text-midnight font-bold transition-colors cursor-pointer' : 'px-2.5 py-0.5 rounded-sm text-slate-300 hover:text-white transition-colors cursor-pointer';
+                            if (wasPlaying) player.play().catch(function(){});
+                        }
+                        btnEn.addEventListener('click', function () { setLang('en'); });
+                        btnCn.addEventListener('click', function () { setLang('cn'); });
+                    })();
+                    </script>
+                </div>
+
+                <!-- Body Sections -->
+                <div class="space-y-12">
+                    
+        <section id="sec-1" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">01</span>
+            <span>Executive Overview</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">AI LING ADVISORY | Financial Services AI Governance, Risk &amp; Compliance Research</p>
+          </div>
+        </section>
+        <!-- Inline Hong Kong Supervisory Impact & Conversion Bridge -->
+        <div class="my-8 p-6 bg-gradient-to-r from-navy-card via-midnight to-navy-card border border-cyan-500/40 rounded-sm shadow-xl space-y-4">
+            <div class="flex items-center gap-2 text-cyan-400 font-mono text-[11px] uppercase tracking-wider font-bold">
+                <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                <span>Hong Kong Supervisory Compliance Bridge</span>
+            </div>
+            <h4 class="text-white font-bold font-mono text-base">
+                Operationalising This Architecture Under Hong Kong Regulation
+            </h4>
+            <p class="text-xs text-slate-300 font-light leading-relaxed">
+                Deploying agentic pipelines, MCP firewalls, or LLM copilots in Hong Kong requires mandatory compliance across SFC Circulars 24EC55 &amp; 26EC32, HKMA B1/15C (A.R.T. Framework), and PCPD Model Data Protection rules.
+            </p>
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4 min-w-0 w-full">
+                <span class="text-[11px] font-mono text-emerald-400 text-center sm:text-left break-words">
+                    ✓ 100% Local In-VPC Compilation • Zero Cloud Egress • Sub-10ms
+                </span>
+                <a href="../contact.html?ref=alt-2026-12-15&focus=Enterprise%20Financial%20AI%20Governance%20%26%20Containment%20Baseline" class="btn-cyan px-6 py-2.5 text-xs font-mono uppercase tracking-wider font-bold shrink-0 shadow-md w-full sm:w-auto text-center">
+                    Get Your First Compilation Free →
+                </a>
+            </div>
+            <!-- Tiered Conversion Strip (Low-Friction Secondary Asset Preview) -->
+            <div class="pt-3 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono">
+                <span class="text-slate-300 text-[11px]">Need immediate sign-off material for your Risk Committee?</span>
+                <a href="../sample-executive-summary.html" class="text-cyan-400 hover:text-cyan-300 underline font-bold shrink-0 transition-colors">
+                    Inspect 1-Page Board-Ready Memo Sample →
+                </a>
+            </div>
+        </div>
+        <section id="sec-2" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">02</span>
+            <span>Executive Summary and Core Thesis</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">An active in-the-wild exploitation campaign disclosed between December 13 and 15, 2026, has exposed an unmanaged Tier-1 attack surface embedded deep within financial engineering operations: privileged artificial intelligence coding command-line interface (CLI) credentials deposited directly into local developer home directories. Threat actors are aggressively weaponizing CVE-2026-140097, a critical improper escaping flaw (CWE-116) within network-exposed development servers powered by the Vite front-end tooling framework. Carrying a Common Vulnerability Scoring System (CVSS) 4.0 base score of 9.1 Critical (escalated up to 9.8 in vendor threat advisories due to unauthenticated network execution chains), the vulnerability allows arbitrary remote code execution (RCE) whenever a Vite development instance binds across non-loopback interfaces via the --host flag or explicit server.host configurations (The Hacker News, Infosecurity Magazine, Aviatrix).</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Evidence indicates that threat actors were actively leveraging this vulnerability prior to public Common Vulnerabilities and Exposures (CVE) disclosure on November 30, 2026 (SecurityWeek). The operational severity culminated in the Cybersecurity and Infrastructure Security Agency (CISA) cataloging the flaw in its Known Exploited Vulnerabilities (KEV) repository on December 11, 2026, mandating an emergency three-day federal remediation deadline of December 14, 2026 (CSO Online). Distributed honeypot telemetry from threat intelligence firm Lupovis (led by researcher Xavier Bellekens) and corroborated by Aviatrix Threat Research revealed that within a seven-hour window on December 12, three distinct variants of a backdoor implant targeting the internal /_sw_rpc endpoint struck vulnerable Vite sensors. The campaign was orchestrated across 48 attacker-controlled relay IP addresses spanning 39 discrete autonomous systems across 20 countries.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">For Chief Information Security Officers (CISOs), Business Information Security Officers (BISOs), and governance, risk, and compliance (GRC) committees across commercial banks, asset managers, and market infrastructures, the watershed significance of this campaign lies not in the mechanics of the RCE itself, but in the payload&#039;s post-exploitation payload profiling. Rather than deploying traditional, noisy extortion payloads or illicit cryptocurrency miners, the automated exploit sequence conducts an exhaustive inventory of the compromised host&#039;s user home directory (~/). The implant systematically targets, harvests, and exfiltrates credentials belonging to agentic developer tooling: Anthropic Claude Code session files and macOS Keychain entries, OpenAI Codex OAuth tokens, and Google Gemini CLI and Antigravity OAuth stores (The Hacker News, Aviatrix). These assets are harvested concurrently with classic production conduits, including AWS Identity and Access Management (IAM) keys (~/.aws), Kubernetes cluster tokens (~/.kube/config), local environment variable configurations (.env*), developer SSH private keys, and local configuration files for illicit AI API relays.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">This campaign exposes a systemic architecture failure across enterprise software engineering. Over the past twenty-four months, financial institutions aggressively rolled out generative AI coding agents across engineering desks to accelerate core-banking modernization, regulatory compliance automation, and algorithmic trading development. In doing so, organizations effectively transformed the unhardened, local developer home directory into an unmonitored, high-privilege corporate credential vault. Because active AI CLI sessions carry dual utility—functioning simultaneously as highly liquid, resalable inference capacity on shadow markets and as authenticated bridges into corporate source code repositories, continuous integration/continuous deployment (CI/CD) pipelines, and cloud production environments—a single exposed development server completely collapses the traditional security perimeter separating non-production developer tooling from mission-critical financial core systems.</p>
+          </div>
+        </section>
+        <section id="sec-3" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">03</span>
+            <span>Evidence and Ecosystem Context: Why AI Coding CLIs Changed the Economics of Dev-Server Compromise</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">To understand why this vulnerability triggered emergency intervention from CISA and financial regulators, risk committees must evaluate how the explosive adoption of autonomous and semi-autonomous coding agents has fundamentally transformed the economics of developer-workstation compromise. Historically, exploiting an unauthenticated RCE on a front-end local build tool—such as Vite, Webpack, or Babel—yielded limited returns for sophisticated adversaries. Unless an engineer committed an egregious operational security blunder by leaving raw production database connection strings or root private keys on their desktop, local developer workstations were regarded as transient endpoints with moderate lateral-movement potential.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The emergence of AI coding CLIs has inverted this threat model by creating an automated Dual-Monetization Engine. Modern terminal-based AI agents require sustained authentication to upstream foundation-model providers to execute automated multi-file code editing, context indexing, and natural language instruction parsing. To minimize login friction, tools such as Anthropic Claude Code, OpenAI Codex, and Google Gemini CLI deposit persistent OAuth refresh tokens, session keys, and machine-level authentication states directly into predictable directories within the user profile (such as ~/.claude/, ~/.config/codex/, or within the local operating system keychain). In corporate settings, these credentials link directly to high-capacity enterprise subscription tiers and corporate credit accounts, designed to absorb high-throughput model inference without friction.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Threat actors exploit this operational pattern through two distinct monetization vectors:</p>
+<ul class="list-disc pl-5 my-4 space-y-2.5 text-sm sm:text-base text-slate-200 font-light leading-7">
+  <li><strong class="text-white font-semibold">Direct Shadow-Market Liquidation of Compute Quota:</strong> Stolen enterprise AI session tokens are systematically fed into unauthorized, underground AI API relay pools and proxy-reselling services (The Hacker News). The malware explicitly queries local host environments for existing AI relay configurations, seeking to hijack existing proxy routes or register the stolen tokens into syndicates that sell programmatic model access at steep discounts. Because enterprise foundation-model billing is processed on net-30 invoicing or aggregated cloud commitments, this inference theft remains entirely undetected by traditional endpoint security tools until finance departments encounter massive, unexpected overage invoices weeks later.</li>
+  <li><strong class="text-white font-semibold">Privileged Software Supply-Chain Infiltration:</strong> The identical tokens granting AI model access frequently maintain broad authorization scopes across enterprise developer ecosystems. Because coding CLIs are granted programmatic rights to read, modify, and commit code, an adversary possessing these active sessions can read internal proprietary application repositories, clone private algorithmic trading logic, and insert backdoors into staging branches. The compromised token bridges the gap between public internet scanning and the heart of the institution&#039;s intellectual property.</li>
+</ul>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The systemic blast radius within financial services is heavily compounded by the operational mismatch between upstream patch release velocity and enterprise transitive exposure. Following coordinated vulnerability disclosure, Vite maintainers moved quickly to issue security patches across active version branches: 6.4.6, 7.3.8, 8.1.7, 8.2.5 (8.2.6 on npm), 8.3.7, and vite-plus 1.5.1 (Elith). However, enterprise front-end engineering stacks are rarely composed solely of top-level Vite installations. Instead, Vite operates as an embedded, transitive dependency powering modern internal banking portals, institutional wealth-management dashboards, and regulatory reporting UIs built on React, Vue, Svelte, and modern micro-front-end frameworks.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Across corporate environments, thousands of ephemeral developer instances—ranging from GitHub Codespaces, staging virtual machines, remote containerized devboxes, and engineer laptops running corporate VPN split-tunneling—continue to execute unpatched Vite versions spanning the major 4.x through 8.x releases. Engineers routinely invoke the --host 0.0.0.0 command-line argument or modify their local configuration files to preview front-end builds on mobile testing devices, run integration suites within Docker networks, or expose staging builds to distributed team members. The moment a Vite dev server binds to all available network interfaces rather than the loopback interface (127.0.0.1), it becomes discoverable by scanning networks and opens an unauthenticated execution path directly into the developer&#039;s workstation.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">This attack vector aligns with a broader industry-wide pivot toward stealthy, post-patch credential hunting observed across adversary groups. Telemetry captured during the concurrent NemesIIS campaign documented adversaries deploying sophisticated, AI-assisted tooling to aggressively sweep compromised enterprise hosts for ASP.NET machine keys to maintain covert access long after primary vulnerabilities were patched (The Hacker News). Adversaries have largely evolved past disruptive, immediately detectable ransomware deployments; the prevailing objective is silent, long-term cryptographic persistence and authenticated session hijacking. Compromising an AI coding tool&#039;s persistent authentication context accomplishes precisely this objective, granting persistent access that survives host restarts and traditional software patches.</p>
+          </div>
+        </section>
+        <section id="sec-4" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">04</span>
+            <span>Technical Architecture, Kill Chain, and Failure Modes</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">A forensic analysis of the CVE-2026-140097 exploitation chain demonstrates how contemporary application-layer exploits bypass traditional Security Operations Center (SOC) perimeter and endpoint telemetry. The attack sequence unfolds across five sequential execution phases:</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">[Adversary Scanning / Honeypots]</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">▼ (Phase 1: Inbound HTTP Probe to <code class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10 font-mono text-xs text-cyan-300">/_sw_rpc</code> via <code class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10 font-mono text-xs text-cyan-300">--host 0.0.0.0</code>)</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">┌─────────────────────────────────────────────────────────────┐</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Developer Workstation / Ephemeral Devbox                     │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│                                                             │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   ┌─────────────────────────────────────────────────────┐   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   │ Network-Exposed Vite Dev Server (v4.x–v8.x)         │   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   │ CWE-116 Improper Escaping / import.meta.glob Abuse  │   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   └──────────────────────────┬──────────────────────────┘   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│                              │ Arbitrary Code Execution     │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│                              ▼                              │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   ┌─────────────────────────────────────────────────────┐   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   │ Phase 2: Local Privilege Escalation                 │   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   │ Passwordless Sudo / Exposed Docker Socket           │   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   └──────────────────────────┬──────────────────────────┘   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│                              │                              │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│                              ▼                              │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   ┌─────────────────────────────────────────────────────┐   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   │ Phase 3: Cryptographic &amp; Host Persistence           │   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   │ Inject Public Key -&gt; ~/.ssh/authorized_keys         │   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   └──────────────────────────┬──────────────────────────┘   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│                              │                              │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│                              ▼                              │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   ┌─────────────────────────────────────────────────────┐   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   │ Phase 4: Targeted Credential Sweep (~/)             │   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   │ • Anthropic Claude Code (Keys + macOS Keychain)     │   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   │ • OpenAI Codex &amp; Google Gemini CLI OAuth Tokens     │   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   │ • Antigravity Auth, AWS IAM, Kubeconfig, .env*      │   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   └──────────────────────────┬──────────────────────────┘   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│                              │                              │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">└──────────────────────────────┼──────────────────────────────┘</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">▼ (Phase 5: Zero-C2 Exfiltration via Inbound HTTP Response)</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">[Adversary Infrastructure: 48 Relay IPs across 20 Countries]</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Phase 1: Unauthenticated Ingress Exploitation</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Vite&#039;s internal development server utilizes service worker communication channels and hot-module replacement (HMR) endpoints to facilitate rapid front-end compilation. Under CVE-2026-140097, improper input sanitization and escaping routines (CWE-116) within Vite&#039;s request-processing pipelines allow unauthenticated remote actors to manipulate filesystem resolution mechanics, specifically abusing import.meta.glob path definitions and the internal /_sw_rpc endpoint (Aviatrix). When an engineer exposes the server via --host, an attacker traversing corporate internal subnets, software-defined perimeters, or the public internet can send a crafted HTTP request that triggers immediate, unauthenticated code execution running under the security context of the local operating system user.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Phase 2: Local Privilege Escalation</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Upon establishing code execution within the developer&#039;s user space, the automated payload assesses local privilege boundaries. In modern software engineering environments, developer configurations frequently include broad administrative allowances to prevent operational disruption during package builds. The implant interrogates the operating system for passwordless sudo configurations (sudo -n) or checks for write permissions across local Docker daemon sockets (/var/run/docker.sock). If an accessible Docker socket is detected, the implant immediately spawns a container mounting the host filesystem root (/host), elevating the attacker to unrestricted root equivalence over the host machine.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Phase 3: Cryptographic Persistence</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">To secure access independently of the vulnerable Vite process, the implant establishes secondary access vectors. It appends an attacker-controlled SSH public key into the user&#039;s ~/.ssh/authorized_keys file, while simultaneously harvesting and exfiltrating the engineer&#039;s private SSH identity keys (id_rsa, id_ed25519) (CSO Online). This ensures that even if the developer terminates the Vite process or updates the local package, the threat actor retains direct, authenticated administrative shell access over the corporate network or via exposed bastion relays.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Phase 4: Targeted AI Coding CLI and Cloud Credential Sweep</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The exploit script executes a fast, recursive discovery process targeting the developer&#039;s home directory. The sweeping logic ignores bulky binary files, focusing on specific configuration stores:</p>
+<ul class="list-disc pl-5 my-4 space-y-2.5 text-sm sm:text-base text-slate-200 font-light leading-7">
+  <li><strong class="text-white font-semibold">AI Coding Agents:</strong> The script targets Anthropic Claude Code storage locations and programmatically queries the macOS Keychain via CLI utilities to extract encrypted session tokens. It extracts OpenAI Codex OAuth session caches, Google Gemini CLI credentials, and local Antigravity OAuth tokens, alongside any local configurations pointing to internal or external AI inference relays (The Hacker News, Aviatrix).</li>
+  <li><strong class="text-white font-semibold">Cloud and Infrastructure Assets:</strong> The sweep extracts AWS credentials and config files (~/.aws/credentials), complete Kubernetes configuration profiles (~/.kube/config), local Docker authentication databases (~/.docker/config.json), and arbitrary application configuration files matching .env, .env.local, .env.production, and .env.staging. It also inventories targeted API keys for third-party backend platforms, including Supabase, Firebase, and Cloudflare Workers.</li>
+</ul>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Phase 5: Zero-C2 Exfiltration via Inbound HTTP Response Channels</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The architectural aspect of this campaign that most effectively defeats enterprise defensive infrastructure is its exfiltration methodology. Standard enterprise SOC detection topologies operate on an egress-monitoring paradigm: security appliances watch for anomalous outbound traffic, suspicious DNS tunneling, unknown domain lookups, or beacons connecting to external Command-and-Control (C2) servers.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The /_sw_rpc backdoor implant completely bypasses these perimeter controls by utilizing Zero-C2 Exfiltration. The harvested credentials and cryptographic keys are bundled, serialized, and transmitted directly back to the attacker within the synchronous HTTP response body of the initial inbound request (Aviatrix). The compromised developer workstation never establishes an outbound connection to an external server. From the perspective of network intrusion detection systems (NIDS), next-generation firewalls (NGFW), and Secure Web Gateways (SWG), the entire transaction appears as an inbound HTTP request followed by a standard web response payload. This explains why perimeter defenses remained entirely silent while 48 distributed relay IPs executed these compromise routines across global financial networks.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The Post-Patch Persistence Failure Mode</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">This multi-stage architecture reveals a critical operational pitfall: simply updating Vite to a patched version (6.4.6, 7.3.8, 8.1.7, 8.2.5/8.2.6, 8.3.7) does not remediate an existing compromise. Once the payload executes, the developer host must be treated as completely compromised. Retaining the underlying virtual machine or workstation leaves backdoor SSH keys active in authorized_keys, while the harvested AI CLI sessions, cloud tokens, and infrastructure keys remain valid until explicitly revoked at the provider level (The Hacker News).</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Table 1: CVE-2026-140097 Kill Chain, Targeted AI/Cloud Secrets, and Legacy Detection Blind Spots</p>
+<div class="my-6 overflow-x-auto border border-white/10 rounded-sm bg-navy-card/50">
+  <table class="w-full text-left text-xs sm:text-sm font-sans">
+    <thead class="bg-midnight/90 border-b border-white/10 font-mono text-[11px] uppercase tracking-wider">
+      <tr><th class="p-3 text-left text-cyan-300 font-bold whitespace-nowrap">Attack Stage</th><th class="p-3 text-left text-cyan-300 font-bold whitespace-nowrap">Observed Mechanism (Lupovis / Aviatrix)</th><th class="p-3 text-left text-cyan-300 font-bold whitespace-nowrap">Targeted Assets &amp; Impact</th><th class="p-3 text-left text-cyan-300 font-bold whitespace-nowrap">Why Legacy Bank Controls Miss It</th></tr>
+    </thead>
+    <tbody class="divide-y divide-white/5">
+      <tr class="hover:bg-white/[0.02]"><td class="p-3 align-top text-white font-semibold">Initial Exploitation</td><td class="p-3 align-top text-slate-300 font-light">Unauthenticated HTTP POST/GET hitting /_sw_rpc leveraging improper escaping (CWE-116) and import.meta.glob on dev servers bound to --host 0.0.0.0.</td><td class="p-3 align-top text-slate-300 font-light">Developer workstation execution context; process-level control over Node.js/Vite environment.</td><td class="p-3 align-top text-slate-300 font-light">WAFs and perimeter firewalls rarely inspect intra-developer subnet traffic or non-standard Vite ports (e.g., 5173); dev tools are classified as benign non-prod utilities.</td></tr>
+<tr class="hover:bg-white/[0.02]"><td class="p-3 align-top text-white font-semibold">Privilege Escalation</td><td class="p-3 align-top text-slate-300 font-light">Automated interrogation of passwordless sudo -n configurations and direct mounting of /var/run/docker.sock to escape container namespaces.</td><td class="p-3 align-top text-slate-300 font-light">Host-level administrative takeover (root equivalence); bypass of container filesystem constraints.</td><td class="p-3 align-top text-slate-300 font-light">Endpoint Detection and Response (EDR) agents configured with developer optimization bypasses frequently suppress alerts on container-spawned administrative processes.</td></tr>
+<tr class="hover:bg-white/[0.02]"><td class="p-3 align-top text-white font-semibold">Persistence</td><td class="p-3 align-top text-slate-300 font-light">Injection of adversary SSH public key into ~/.ssh/authorized_keys; theft of user&#039;s private SSH key identity files.</td><td class="p-3 align-top text-slate-300 font-light">Permanent, out-of-band remote shell access surviving software reboots and process termination.</td><td class="p-3 align-top text-slate-300 font-light">Local file integrity monitoring (FIM) is rarely enabled on developer user profiles (~/.ssh/) to avoid operational alerting noise from legitimate key generation.</td></tr>
+<tr class="hover:bg-white/[0.02]"><td class="p-3 align-top text-white font-semibold">AI CLI &amp; Cloud Harvesting</td><td class="p-3 align-top text-slate-300 font-light">Automated directory sweep of ~/ targeting Claude Code (keychain/files), Codex, Gemini CLI, Antigravity, AWS IAM, Kubeconfig, and .env*.</td><td class="p-3 align-top text-slate-300 font-light">Enterprise AI inference quota theft; access to corporate Git repositories, CI/CD systems, AWS tenancies, and production clusters.</td><td class="p-3 align-top text-slate-300 font-light">Data Loss Prevention (DLP) profiles inspect corporate email and cloud storage uploads, entirely missing local disk reads of unstructured developer token configuration files.</td></tr>
+<tr class="hover:bg-white/[0.02]"><td class="p-3 align-top text-white font-semibold">Zero-C2 Exfiltration</td><td class="p-3 align-top text-slate-300 font-light">Serialization and encoding of harvested secrets directly embedded within the synchronous inbound HTTP response of the initial probe.</td><td class="p-3 align-top text-slate-300 font-light">Complete extraction of corporate secrets without generating outbound network sessions or external DNS lookups.</td><td class="p-3 align-top text-slate-300 font-light">Network anomaly and SOC monitoring rely on outbound beaconing detection and egress proxy telemetry; no outbound network sessions are ever initiated by the victim host.</td></tr>
+    </tbody>
+  </table>
+</div>
+          </div>
+        </section>
+        <section id="sec-5" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">05</span>
+            <span>Strategic Trade-Offs and Counter-Perspectives</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Addressing the security risks exposed by CVE-2026-140097 requires financial institutions to navigate three fundamental engineering and governance trade-offs. Blunt technical bans often introduce operational friction that can impair developer productivity or incentivize shadow IT workarounds.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">┌────────────────────────────────────────────────────────────────────────────────────────┐</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Strategic Tension: Engineering Velocity vs. Zero-Trust Boundary Integrity             │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">├──────────────────────────────────────┬─────────────────────────────────────────────────┤</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Operational Friction / Failure Mode  │ Enterprise Architecture Resolution              │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">├──────────────────────────────────────┼─────────────────────────────────────────────────┤</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Local host lockdowns cripple speed │ • Ephemeral, Network-Isolated Cloud Devboxes    │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Engineers bypass via shadow AI     │   (No inbound internet, no raw Docker sockets)  │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Localhost restrictions break test  │ • Authenticated Zero-Trust Ingress Tunnels      │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   previews on external devices       │   (Strict 127.0.0.1 binding + mTLS routing)     │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Proliferated OAuth tokens allow    │ • Enterprise AI Proxy / Gateway Aggregation     │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   silent inference quota drainage    │   (Short-lived OIDC, device-bound, spend alerts)│</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">└──────────────────────────────────────┴─────────────────────────────────────────────────┘</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Developer Velocity vs. Ephemeral Sandboxed Dev Environments</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Financial institutions face intense competitive pressure to modernize legacy core applications and build client-facing digital capabilities. Equipping engineers with terminal-based AI coding agents has demonstrated substantial gains in engineering velocity. However, allowing these agents to operate within unmanaged local developer workstations introduces severe supply-chain risks.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">When security teams respond by deploying restrictive endpoint monitoring policies—such as locking down the filesystem, intercepting all shell commands, or blocking node package execution—development workflows slow considerably. Frustrated engineers frequently seek workarounds, migrating code to unmanaged personal laptops or utilizing personal AI subscriptions outside corporate visibility.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The scalable resolution is architectural: financial institutions must transition AI-assisted development away from local workstations entirely, establishing ephemeral, network-isolated cloud development environments (such as managed devbox containers). These environments enforce structural guardrails:</p>
+<ul class="list-disc pl-5 my-4 space-y-2.5 text-sm sm:text-base text-slate-200 font-light leading-7">
+  <li>Zero inbound routability from the public internet, preventing unauthenticated scanning;</li>
+  <li>Strict denial of Docker socket access, eliminating local privilege escalation vectors;</li>
+  <li>Identity-driven, hardware-backed enterprise single sign-on (SSO) that injects short-lived authentication states at container creation, eliminating long-lived OAuth refresh tokens stored in user home directories.</li>
+</ul>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Local Dev-Server Convenience vs. Zero-Trust Network Binding</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The prevalence of the --host 0.0.0.0 configuration flag stems from developer convenience. Front-end engineers building corporate applications routinely need to preview rendering across mobile devices, test cross-browser compatibility within staging environments, or share real-time UI states with product owners on the same local network. Hardcoding bindings to 127.0.0.1 breaks these operational workflows.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">To balance convenience and security, institutions must enforce local interface binding via policy while providing authorized zero-trust ingress tunnels for remote testing. Central endpoint management (MDM) should enforce loopback binding by default. When external access is required, traffic must be routed through authenticated, identity-aware ingress tunnels requiring mutual Transport Layer Security (mTLS) and corporate identity validation. This model preserves cross-device preview workflows while rendering development servers invisible to external network scans and lateral subnet probes, neutralizing the initial access vector for Vite-style vulnerabilities.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Enterprise AI Gateway Billing vs. Individual OAuth Subscriptions</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The emergence of shadow AI quota reselling highlights an organizational vulnerability: decentralization of AI model consumption. When engineers authenticate CLI tools using individual OAuth authorizations or unmonitored team API keys, the organization loses centralized visibility over token usage. A stolen token can be drained by an adversary for weeks before the financial impact is flagged by accounting teams.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Institutions must deploy centralized Enterprise AI Proxies or Gateways. Under this architecture, developer CLIs never interface directly with foundation-model provider endpoints, nor do they store static, long-lived provider tokens in local directories. Instead, coding tools authenticate against an internal enterprise gateway using short-lived, device-bound OpenID Connect (OIDC) tokens tied to corporate identity providers.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The enterprise gateway handles upstream authentication to foundation-model providers, enforces fine-grained data loss prevention (DLP) sanitization, and monitors consumption metrics in real time. Anomalous spikes in token usage, unusual geographic access patterns, or sudden surges in API calls trigger automated session revocation, containing credential compromise within minutes rather than fiscal quarters.</p>
+          </div>
+        </section>
+        <section id="sec-6" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">06</span>
+            <span>Financial Regulatory and GRC Implications: Four Substantive Collisions</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The exploitation of CVE-2026-140097 and the compromise of local developer AI credentials create direct non-compliance risks across major financial regulatory jurisdictions. These failures expose critical gaps across four primary regulatory regimes:</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">┌────────────────────────────────────────────────────────────────────────────────────────┐</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Regulatory Exposure: Dev-Server RCEs &amp; AI Coding CLI Sprawl                            │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">├─────────────────────────┬──────────────────────────────────────────────────────────────┤</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Regulatory Authority    │ Core Compliance Collision Trigger                            │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">├─────────────────────────┼──────────────────────────────────────────────────────────────┤</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Hong Kong HKMA / SFC    │ Classifying front-end build dependencies as non-production   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ (C-RAF 2.0 / 26EC32)    │ utilities, omitting them from regulated SBOM inventories.    │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">├─────────────────────────┼──────────────────────────────────────────────────────────────┤</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Singapore MAS           │ Permitting long-lived AI CLI OAuth tokens to reside in       │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ (AI Framework / TRM)    │ unmonitored dev home dirs, violating credential segregation. │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">├─────────────────────────┼──────────────────────────────────────────────────────────────┤</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ United States CISA      │ Relying solely on egress inspection while zero-C2 exploits   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ (KEV / NIST SP 800-53)  │ exfiltrate data through synchronous inbound responses.       │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">├─────────────────────────┼──────────────────────────────────────────────────────────────┤</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ European Union          │ Dev-server RCEs bridging corporate Git and cloud environments│</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ (DORA Articles 9 &amp; 10)  │ completely collapsing dev-to-production logical segregation. │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">└─────────────────────────┴──────────────────────────────────────────────────────────────┘</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Hong Kong HKMA C-RAF 2.0 and SFC Circular 26EC32</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The Hong Kong Monetary Authority (HKMA) Cybersecurity Fortification Initiative 2.0, through the Cyber Resilience Assessment Framework (C-RAF 2.0), establishes clear mandates regarding software supply-chain integrity under Subdomain 3.4 (Security by Design) and Section 6.2.8. Concurrently, the Securities and Futures Commission (SFC) Circular 26EC32 (specifically paragraph 6) requires licensed corporations to maintain comprehensive, up-to-date inventories of third-party software components and enforce proactive vulnerability management throughout the system development life cycle (Safeguard).</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The compliance failure occurs when financial institutions restrict Software Bill of Materials (SBOM) tracking exclusively to production runtime packages, systematically classifying front-end development dependencies such as Vite as &quot;non-production developer utilities.&quot; When an unpatched, KEV-listed RCE persists within an organization&#039;s engineering environment adjacent to production-scoped AI coding credentials, the institution violates core C-RAF 2.0 security-by-design standards. Regulatory examiners expect continuous vulnerability discovery mechanisms that encompass development frameworks and developer-workstation environments.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Singapore MAS Guidelines on AI Risk Management and MAS TRM Guidelines</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The Monetary Authority of Singapore (MAS) published its Guidelines on AI Risk Management on October 7, 2026, explicitly anchoring AI governance to the established MAS Technology Risk Management (TRM) Guidelines (BankingNewsAI). This integration subjects AI tools to the TRM framework&#039;s requirements for secure software development, third-party component validation, API governance, and privileged access management.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The widespread deployment of autonomous coding CLIs that store unencrypted or long-lived OAuth tokens in local directories violates MAS TRM expectations regarding privileged credential protection and environment segregation (Section 8 and Section 11). TRM guidelines mandate that administrative credentials, service tokens, and cryptographic keys must be secured with access controls that prevent unauthorized extraction. Allowing developer workstations to house persistent, unmonitored AI tokens alongside production AWS and Kubernetes secrets creates an unmitigated access aggregation risk, exposing institutions to formal supervisory sanctions during MAS technology risk audits.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">U.S. CISA KEV Remediation Discipline and NIST SP 800-53 SC-18 / ZTMM</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The addition of CVE-2026-140097 to CISA&#039;s KEV catalog on December 11, 2026, accompanied by an emergency remediation deadline of December 14, 2026, established clear expectations for critical infrastructure defense. For financial institutions aligning with Federal Financial Institutions Examination Council (FFIEC) standards and NIST Special Publication 800-53 (specifically control families SC-18 for Mobile Code and SA-11 for Developer Testing), this vulnerability demonstrates why perimeter-focused defense models fall short of regulatory expectations (Aviatrix).</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">CISA&#039;s Zero Trust Maturity Model (ZTMM) requires organizations to assume the presence of internal network adversaries and enforce continuous session validation. When financial institutions rely heavily on outbound egress inspection while failing to monitor inbound developer network requests, they expose major operational gaps. Regulatory scrutiny focuses on how institutions validate the integrity of internal developer subnets, manage developer workstation privilege boundaries, and maintain audit trails over non-browser HTTP endpoints.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">EU DORA: Environment Segregation and Privileged Access Controls</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Under the European Union&#039;s Digital Operational Resilience Act (DORA), financial entities are subject to strict regulatory technical standards regarding ICT risk management frameworks. Articles 9 and 10 of DORA mandate strict logical and network segregation between development, testing, and production environments, alongside controls to prevent unauthorized data exfiltration and credential escalation.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The CVE-2026-140097 attack chain effectively neutralizes these environment boundaries. When an AI coding CLI operating on a developer&#039;s workstation possesses active sessions capable of reading internal source code, altering configurations, and accessing production cloud infrastructure via ~/.aws or ~/.kube/config, compromising the local build server compromises the entire control chain. A vulnerability originating within a local development tool translates directly into production access, violating DORA requirements for verifiable environment segregation and exposure isolation.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Table 2: Substantive Regulatory Collisions — Dev-Server RCEs and AI Coding CLI Credential Exposure</p>
+<div class="my-4 p-4 bg-navy-card/60 border border-white/10 rounded-sm space-y-1.5 text-sm text-slate-200"><div class="font-bold text-white">Regime &amp; Provision</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Core Institutional Mandate</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Collision with CVE-2026-140097 / AI CLI Sprawl</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Required Engineering Control</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Hong Kong HKMA C-RAF 2.0 (Subdomain 3.4) &amp; SFC 26EC32 (Para 6)</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Enforce Security-by-Design lifecycles and maintain complete, accurate SBOM inventories for all software dependencies.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Excluding front-end dev dependencies from SBOMs leaves KEV-grade RCEs unpatched adjacent to privileged AI credentials.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Integrate devDependencies into continuous automated SBOM pipelines; enforce automated patch verification across dev tools.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Singapore MAS AI Risk Guidelines (Oct 2026) &amp; MAS TRM Guidelines</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Implement secure development, strict access control, and robust API/token segregation across all AI deployments.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Storing long-lived AI CLI OAuth sessions in developer home directories creates unmonitored credential vaults.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Deploy centralized Enterprise AI Gateways; deprecate local OAuth tokens in favor of short-lived, device-bound corporate OIDC.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">U.S. CISA KEV &amp; NIST SP 800-53 (SC-18, SA-11, ZTMM)</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Rapid remediation of actively exploited vulnerabilities; continuous zero-trust validation of internal endpoints.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Zero-C2 exfiltration via inbound HTTP responses bypasses outbound inspection, leaving lateral exploitation undetected.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Enforce loopback-only binding (127.0.0.1) on dev tooling; implement mTLS ingress inspection across internal engineering subnets.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">EU DORA (Regulation 2022/2554, Articles 9 &amp; 10)</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Maintain strict logical, operational, and network segregation between development, testing, and production environments.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Stolen AI CLI sessions bridge local developer hosts directly to corporate Git repositories and production cloud assets.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Migrate development to ephemeral cloud devboxes; isolate developer identities from production deployment roles via just-in-time access.</div></div>
+          </div>
+        </section>
+        <section id="sec-7" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">07</span>
+            <span>Falsification Signals and Practical Playbook</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">To ensure governance programs remain adaptable, institutions must monitor threat evolution while executing a phased technical remediation plan.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Three Falsifiable Signals to Watch in Q1 2027</p>
+          </div>
+        </section>
+        <section id="sec-8" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">08</span>
+            <span>Transition to Hardware-Backed, Ephemeral AI CLI Authentication</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Hypothesis: Leading foundation-model providers (Anthropic, OpenAI, Google) will deprecate plaintext, filesystem-based OAuth token caching within user home directories in response to active exploitation campaigns.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Falsification Metric: If by March 31, 2027, the primary CLI tools for Claude Code, Codex, and Gemini still store persistent refresh tokens within plaintext user profiles (~/) rather than enforcing hardware-bound (FIDO2/Secure Enclave) authentication or ephemeral, in-memory corporate OIDC tokens, this defensive shift will have failed to materialize, requiring security teams to maintain aggressive custom host-monitoring controls.</p>
+          </div>
+        </section>
+        <section id="sec-9" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">09</span>
+            <span>Acceleration of Developer Tool Exploitation for AI Quota Monetization</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Hypothesis: Cybercriminal syndicates will expand targeting beyond Vite, actively identifying and weaponizing RCEs across adjacent build tools (e.g., Webpack dev server, Next.js internal endpoints, and Model Context Protocol dev servers) explicitly to monetize stolen enterprise AI compute subscriptions.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Falsification Metric: If global threat intelligence feeds report no new initial-access campaigns targeting front-end development tooling or Model Context Protocol (MCP) implementations for AI inference resale by the end of Q1 2027, the Vite campaign may be assessed as an isolated incident rather than an emerging systemic threat vector.</p>
+          </div>
+        </section>
+        <section id="sec-10" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">10</span>
+            <span>Expansion of Regulatory Audit Scopes to Development Dependencies</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Hypothesis: Financial supervisory authorities (HKMA, MAS, European Central Bank under DORA) will expand cybersecurity inspection scopes to evaluate whether institutions track and patch development-only dependencies (devDependencies).</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Falsification Metric: If formal regulatory examination findings and cybersecurity circulars issued throughout Q1 2027 remain focused exclusively on production application runtime components, internal GRC initiatives may face challenges securing budget to monitor non-production development environments.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Phased 30/60/90-Day Enterprise Remediation Playbook</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">┌────────────────────────────────────────────────────────────────────────────────────────┐</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Institutional Response Roadmap: 30 / 60 / 90 Days                                     │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">├────────────────────────────────────────────────────────────────────────────────────────┤</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Days 1–7: Immediate Incident Triage &amp; Compromise Containment                           │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Network scan for exposed Vite instances (<code class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10 font-mono text-xs text-cyan-300">--host</code>, <code class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10 font-mono text-xs text-cyan-300">server.host</code>, port 5173).        │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Mandatory patch upgrade to Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5/8.2.6, 8.3.7, 1.5.1.     │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Inspect logs for <code class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10 font-mono text-xs text-cyan-300">/_sw_rpc</code> probes across 48 identified relay IPs.                   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • For confirmed exposures: terminate instance, scrub <code class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10 font-mono text-xs text-cyan-300">authorized_keys</code>, revoke AI      │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   sessions (Claude, Codex, Gemini), rotate all AWS IAM, Kubeconfig, and .env* secrets. │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">├────────────────────────────────────────────────────────────────────────────────────────┤</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Days 8–30: AppSec &amp; IAM Technical Hardening                                            │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Push MDM policy enforcing strict loopback binding (<code class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10 font-mono text-xs text-cyan-300">127.0.0.1</code>) on all dev tools.   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Strip passwordless <code class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10 font-mono text-xs text-cyan-300">sudo</code> privileges and revoke unprivileged Docker socket access.   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Implement corporate AI Gateway routing for all developer CLI traffic with short-     │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│   lived tokens, device binding, and real-time spend anomaly alerting.                  │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">├────────────────────────────────────────────────────────────────────────────────────────┤</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ Days 31–90: Strategic GRC Alignment &amp; Zero-Trust Architecture Migration               │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Expand SBOM scanning pipelines to incorporate <code class="px-1.5 py-0.5 rounded bg-white/5 border border-white/10 font-mono text-xs text-cyan-300">devDependencies</code> (HKMA/DORA parity).  │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Transition sensitive engineering workflows to network-isolated cloud devboxes.       │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">│ • Establish automated just-in-time (JIT) credential brokering for production access.   │</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">└────────────────────────────────────────────────────────────────────────────────────────┘</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Days 1–7: Immediate Incident Triage (CISOs, SOC &amp; Platform Teams)</p>
+          </div>
+        </section>
+        <section id="sec-11" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">11</span>
+            <span>Discover Exposed Development Interfaces: Execute enterprise-wide vulnerability scans across developer workstation subnets, virtual desktop infrastructure (VDI) pools, cloud development environments, and CI/CD runners to detect active processes listening on ports associated with Vite (default 5173, or custom allocations) bound to 0.0.0.0 or public interfaces.</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <ol class="list-decimal pl-5 my-4 space-y-2.5 text-sm sm:text-base text-slate-200 font-light leading-7">
+  <li><strong class="text-white font-semibold">Mandatory Software Patching:</strong> Force immediate upgrades across all internal source repositories containing Vite dependencies to fixed releases: 6.4.6, 7.3.8, 8.1.7, 8.2.5 (8.2.6 on npm), 8.3.7, or vite-plus 1.5.1 (Elith).</li>
+</ol>
+          </div>
+        </section>
+        <section id="sec-12" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">12</span>
+            <span>Forensic Log and Sensor Audit: Query internal network telemetry, reverse proxy logs, and host event histories for inbound HTTP requests directed at /_sw_rpc or matching anomalous import.meta.glob payload structures, cross-referencing against the 48 identified adversary relay IPs and Lupovis indicator-of-compromise (IoC) lists.</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <ol class="list-decimal pl-5 my-4 space-y-2.5 text-sm sm:text-base text-slate-200 font-light leading-7">
+  <li><strong class="text-white font-semibold">Assume Compromise Protocol:</strong> If a workstation or devbox is confirmed to have exposed an unpatched Vite server across a shared or untrusted network:</li>
+</ol>
+<ul class="list-disc pl-5 my-4 space-y-2.5 text-sm sm:text-base text-slate-200 font-light leading-7">
+  <li>Terminate and decommission the compromised virtual instance or isolate the physical host immediately;</li>
+  <li>Inspect and purge ~/.ssh/authorized_keys for unauthorized public keys;</li>
+  <li>Revoke all active enterprise authentication sessions for Anthropic Claude Code, OpenAI Codex, Google Gemini CLI, and Antigravity at the identity-provider and SaaS-tenant levels;</li>
+  <li>Invalidate and rotate all enterprise cloud access keys (~/.aws), Kubernetes cluster tokens (~/.kube/config), repository personal access tokens (PATs), and secrets stored in local .env* files.</li>
+</ul>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Days 8–30: AppSec &amp; IAM Credential Hardening (AppSec &amp; Platform Teams)</p>
+          </div>
+        </section>
+        <section id="sec-13" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">13</span>
+            <span>Enforce Localhost Binding by Policy: Deploy unified endpoint management (UEM/MDM) configuration profiles that prohibit non-loopback network bindings (0.0.0.0) for Node.js development processes, blocking unauthorized flags via corporate configuration defaults.</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <ol class="list-decimal pl-5 my-4 space-y-2.5 text-sm sm:text-base text-slate-200 font-light leading-7">
+  <li><strong class="text-white font-semibold">Eliminate Workstation Privilege Escalation Conduits:</strong> Audit standard developer endpoint images to ensure the removal of passwordless administrative access (sudo -n). Restrict access to the Docker daemon socket (docker.sock), mandating rootless container engines (such as Podman or Rootless Docker) to prevent container escape and host filesystem compromise.</li>
+</ol>
+          </div>
+        </section>
+        <section id="sec-14" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">14</span>
+            <span>Deploy Centralized AI Model Gateways: Implement an internal enterprise AI proxy through which all coding agent traffic must route. Configure the gateway to ingest short-lived, corporate SSO-backed tokens, removing persistent, static provider API keys from local developer filesystems.</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <ol class="list-decimal pl-5 my-4 space-y-2.5 text-sm sm:text-base text-slate-200 font-light leading-7">
+  <li><strong class="text-white font-semibold">Automate Consumption Anomaly Detection:</strong> Configure real-time spend and usage alerts within the enterprise AI gateway to detect token consumption surges, continuous off-hours queries, or sudden geographic anomalies, triggering automated session revocation.</li>
+</ol>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Days 31–90: GRC, Governance, and Architecture Realignment (GRC, BISOs &amp; Infrastructure Teams)</p>
+          </div>
+        </section>
+        <section id="sec-15" class="pt-6 border-t border-white/5 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
+            <span class="text-xs font-mono text-cyan-400 font-bold">15</span>
+            <span>Expand SBOM Scopes to Development Dependencies: Update third-party software governance and application risk management standards to require comprehensive SBOM tracking for both production runtime libraries and development-phase dependencies (devDependencies). Ensure this inventory aligns with HKMA C-RAF 2.0, SFC Circular 26EC32, and MAS TRM compliance baselines.</span>
+          </h2>
+          <div class="prose prose-invert max-w-none text-slate-300">
+            <ol class="list-decimal pl-5 my-4 space-y-2.5 text-sm sm:text-base text-slate-200 font-light leading-7">
+  <li><strong class="text-white font-semibold">Transition to Ephemeral Cloud Development Environments:</strong> Accelerate migration programs moving development workflows from local physical endpoints to centrally managed, ephemeral cloud devboxes. Ensure these environments lack direct inbound public internet routability, enforce strict egress controls, and utilize non-persistent storage models that discard state upon session termination.</li>
+</ol>
+          </div>
+        </section>
+                </div>
+
+                <!-- Tiered Conversion Strip (Low-Friction Secondary Asset Preview) -->
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-3 p-4 bg-white/[0.03] border border-white/10 rounded-sm text-xs font-mono">
+                    <span class="text-slate-300">Need immediate sign-off material for your Risk Committee?</span>
+                    <a href="../sample-executive-summary.html" class="text-cyan-400 hover:text-cyan-300 underline font-bold shrink-0 transition-colors">
+                        Inspect 1-Page Board-Ready Memo Sample →
+                    </a>
+                </div>
+
+                <!-- Bottom Conversion Intake Strip -->
+                <div class="my-8 p-6 bg-navy-card/80 border border-white/10 rounded-sm flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs shadow-lg min-w-0 w-full">
+                    <div class="space-y-1 text-center sm:text-left min-w-0">
+                        <div class="text-cyan-400 font-bold flex items-center justify-center sm:justify-start gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                            <span>Ready to deploy this architecture under Hong Kong supervision?</span>
+                        </div>
+                        <p class="text-slate-400 text-[11px] font-sans">
+                            Request a complimentary first regulatory compilation for your team under bilateral Mutual NDA.
+                        </p>
+                    </div>
+                    <a href="../contact.html?ref=alt-2026-12-15&focus=Enterprise%20Financial%20AI%20Governance%20%26%20Containment%20Baseline" class="btn-cyan px-6 py-2.5 uppercase tracking-wider font-bold shrink-0 shadow-md w-full sm:w-auto text-center">
+                        Request Free Compilation →
+                    </a>
+                </div>
+
+                <!-- Institutional Lead Generation Conversion Card -->
+                <section class="mt-16 p-8 sm:p-10 bg-gradient-to-br from-navy-card via-midnight to-navy-card border border-cyan-500/40 rounded-sm space-y-6 shadow-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-cyan-950/60 border border-cyan-500/40 rounded text-cyan-300 text-xs font-mono font-bold uppercase tracking-wider">
+                        <span>⚡</span>
+                        <span>Institutional Assurance &amp; Regulatory Compilation</span>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight font-mono">
+                            Operationalise This Research in Your Financial AI Stack.
+                        </h2>
+                        <p class="text-sm text-slate-300 font-light leading-relaxed">
+                            AI LING ADVISORY compiles these frontier regulatory principles and containment safeguards into deterministic 100% local or In-VPC control baselines. If your team has an AI project waiting for compliance approval, your first regulatory compilation is on us under bilateral Mutual NDA.
+                        </p>
+                    </div>
+
+                    <div class="grid sm:grid-cols-3 gap-4 font-mono text-xs text-slate-300 border-y border-white/10 py-5">
+                        <div>
+                            <div class="text-cyan-400 font-bold">✓ Dual-Format Matrix</div>
+                            <div class="text-slate-400 text-[11px]">RFC 4180 CSV + Jira Acceptance</div>
+                        </div>
+                        <div>
+                            <div class="text-emerald-400 font-bold">✓ Negative Proof</div>
+                            <div class="text-slate-400 text-[11px]">Eliminate scope bloat day 1</div>
+                        </div>
+                        <div>
+                            <div class="text-white font-bold">✓ Attested Hash</div>
+                            <div class="text-slate-400 text-[11px]">SHA-256 for Board &amp; Regulators</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                        <div class="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
+                            <a href="../contact.html?ref=alt-2026-12-15&focus=Enterprise%20Financial%20AI%20Governance%20%26%20Containment%20Baseline" class="w-full sm:w-auto btn-cyan px-8 py-3.5 text-xs font-mono uppercase tracking-wider text-center">
+                                Get Your First Compilation Free →
+                            </a>
+                            <a href="../sample-executive-summary.html" class="text-cyan-400 hover:text-cyan-300 text-xs font-mono underline font-bold px-2 py-1 text-center transition-colors">
+                                Inspect 1-Page Board-Ready Memo Sample →
+                            </a>
+                        </div>
+                        <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
+                            Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Next / Prev Article Navigation -->
+                <nav class="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 font-mono text-xs w-full min-w-0">
+                    
+                    <a href="./alt-2026-12-14.html" class="p-4 bg-white/[0.02] border border-white/10 hover:border-cyan-400 rounded-sm w-full sm:w-1/2 min-w-0 max-w-full text-left group transition-colors">
+                        <span class="text-slate-500 text-[10px] uppercase block mb-1">← Previous Briefing</span>
+                        <span class="text-slate-200 group-hover:text-cyan-300 font-bold block truncate">The One-Hour Agent Revocation Gap &amp; $10M+ Losses</span>
+                    </a>
+
+                    
+                    <a href="./alt-2026-pcpd-data-drift.html" class="p-4 bg-white/[0.02] border border-white/10 hover:border-cyan-400 rounded-sm w-full sm:w-1/2 min-w-0 max-w-full text-right group transition-colors">
+                        <span class="text-slate-500 text-[10px] uppercase block mb-1">Next Briefing →</span>
+                        <span class="text-slate-200 group-hover:text-cyan-300 font-bold block truncate">PCPD Model Personal Data Protection Framework: Mitigating Day-2 Compliance Drift in Financial Desks</span>
+                    </a>
+                </nav>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-20 py-12 border-t border-white/10 bg-[#050811] font-mono text-xs text-slate-400">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                © 2026 AI LING ADVISORY LIMITED. Unit 2904-05, 29/F, Universal Trade Centre, Central, Hong Kong SAR.
+            </div>
+            <div class="flex gap-6">
+                <a href="../index.html" class="hover:text-cyan-400 transition-colors">Home</a>
+                <a href="./index.html" class="hover:text-cyan-400 transition-colors">Think Tank Vault</a>
+                <a href="../about.html" class="hover:text-cyan-400 transition-colors">About</a>
+                <a href="../contact.html" class="hover:text-cyan-400 transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
