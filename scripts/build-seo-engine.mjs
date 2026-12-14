@@ -426,6 +426,9 @@ episodes.forEach((ep, index) => {
   const url = `https://www.ailingadvisory.com/dispatches/${ep.id}.html`;
   const tags = ep.tags || ['Agentic AI', 'Model Risk'];
   const audioUrl = (!isCornerstone && ep.audioUrl) ? ep.audioUrl : '';
+  const cnAudioUrl = (!isCornerstone && ep.cnAudioUrl) ? ep.cnAudioUrl : '';
+  const cnDurationFormatted = ep.cnDurationFormatted || '15:00';
+  const cnTitle = ep.cnTitle || '';
   const durationFormatted = ep.durationFormatted || '25:00';
   const wordCount = ep.wordCount || 2500;
   const readTimeMin = ep.readTimeMin || 10;
@@ -786,22 +789,61 @@ episodes.forEach((ep, index) => {
                 </div>
 
                 ${audioUrl ? `
-                <!-- Audio Briefing Player -->
-                <div class="p-6 bg-navy-card/80 border border-cyan-500/30 rounded-sm space-y-3">
-                    <div class="flex items-center justify-between text-xs font-mono">
+                <!-- Audio Briefing Player${cnAudioUrl ? ' (Bilingual EN / 中文)' : ''} -->
+                <div class="p-6 bg-navy-card/80 border border-cyan-500/30 rounded-sm space-y-3" id="audio-briefing-card">
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
                         <span class="text-cyan-400 font-bold flex items-center gap-2">
                             <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
-                            EXECUTIVE AUDIO BRIEFING (${durationFormatted})
+                            <span id="audio-briefing-label">EXECUTIVE AUDIO BRIEFING (${durationFormatted})</span>
                         </span>
-                        <a href="${audioUrl}" download class="text-slate-400 hover:text-white transition-colors">
-                            Download Audio ⬇
-                        </a>
+                        <div class="flex items-center gap-3">
+                            ${cnAudioUrl ? `
+                            <div class="inline-flex rounded-sm border border-white/15 bg-midnight/80 p-0.5 text-[11px]" role="group" aria-label="Audio Language">
+                                <button type="button" id="audio-lang-en" data-lang="en" class="px-2.5 py-0.5 rounded-sm bg-cyan-500 text-midnight font-bold transition-colors cursor-pointer">EN</button>
+                                <button type="button" id="audio-lang-cn" data-lang="cn" class="px-2.5 py-0.5 rounded-sm text-slate-300 hover:text-white transition-colors cursor-pointer">中文</button>
+                            </div>` : ''}
+                            <a id="audio-briefing-download" href="${audioUrl}" download class="text-slate-400 hover:text-white transition-colors">
+                                Download Audio ⬇
+                            </a>
+                        </div>
                     </div>
-                    <audio controls class="w-full accent-cyan-400" preload="metadata">
+                    ${cnAudioUrl && cnTitle ? `<div id="audio-briefing-cn-title" class="hidden text-xs text-slate-300 font-sans">${escapeHtml(cnTitle)}</div>` : ''}
+                    <audio id="audio-briefing-player" controls class="w-full accent-cyan-400" preload="metadata">
                         <source src="${audioUrl}" type="audio/mp4">
                         <source src="${audioUrl}" type="audio/mpeg">
                         Your browser does not support the audio element.
                     </audio>
+                    ${cnAudioUrl ? `
+                    <script>
+                    (function () {
+                        var tracks = {
+                            en: { url: ${JSON.stringify(audioUrl)}, label: ${JSON.stringify(`EXECUTIVE AUDIO BRIEFING (${durationFormatted})`)} },
+                            cn: { url: ${JSON.stringify(cnAudioUrl)}, label: ${JSON.stringify(`中文深度音频导读 (${cnDurationFormatted})`)} }
+                        };
+                        var player = document.getElementById('audio-briefing-player');
+                        var labelEl = document.getElementById('audio-briefing-label');
+                        var dlEl = document.getElementById('audio-briefing-download');
+                        var cnTitleEl = document.getElementById('audio-briefing-cn-title');
+                        var btnEn = document.getElementById('audio-lang-en');
+                        var btnCn = document.getElementById('audio-lang-cn');
+                        if (!player || !btnEn || !btnCn) return;
+                        function setLang(lang) {
+                            var t = tracks[lang] || tracks.en;
+                            var wasPlaying = !player.paused;
+                            player.pause();
+                            player.src = t.url;
+                            player.load();
+                            if (labelEl) labelEl.textContent = t.label;
+                            if (dlEl) dlEl.href = t.url;
+                            if (cnTitleEl) cnTitleEl.classList.toggle('hidden', lang !== 'cn');
+                            btnEn.className = lang === 'en' ? 'px-2.5 py-0.5 rounded-sm bg-cyan-500 text-midnight font-bold transition-colors cursor-pointer' : 'px-2.5 py-0.5 rounded-sm text-slate-300 hover:text-white transition-colors cursor-pointer';
+                            btnCn.className = lang === 'cn' ? 'px-2.5 py-0.5 rounded-sm bg-cyan-500 text-midnight font-bold transition-colors cursor-pointer' : 'px-2.5 py-0.5 rounded-sm text-slate-300 hover:text-white transition-colors cursor-pointer';
+                            if (wasPlaying) player.play().catch(function(){});
+                        }
+                        btnEn.addEventListener('click', function () { setLang('en'); });
+                        btnCn.addEventListener('click', function () { setLang('cn'); });
+                    })();
+                    </script>` : ''}
                 </div>` : ''}
 
                 <!-- Body Sections -->

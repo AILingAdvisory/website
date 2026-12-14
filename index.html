@@ -233,6 +233,10 @@
                                       audioUrl: ep.audioUrl || null,
                                       duration: ep.duration || 0,
                                       durationFormatted: ep.durationFormatted || '',
+                                      cnAudioUrl: ep.cnAudioUrl || null,
+                                      cnTitle: ep.cnTitle || null,
+                                      cnDuration: ep.cnDuration || 0,
+                                      cnDurationFormatted: ep.cnDurationFormatted || '',
                                       wordCount: ep.wordCount || 0,
                                       readTimeMin: ep.readTimeMin || 0,
                                       tags: ep.tags || [],
@@ -436,6 +440,8 @@
               ]
           },
 
+          audioLang: 'en',
+
           get currentEpisode() {
               const eps = (this.intelligence && Array.isArray(this.intelligence.episodes)) ? this.intelligence.episodes : [];
               const withAudio = eps.filter(e => Boolean(e && e.audioUrl));
@@ -445,29 +451,72 @@
               return withAudio.length > 0 ? withAudio[0] : null;
           },
 
+          get activeAudioUrl() {
+              const ep = this.currentEpisode;
+              if (!ep) return null;
+              if (this.audioLang === 'cn' && ep.cnAudioUrl) return ep.cnAudioUrl;
+              return ep.audioUrl || null;
+          },
+
+          get activeAudioDurationFormatted() {
+              const ep = this.currentEpisode;
+              if (!ep) return '';
+              if (this.audioLang === 'cn' && ep.cnAudioUrl) return ep.cnDurationFormatted || ep.durationFormatted || '';
+              return ep.durationFormatted || '';
+          },
+
+          switchAudioLang(lang) {
+              const ep = this.currentEpisode;
+              if (!ep) return;
+              const nextLang = (lang === 'cn' && ep.cnAudioUrl) ? 'cn' : 'en';
+              if (this.audioLang === nextLang) return;
+              const wasPlaying = this.isPlaying;
+              this.audioLang = nextLang;
+              this.initAudio();
+              const targetUrl = this.activeAudioUrl;
+              if (targetUrl) {
+                  this.audioEl.pause();
+                  this.audioEl.src = targetUrl;
+                  this.currentTime = 0;
+                  this.duration = nextLang === 'cn' ? (ep.cnDuration || 0) : (ep.duration || 0);
+                  this.audioEl.playbackRate = this.playbackRate;
+                  if (wasPlaying) {
+                      this.audioEl.play().then(() => { this.isPlaying = true; }).catch(() => { this.isPlaying = false; });
+                  } else {
+                      this.isPlaying = false;
+                  }
+              }
+          },
+
           initAudio() {
               if (!this.audioEl) {
                   this.audioEl = new Audio();
                   this.audioEl.preload = 'metadata';
                   this.audioEl.addEventListener('timeupdate', () => {
                       this.currentTime = this.audioEl.currentTime;
-                      this.duration = this.audioEl.duration || (this.currentEpisode ? this.currentEpisode.duration : 0);
+                      const fallbackDur = this.currentEpisode
+                          ? (this.audioLang === 'cn' && this.currentEpisode.cnDuration ? this.currentEpisode.cnDuration : this.currentEpisode.duration)
+                          : 0;
+                      this.duration = this.audioEl.duration || fallbackDur;
                   });
                   this.audioEl.addEventListener('ended', () => {
                       this.isPlaying = false;
                   });
                   this.audioEl.addEventListener('loadedmetadata', () => {
-                      this.duration = this.audioEl.duration || (this.currentEpisode ? this.currentEpisode.duration : 0);
+                      const fallbackDur = this.currentEpisode
+                          ? (this.audioLang === 'cn' && this.currentEpisode.cnDuration ? this.currentEpisode.cnDuration : this.currentEpisode.duration)
+                          : 0;
+                      this.duration = this.audioEl.duration || fallbackDur;
                   });
               }
-              const targetUrl = this.currentEpisode ? this.currentEpisode.audioUrl : null;
+              const targetUrl = this.activeAudioUrl;
               if (targetUrl && (!this.audioEl.src || !this.audioEl.src.includes(targetUrl))) {
                   this.audioEl.src = targetUrl;
               }
           },
 
           togglePlay() {
-              if (!this.currentEpisode || !this.currentEpisode.audioUrl) return;
+              if (!this.currentEpisode || !this.activeAudioUrl) return;
               this.hasInteractedAudio = true;
               this.stickyDismissed = false;
               this.initAudio();
@@ -489,8 +538,9 @@
               this.hasInteractedAudio = true;
               this.stickyDismissed = false;
               this.activeEpIndex = idx;
+              if (!eps[idx].cnAudioUrl) this.audioLang = 'en';
               this.initAudio();
-              this.audioEl.src = eps[idx].audioUrl;
+              this.audioEl.src = this.activeAudioUrl;
               this.currentTime = 0;
               this.audioEl.playbackRate = this.playbackRate;
               this.audioEl.play().then(() => {
@@ -1953,11 +2003,21 @@
                                     </span>
                                     <span class="text-slate-400" x-text="currentEpisode ? currentEpisode.date : ''"></span>
                                 </div>
-                                <div class="text-sm sm:text-base font-bold text-white truncate" x-text="currentEpisode ? currentEpisode.title : ''"></div>
+                                <div class="text-sm sm:text-base font-bold text-white truncate" x-text="currentEpisode ? (audioLang === 'cn' && currentEpisode.cnTitle ? currentEpisode.cnTitle : currentEpisode.title) : ''"></div>
                             </div>
 
                             <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 shrink-0">
                                 <div class="flex items-center gap-3">
+                                    <div x-show="currentEpisode && currentEpisode.cnAudioUrl"
+                                         class="inline-flex rounded-sm border border-white/15 bg-midnight/80 p-0.5 text-[11px] font-mono shrink-0"
+                                         role="group" aria-label="Audio Language">
+                                        <button type="button" @click="switchAudioLang('en')"
+                                                :class="audioLang === 'en' ? 'bg-cyan-500 text-midnight font-bold' : 'text-slate-300 hover:text-white'"
+                                                class="px-2 py-0.5 rounded-sm transition-colors cursor-pointer">EN</button>
+                                        <button type="button" @click="switchAudioLang('cn')"
+                                                :class="audioLang === 'cn' ? 'bg-cyan-500 text-midnight font-bold' : 'text-slate-300 hover:text-white'"
+                                                class="px-2 py-0.5 rounded-sm transition-colors cursor-pointer">中文</button>
+                                    </div>
                                     <button @click="togglePlay()"
                                             type="button"
                                             class="px-4 py-2 rounded-sm bg-cyan-500 hover:bg-cyan-400 text-midnight text-xs font-mono font-bold flex items-center gap-2 shadow-md shadow-cyan-500/20 transition-all active:scale-95 cursor-pointer">
@@ -1972,7 +2032,7 @@
                                         </div>
                                         <div class="flex justify-between text-[10px] font-mono text-slate-400 mt-1">
                                             <span x-text="formatTime(currentTime)">00:00</span>
-                                            <span x-text="duration ? formatTime(duration) : (currentEpisode ? currentEpisode.durationFormatted : '')"></span>
+                                            <span x-text="duration ? formatTime(duration) : activeAudioDurationFormatted"></span>
                                         </div>
                                     </div>
                                     <button @click="cycleSpeed()" type="button" class="px-2 py-1 text-[11px] font-mono font-bold bg-white/5 hover:bg-white/10 text-cyan-300 border border-white/10 rounded transition-colors" title="Playback Speed">
