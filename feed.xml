@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>Heist on Autopilot: Autonomous AI Bank Intrusions</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-16.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Heist on Autopilot: Autonomous AI Bank Intrusions and the Collapse of the Cyber-Fraud Silo</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Heist on Autopilot: Autonomous AI Bank Intrusions and the Collapse of the Cyber-Fraud Silo</itunes:subtitle>
+      <itunes:summary>Heist on Autopilot: Autonomous AI Bank Intrusions and the Collapse of the Cyber-Fraud Silo</itunes:summary>
+      <itunes:duration>16:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-16_Heist-on-Autopilot-Autonomous-AI-Bank-Intrusions.m4a" length="16048000" type="audio/mp4" />
+    </item>
     <item>
       <title>Vite CVE-2026-140097: Stealing AI Coding Logins</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>25:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-27_Dormant-AI-Agents-Zombie-Credentials-Offboarding-Crisis.m4a" length="24832000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Rogue in the Vault: When AI Agents Invade Banks</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-26.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-26.html</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Unvetted AI Agents in Customer Accounts, Autonomous Financial Hallucinations, and the Fight for Delegated Identity</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>Unvetted AI Agents in Customer Accounts, Autonomous Financial Hallucinations, and the Fight for Delegated Identity</itunes:subtitle>
-      <itunes:summary>Unvetted AI Agents in Customer Accounts, Autonomous Financial Hallucinations, and the Fight for Delegated Identity</itunes:summary>
-      <itunes:duration>22:56</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-26_Agentic-Banking-Crisis-Unauthorized-AI-Account-Infiltration.m4a" length="22016000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
