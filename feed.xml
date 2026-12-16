@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>Agentic Banking: Identity, Rails, and Who Decides</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-17.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-17.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer</itunes:subtitle>
+      <itunes:summary>Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer</itunes:summary>
+      <itunes:duration>22:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-17_Agentic-Banking-Identity-Channel-Governance-JPMorgan.m4a" length="21856000" type="audio/mp4" />
+    </item>
     <item>
       <title>Heist on Autopilot: Autonomous AI Bank Intrusions</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-16.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>23:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-28_Anthropic-IPO-S1-Security-Breaches-Training-Pause.m4a" length="22368000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>The Ghost Fleet: When Forgotten AI Holds the Keys</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-27.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-27.html</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Dormant AI Agents, Zombie Credentials, and the Enterprise Agent Offboarding Crisis</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>Dormant AI Agents, Zombie Credentials, and the Enterprise Agent Offboarding Crisis</itunes:subtitle>
-      <itunes:summary>Dormant AI Agents, Zombie Credentials, and the Enterprise Agent Offboarding Crisis</itunes:summary>
-      <itunes:duration>25:52</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-27_Dormant-AI-Agents-Zombie-Credentials-Offboarding-Crisis.m4a" length="24832000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
