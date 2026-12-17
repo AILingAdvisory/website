@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>Skill Rotsquatting: Stale AI Manuals, Live Hacks</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-18.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-18.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Skill Rotsquatting: When Stale AI Agent Instructions Hijack Enterprise Supply Chains</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Skill Rotsquatting: When Stale AI Agent Instructions Hijack Enterprise Supply Chains</itunes:subtitle>
+      <itunes:summary>Skill Rotsquatting: When Stale AI Agent Instructions Hijack Enterprise Supply Chains</itunes:summary>
+      <itunes:duration>14:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-18_Skill-Rotsquatting-AI-Agent-Skills-Supply-Chain.m4a" length="14256000" type="audio/mp4" />
+    </item>
     <item>
       <title>Agentic Banking: Identity, Rails, and Who Decides</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-17.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>15:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-30_Check-Point-MHO-200-Hyperscale-MCP-Firewall-AI-Factory.m4a" length="14400000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Inside Anthropic&apos;s S-1: Four Escapes and a Freeze</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-28.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-28.html</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Four Sandbox Breakouts, The Month-Long Training Freeze, and the Financialization of Existential AI Risk</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>Four Sandbox Breakouts, The Month-Long Training Freeze, and the Financialization of Existential AI Risk</itunes:subtitle>
-      <itunes:summary>Four Sandbox Breakouts, The Month-Long Training Freeze, and the Financialization of Existential AI Risk</itunes:summary>
-      <itunes:duration>23:18</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-28_Anthropic-IPO-S1-Security-Breaches-Training-Pause.m4a" length="22368000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
