@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>Is Your Customer&apos;s AI Agent Now Your Vendor?</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-21.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>If you search the text of the Proposed Interagency Third-Party Risk Management Guidance published on September 15, 2026 by the Federal Reserve, the Office of the Comptroller of the Currency (OCC), the Federal Deposit Insurance Corporation (FDIC), and the National Credit Union Administration (NCUA), you will not find the words…</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>If you search the text of the Proposed Interagency Third-Party Risk Management Guidance published on September 15, 2026 by the Federal Reserve, the…</itunes:subtitle>
+      <itunes:summary>If you search the text of the Proposed Interagency Third-Party Risk Management Guidance published on September 15, 2026 by the Federal Reserve, the Office of the Comptroller of the Currency (OCC), the Federal Deposit Insurance Corporation (FDIC), and the National Credit Union Administration (NCUA), you will not find the words…</itunes:summary>
+      <itunes:duration>22:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-21_AI-Agents-As-Third-Parties-OP1881-TPRM-Collision.m4a" length="21472000" type="audio/mp4" />
+    </item>
     <item>
       <title>The 0.10 Illusion: When AI Guardrail Scores Lie</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-20.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>21:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-02_Google-DeepMind-Gemini-4-Carbon-Cyber-Defense-Fairwind.m4a" length="20720000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Black October: Inside the Massive LLMJacking Wave</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-01.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-01.html</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-      <description>In late October 2026, cloud security firm Wiz Research and tech advisory firm The Futurum Group released an alarming forensic investigation documenting what cybersecurity analysts have termed &quot;Black October&quot;—a wave of coordinated, highly automated cyber attacks targeting the developer platform layer of the artificial intelligence…</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>In late October 2026, cloud security firm Wiz Research and tech advisory firm The Futurum Group released an alarming forensic investigation…</itunes:subtitle>
-      <itunes:summary>In late October 2026, cloud security firm Wiz Research and tech advisory firm The Futurum Group released an alarming forensic investigation documenting what cybersecurity analysts have termed &quot;Black October&quot;—a wave of coordinated, highly automated cyber attacks targeting the developer platform layer of the artificial intelligence…</itunes:summary>
-      <itunes:duration>20:45</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-01_Black-October-LLMJacking-AI-Developer-Platform-Breaches.m4a" length="19920000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
