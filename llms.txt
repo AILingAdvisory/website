@@ -52,7 +52,7 @@
 AI LING ADVISORY publishes daily executive briefings and deep research whitepapers for CROs, CISOs, and General Counsel. The full archive of 99 whitepapers is accessible at https://www.ailingadvisory.com/dispatches/index.html and syndicated via RSS / Podcast feed at https://www.ailingadvisory.com/feed.xml.
 
 Key recent research dispatches:
-- [Podcast Episode Title](https://www.ailingadvisory.com/dispatches/alt-2026-12-20.html): (2026-12-20) Picture a procurement review inside a regional bank's technology committee on Wednesday, December 16, 2026.
+- [The 0.10 Illusion: When AI Guardrail Scores Lie](https://www.ailingadvisory.com/dispatches/alt-2026-12-20.html): (2026-12-20) Picture a procurement review inside a regional bank's technology committee on Wednesday, December 16, 2026.
 - [When Math Expires Faster Than Peer Review](https://www.ailingadvisory.com/dispatches/alt-2026-12-19.html): (2026-12-19) When Math Expires Faster Than Peer Review: Frontier AI, Cryptographic Half-Life, and the Future of Institutional Trust
 - [Skill Rotsquatting: Stale AI Manuals, Live Hacks](https://www.ailingadvisory.com/dispatches/alt-2026-12-18.html): (2026-12-18) Skill Rotsquatting: When Stale AI Agent Instructions Hijack Enterprise Supply Chains
 - [Agentic Banking: Identity, Rails, and Who Decides](https://www.ailingadvisory.com/dispatches/alt-2026-12-17.html): (2026-12-17) Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer
