@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>Podcast Episode Title</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-20.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-20.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Picture a procurement review inside a regional bank&apos;s technology committee on Wednesday, December 16, 2026. On the main screen sits a polished vendor slide deck from the enterprise AI security market: a new class of &quot;intent-based&quot; guardrail language models that promise to read what employees and autonomous agents actually mean, enforce…</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Picture a procurement review inside a regional bank&apos;s technology committee on Wednesday, December 16, 2026.</itunes:subtitle>
+      <itunes:summary>Picture a procurement review inside a regional bank&apos;s technology committee on Wednesday, December 16, 2026. On the main screen sits a polished vendor slide deck from the enterprise AI security market: a new class of &quot;intent-based&quot; guardrail language models that promise to read what employees and autonomous agents actually mean, enforce…</itunes:summary>
+      <itunes:duration>24:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-20_Kendall-W-010-AI-Guardrail-Benchmark-Illusion.m4a" length="23520000" type="audio/mp4" />
+    </item>
     <item>
       <title>When Math Expires Faster Than Peer Review</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-19.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>20:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-01_Black-October-LLMJacking-AI-Developer-Platform-Breaches.m4a" length="19920000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Shielding AI Agents: Inside Fortinet FortiAIGate</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-10-31.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-10-31.html</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
-      <description>On October 30, 2026, cybersecurity global leader Fortinet announced the general availability of the FortiGuard Inline AI Security Service, paired with substantial architectural advancements to its FortiAIGate runtime governance gateway.</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>On October 30, 2026, cybersecurity global leader Fortinet announced the general availability of the FortiGuard Inline AI Security Service, paired…</itunes:subtitle>
-      <itunes:summary>On October 30, 2026, cybersecurity global leader Fortinet announced the general availability of the FortiGuard Inline AI Security Service, paired with substantial architectural advancements to its FortiAIGate runtime governance gateway.</itunes:summary>
-      <itunes:duration>25:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-10-31_Fortinet-FortiAIGate-Inline-AI-Security-MCP-Guardrails.m4a" length="24000000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
