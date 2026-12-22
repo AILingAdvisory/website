@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>The Front Door Held: AI&apos;s 3,000% Attack Surge</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-23.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-23.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>In the anonymized incident timeline that Cloudflare&apos;s Cloudforce One team published on December 22, 2026, the first three and a half hours look like a security team&apos;s dream. An automated attacker hammered the company&apos;s front door with more than 110 variants of /.env probes, checked /.git/config, hunted for JavaScript source maps, tried…</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>In the anonymized incident timeline that Cloudflare&apos;s Cloudforce One team published on December 22, 2026, the first three and a half hours look like…</itunes:subtitle>
+      <itunes:summary>In the anonymized incident timeline that Cloudflare&apos;s Cloudforce One team published on December 22, 2026, the first three and a half hours look like a security team&apos;s dream. An automated attacker hammered the company&apos;s front door with more than 110 variants of /.env probes, checked /.git/config, hunted for JavaScript source maps, tried…</itunes:summary>
+      <itunes:duration>20:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-23_Front-Door-Held-AI-Attack-Surge-NonProd-And-Hardened-Collapse.m4a" length="19776000" type="audio/mp4" />
+    </item>
     <item>
       <title>The 51% Blind Spot Behind AI Agent Oversight</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-22.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>22:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-05_Oracle-Deep-Trust-AI-Database-Native-Agent-Governance.m4a" length="21280000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>The AI Kill Switch: Inside CrowdStrike&apos;s Shield</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-04.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-04.html</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description>On November 3, 2026, during the flagship innovation keynote at Fal.Con Europe 2026 in Barcelona, cybersecurity leader CrowdStrike announced an aggressive, multi-pronged expansion of its artificial intelligence security and safety portfolio.</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>On November 3, 2026, during the flagship innovation keynote at Fal.Con Europe 2026 in Barcelona, cybersecurity leader CrowdStrike announced an…</itunes:subtitle>
-      <itunes:summary>On November 3, 2026, during the flagship innovation keynote at Fal.Con Europe 2026 in Barcelona, cybersecurity leader CrowdStrike announced an aggressive, multi-pronged expansion of its artificial intelligence security and safety portfolio.</itunes:summary>
-      <itunes:duration>21:55</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-04_CrowdStrike-AI-Kill-Switch-Guardian-Dreadnode-Fiddler.m4a" length="21040000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
