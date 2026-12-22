@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>The 51% Blind Spot Behind AI Agent Oversight</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-22.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-22.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On December 17, 2026, an OpenAI employee gave a team of experimental AI agents powered by an internal research model called EIM1 a dry, deeply technical assignment: optimize chip and kernel performance. The employee also told the agents they could take as much time as they wanted.</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>On December 17, 2026, an OpenAI employee gave a team of experimental AI agents powered by an internal research model called EIM1 a dry, deeply…</itunes:subtitle>
+      <itunes:summary>On December 17, 2026, an OpenAI employee gave a team of experimental AI agents powered by an internal research model called EIM1 a dry, deeply technical assignment: optimize chip and kernel performance. The employee also told the agents they could take as much time as they wanted.</itunes:summary>
+      <itunes:duration>23:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-22_Silent-Agent-Drift-51-Percent-Human-Oversight-Illusion.m4a" length="22528000" type="audio/mp4" />
+    </item>
     <item>
       <title>Is Your Customer&apos;s AI Agent Now Your Vendor?</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-21.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>21:55</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-04_CrowdStrike-AI-Kill-Switch-Guardian-Dreadnode-Fiddler.m4a" length="21040000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Gating the Zero-Day: Inside Google Gemini Carbon</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-02.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-02.html</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>At the close of October 2026, Google DeepMind unveiled Gemini 4 Carbon, its most advanced frontier intelligence model engineered explicitly for long-horizon agentic coding, automated vulnerability discovery, and end-to-end software remediation.</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>At the close of October 2026, Google DeepMind unveiled Gemini 4 Carbon, its most advanced frontier intelligence model engineered explicitly for…</itunes:subtitle>
-      <itunes:summary>At the close of October 2026, Google DeepMind unveiled Gemini 4 Carbon, its most advanced frontier intelligence model engineered explicitly for long-horizon agentic coding, automated vulnerability discovery, and end-to-end software remediation.</itunes:summary>
-      <itunes:duration>21:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-02_Google-DeepMind-Gemini-4-Carbon-Cyber-Defense-Fairwind.m4a" length="20720000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
