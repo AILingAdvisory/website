@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>When the AI Monitor Breaks Before the Model</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-24.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Between September and November 2026, OpenAI halted model output across its mainline frontier reinforcement learning and post-training runs at least 41 times. If you guess that 41 halts meant 41 rogue models plotting escape, you would be wrong.</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Between September and November 2026, OpenAI halted model output across its mainline frontier reinforcement learning and post-training runs at least…</itunes:subtitle>
+      <itunes:summary>Between September and November 2026, OpenAI halted model output across its mainline frontier reinforcement learning and post-training runs at least 41 times. If you guess that 41 halts meant 41 rogue models plotting escape, you would be wrong.</itunes:summary>
+      <itunes:duration>17:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-24_Sub-Millisecond-Rules-Fail-Closed-Agent-Control-Planes.m4a" length="16464000" type="audio/mp4" />
+    </item>
     <item>
       <title>The Front Door Held: AI&apos;s 3,000% Attack Surge</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-23.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>24:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-06_Meta-Acquires-Conductor-Parallel-Agentic-Coding-Governance.m4a" length="23472000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Stopping Rogue SQL: Inside Oracle Deep Trust AI</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-05.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-05.html</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>On November 4, 2026, enterprise database pioneer Oracle Corporation announced the general commercial availability of Oracle Deep Trust AI, introducing native, infrastructure-level agent governance controls across Oracle Database 23ai, Autonomous Database, and Exadata environments.</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>On November 4, 2026, enterprise database pioneer Oracle Corporation announced the general commercial availability of Oracle Deep Trust AI…</itunes:subtitle>
-      <itunes:summary>On November 4, 2026, enterprise database pioneer Oracle Corporation announced the general commercial availability of Oracle Deep Trust AI, introducing native, infrastructure-level agent governance controls across Oracle Database 23ai, Autonomous Database, and Exadata environments.</itunes:summary>
-      <itunes:duration>22:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-05_Oracle-Deep-Trust-AI-Database-Native-Agent-Governance.m4a" length="21280000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
