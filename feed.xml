@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,19 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>The Price of Fire: Why AI Inflates Safety Costs</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-25.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-25.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>At midnight on December 24, 2026, while most corporate IT teams were shutting down their laptops for the holidays, Australian print-management vendor PaperCut published an unusual advance advisory (Rescana).</description>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>At midnight on December 24, 2026, while most corporate IT teams were shutting down their laptops for the holidays, Australian print-management…</itunes:subtitle>
+      <itunes:summary>At midnight on December 24, 2026, while most corporate IT teams were shutting down their laptops for the holidays, Australian print-management vendor PaperCut published an unusual advance advisory (Rescana).</itunes:summary>
+      <itunes:duration>24:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-25_Horizon_The-Price-Of-Fire-Rising-Cost-Of-Staying-Safe.m4a" length="23424000" type="audio/mp4" />
+    </item>
     <item>
       <title>When the AI Monitor Breaks Before the Model</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-24.html</link>
@@ -658,19 +671,6 @@
       <itunes:duration>11:44</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-07_OpenAI-GPT-6-Cyber-Autonomous-Vulnerability-Exploit-Gating.m4a" length="11264000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>The Coding Swarm Race: Meta Acquires Conductor</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-06.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-06.html</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Between November 4 and November 5, 2026, the global artificial intelligence landscape witnessed a seismic consolidation across the developer software toolchain. Meta Platforms officially confirmed its acquisition of Conductor, the high-flying AI coding startup that pioneered parallel workspace orchestration for autonomous software…</description>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>Between November 4 and November 5, 2026, the global artificial intelligence landscape witnessed a seismic consolidation across the developer…</itunes:subtitle>
-      <itunes:summary>Between November 4 and November 5, 2026, the global artificial intelligence landscape witnessed a seismic consolidation across the developer software toolchain. Meta Platforms officially confirmed its acquisition of Conductor, the high-flying AI coding startup that pioneered parallel workspace orchestration for autonomous software…</itunes:summary>
-      <itunes:duration>24:27</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-06_Meta-Acquires-Conductor-Parallel-Agentic-Coding-Governance.m4a" length="23472000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
