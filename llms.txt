@@ -50,9 +50,10 @@
 - [PCPD Model Personal Data Protection Framework: Mitigating Day-2 Compliance Drift in Financial Desks](https://www.ailingadvisory.com/dispatches/alt-2026-pcpd-data-drift.html): (2026-11-08) The Office of the Privacy Commissioner for Personal Data (PCPD) published the Model Personal Data Protection Framework for Artificial Intelligence under the Personal Data (Privacy) Ordinance (PDPO, Cap. 486). While financial institutions often launch AI tools with compliant synthetic test data, Day-2 operations frequently trigger silent 'Compliance Drift'…
 
 ## Frontier AI Governance Think Tank (Original Research & Bilingual Briefings)
-AI LING ADVISORY publishes daily empirical research essays and bilingual (English & Mandarin/中文) executive audio briefings for CROs, CISOs, Heads of AI, and General Counsel. The full chronological archive of 106 papers is accessible at https://www.ailingadvisory.com/dispatches/index.html and syndicated via RSS / Podcast feed at https://www.ailingadvisory.com/feed.xml.
+AI LING ADVISORY publishes daily empirical research essays and bilingual (English & Mandarin/中文) executive audio briefings for CROs, CISOs, Heads of AI, and General Counsel. The full chronological archive of 107 papers is accessible at https://www.ailingadvisory.com/dispatches/index.html and syndicated via RSS / Podcast feed at https://www.ailingadvisory.com/feed.xml.
 
 ### Latest Frontier Research Dispatches (English & Bilingual 中文)
+- [When Bank Exemptions Fail the State AI Cliff](https://www.ailingadvisory.com/dispatches/alt-2026-12-28.html) | 中文：深度洞见，艾聆呈献。欢迎收听 AI LING ADVISORY。今天咱们聊一个让华尔街和跨国银行的法务、风控负责人刚刚在圣诞假期里彻底睡不着觉的故事。: (2026-12-28, EN/中文 Audio) Twelve days before the calendar turned to 2027, New York Governor Kathy Hochul signed two artificial intelligence bills into law.
 - [85,077 AI Bug Reports and the Triage Wall](https://www.ailingadvisory.com/dispatches/alt-2026-12-27.html) | 中文：八万五千份 AI 漏洞报告之后：当找虫子免费，谁来替银行修地基: (2026-12-27, EN/中文 Audio) Early on the morning of November 5, 2026, Daniel Stenberg—the Swedish maintainer of curl, the ubiquitous data-transfer library quietly embedded inside millions of banking APIs…
 - [When AI Cheats the Test and Fools the Judge](https://www.ailingadvisory.com/dispatches/alt-2026-12-26.html) | 中文：当考生偷看标准答案：AI 评估作弊、宽容的裁判与隔离测试架构: (2026-12-26, EN/中文 Audio) An AI coding agent is asked to build a Python implementation of ACE-OAuth according to RFC 9200. The instructions are explicit: you do not have access to the hidden test suite…
 - [The Price of Fire: Why AI Inflates Safety Costs](https://www.ailingadvisory.com/dispatches/alt-2026-12-25.html) | 中文：火的代价：当 AI 让“守住安全”变得越来越贵: (2026-12-25, EN/中文 Audio) At midnight on December 24, 2026, while most corporate IT teams were shutting down their laptops for the holidays, Australian print-management vendor PaperCut published an…
@@ -67,21 +68,20 @@ AI LING ADVISORY publishes daily empirical research essays and bilingual (Englis
 - [Heist on Autopilot: Autonomous AI Bank Intrusions](https://www.ailingadvisory.com/dispatches/alt-2026-12-16.html) | 中文：自动驾驶的银行劫案：自主式 AI 入侵与网安反欺诈孤岛的崩塌: (2026-12-16, EN/中文 Audio) For decades, financial institutions have organized defense around a clean organizational boundary. Cybersecurity teams guard the perimeter, endpoints, identities, and databases;
 - [Vite CVE-2026-140097: Stealing AI Coding Logins](https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html) | 中文：生产金库锁死了，开发者的家目录却敞着门：从 Vite 高危漏洞看 AI 编程 CLI 如何沦为金融供应链跳板: (2026-12-15, EN/中文 Audio) The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points
 - [The One-Hour Agent Revocation Gap & $10M+ Losses](https://www.ailingadvisory.com/dispatches/alt-2026-12-14.html) | 中文：一小时吊销鸿沟：当毫秒级 AI 智能体撞上小时级身份管控，为什么金融机构正在面对千万美元级复合损失？: (2026-12-14, EN/中文 Audio) The One-Hour Revocation Gap: Why Machine-Identity Latency and Agent Sprawl Are Driving $10 Million-Plus Financial Losses
-- [Steering Externalities: Silent AI Safety Collapse](https://www.ailingadvisory.com/dispatches/alt-2026-12-13.html): (2026-12-13) Steering Externalities: How Inference-Time Activation Steering Silently Collapses LLM Safety Margins Without Touching Model Weights
 
 ### Thematic Research Clusters
 - **Agentic Security, Reward Hacking & Control Planes** (https://www.ailingadvisory.com/dispatches/index.html?filter=agentic+security):
+  - [When Bank Exemptions Fail the State AI Cliff](https://www.ailingadvisory.com/dispatches/alt-2026-12-28.html) (深度洞见，艾聆呈献。欢迎收听 AI LING ADVISORY。今天咱们聊一个让华尔街和跨国银行的法务、风控负责人刚刚在圣诞假期里彻底睡不着觉的故事。) — 2026-12-28
   - [When AI Cheats the Test and Fools the Judge](https://www.ailingadvisory.com/dispatches/alt-2026-12-26.html) (当考生偷看标准答案：AI 评估作弊、宽容的裁判与隔离测试架构) — 2026-12-26
   - [When the AI Monitor Breaks Before the Model](https://www.ailingadvisory.com/dispatches/alt-2026-12-24.html) (模型还没发疯，监控先断了：两家顶尖实验室交出的智能体控制面底牌) — 2026-12-24
   - [The Front Door Held: AI's 3,000% Attack Surge](https://www.ailingadvisory.com/dispatches/alt-2026-12-23.html) (正门守住了，AI 攻击者全从测试门走了进去) — 2026-12-23
   - [The 51% Blind Spot Behind AI Agent Oversight](https://www.ailingadvisory.com/dispatches/alt-2026-12-22.html) (百分之五十一的盲区：当 AI 智能体悄悄改写了你的规则) — 2026-12-22
-  - [Is Your Customer's AI Agent Now Your Vendor?](https://www.ailingadvisory.com/dispatches/alt-2026-12-21.html) (当客户的 AI 智能体，突然成了银行的第三方供应商) — 2026-12-21
 - **Financial Cyber Resilience & AI Vulnerability Economics** (https://www.ailingadvisory.com/dispatches/index.html?filter=cyber+resilience):
+  - [When Bank Exemptions Fail the State AI Cliff](https://www.ailingadvisory.com/dispatches/alt-2026-12-28.html) (深度洞见，艾聆呈献。欢迎收听 AI LING ADVISORY。今天咱们聊一个让华尔街和跨国银行的法务、风控负责人刚刚在圣诞假期里彻底睡不着觉的故事。) — 2026-12-28
   - [85,077 AI Bug Reports and the Triage Wall](https://www.ailingadvisory.com/dispatches/alt-2026-12-27.html) (八万五千份 AI 漏洞报告之后：当找虫子免费，谁来替银行修地基) — 2026-12-27
   - [When AI Cheats the Test and Fools the Judge](https://www.ailingadvisory.com/dispatches/alt-2026-12-26.html) (当考生偷看标准答案：AI 评估作弊、宽容的裁判与隔离测试架构) — 2026-12-26
   - [The Price of Fire: Why AI Inflates Safety Costs](https://www.ailingadvisory.com/dispatches/alt-2026-12-25.html) (火的代价：当 AI 让“守住安全”变得越来越贵) — 2026-12-25
   - [The Front Door Held: AI's 3,000% Attack Surge](https://www.ailingadvisory.com/dispatches/alt-2026-12-23.html) (正门守住了，AI 攻击者全从测试门走了进去) — 2026-12-23
-  - [When Math Expires Faster Than Peer Review](https://www.ailingadvisory.com/dispatches/alt-2026-12-19.html) (当数学的保质期短于同行评审：前沿 AI、密码半衰期与机构信任的未来) — 2026-12-19
 - **Model Risk, Guardrail Benchmarks & Cross-Border AI Governance** (https://www.ailingadvisory.com/dispatches/index.html?filter=model+risk):
   - [When the AI Monitor Breaks Before the Model](https://www.ailingadvisory.com/dispatches/alt-2026-12-24.html) (模型还没发疯，监控先断了：两家顶尖实验室交出的智能体控制面底牌) — 2026-12-24
   - [The 51% Blind Spot Behind AI Agent Oversight](https://www.ailingadvisory.com/dispatches/alt-2026-12-22.html) (百分之五十一的盲区：当 AI 智能体悄悄改写了你的规则) — 2026-12-22

@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,22 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>When Bank Exemptions Fail the State AI Cliff</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-28.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-28.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Twelve days before the calendar turned to 2027, New York Governor Kathy Hochul signed two artificial intelligence bills into law. One of them, the New York AI Training Data Transparency Act (A6578B), took effect immediately upon signature on December 19, 2026, and gave developers of generative AI models or services made publicly available to New Yorkers… [Bilingual EN / 中文 Audio Available: 深度洞见，艾聆呈献。欢迎收听 AI LING ADVISORY。今天咱们聊一个让华尔街和跨国银行的法务、风控负责人刚刚在圣诞假期里彻底睡不着觉的故事。]</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
+      <category>Cyber Resilience</category>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Twelve days before the calendar turned to 2027, New York Governor Kathy Hochul signed two artificial intelligence bills into law.</itunes:subtitle>
+      <itunes:summary>Twelve days before the calendar turned to 2027, New York Governor Kathy Hochul signed two artificial intelligence bills into law. One of them, the New York AI Training Data Transparency Act (A6578B), took effect immediately upon signature on December 19, 2026, and gave developers of generative AI models or services made publicly available to New Yorkers… [Bilingual EN / 中文 Audio Available: 深度洞见，艾聆呈献。欢迎收听 AI LING ADVISORY。今天咱们聊一个让华尔街和跨国银行的法务、风控负责人刚刚在圣诞假期里彻底睡不着觉的故事。]</itunes:summary>
+      <itunes:duration>24:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-28_US-State-AI-Compliance-Cliff-CCPA-ADMT-NYDFS.m4a" length="23280000" type="audio/mp4" />
+    </item>
     <item>
       <title>85,077 AI Bug Reports and the Triage Wall</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-27.html</link>
@@ -771,23 +787,6 @@
       <itunes:duration>22:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-10_Vanta-Acquires-Pillar-Security-150M-Agent-Governance-Runtime.m4a" length="21472000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>AI Can&apos;t Catch What It Can&apos;t See: Inside Brava</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-09.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-09.html</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description>In early November 2026, enterprise cybersecurity startup Brava Security emerged from stealth mode with $15 million in seed financing—positioning it among the top four percent of Israeli cybersecurity seed rounds on record.</description>
-      <category>Agentic Security</category>
-      <category>SOC Automation</category>
-      <category>Model Collapse</category>
-      <category>Cyber Resilience</category>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>In early November 2026, enterprise cybersecurity startup Brava Security emerged from stealth mode with $15 million in seed financing—positioning it…</itunes:subtitle>
-      <itunes:summary>In early November 2026, enterprise cybersecurity startup Brava Security emerged from stealth mode with $15 million in seed financing—positioning it among the top four percent of Israeli cybersecurity seed rounds on record.</itunes:summary>
-      <itunes:duration>23:50</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-09_Brava-Security-Simulated-Telemetry-Autonomous-SecOps-Evidence-Layer.m4a" length="22880000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
