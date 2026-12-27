@@ -13,7 +13,10 @@
   <meta property="og:url" content="https://www.ailingadvisory.com/sample-executive-summary.html">
   <meta property="og:title" content="Executive Regulatory Baseline &amp; Readiness Specification · SFC GenAI Research Copilot">
   <meta property="og:description" content="Sample 1-Page Board-ready Executive Regulatory Baseline Specification compiled by PEARL for a Hong Kong SFC Type 4 &amp; 9 Asset Manager deploying a GenAI Investment Research Co-Pilot.">
-  <meta property="og:image" content="https://www.ailingadvisory.com/logo-full.svg">
+  <meta property="og:image" content="https://www.ailingadvisory.com/images/og-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -665,6 +668,25 @@
       color: var(--text-muted);
     }
 
+    /* Mobile Responsive Overrides (Screen only, zero horizontal overflow) */
+    @media screen and (max-width: 720px) {
+      body { padding: 10px; overflow-x: clip; }
+      .memo-toolbar { flex-direction: column; align-items: stretch; gap: 8px; padding: 10px; }
+      .memo-toolbar > div { justify-content: space-between; flex-wrap: wrap; }
+      .memo-toolbar .brand-tag { display: none; }
+      .memo-page { padding: 14px 12px; gap: 10px; max-width: 100%; overflow-x: hidden; }
+      .security-strip { flex-direction: column; align-items: flex-start; gap: 2px; font-size: 7.5px; }
+      .memo-header { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .memo-meta-box { text-align: left !important; width: 100%; }
+      .profile-strip { grid-template-columns: 1fr !important; }
+      .status-banner { flex-direction: column; align-items: flex-start !important; gap: 8px; }
+      .metrics-bar { grid-template-columns: repeat(2, 1fr) !important; }
+      .thrusts-section { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      .thrusts-table { min-width: 580px; }
+      .exclusions-grid { grid-template-columns: 1fr !important; }
+      .memo-footer { flex-direction: column; gap: 4px; text-align: center; }
+    }
+
     /* Print Optimization: Pristine Pure-White 1-Page A4 Mode */
     @media print {
       @page {
@@ -687,7 +709,8 @@
         print-color-adjust: exact !important;
       }
 
-      .memo-toolbar {
+      .memo-toolbar,
+      .no-print {
         display: none !important;
       }
 
@@ -1016,8 +1039,8 @@
                 <div class="thrust-ctrls">GOV-001, GOV-002, GOV-003, GOV-004, GOV-005</div>
               </td>
               <td>
-                <div class="statutory-hook"><span style="color: var(--gold-primary); margin-right: 2px;">§</span>SFC Circular 24EC55 §9-12 · SFC 26EC32 §3</div>
-                <div class="mandate-narrative">Formally assign Senior Management Tripartite Leadership via Board resolution: MIC-IT (Cyber/Tech Infrastructure), MIC-KBL (Overall Business Oversight &amp; Client Suitability), and MIC-RM (Model Risk Limits &amp; Controls) under SFC Circular 24EC55 §3.1. Promulgate Board-approved AI Lifecycle Policy and operationalize cross-functional AI Steering Committee (Legal, Risk, Tech).</div>
+                <div class="statutory-hook"><span style="color: var(--gold-primary); margin-right: 2px;">§</span>SFC Circular 24EC55 §§6–12, §30 · SFC Circular 26EC32 §3</div>
+                <div class="mandate-narrative">Formally assign Senior Management Tripartite Leadership via Board resolution: MIC-IT (Cyber/Tech Infrastructure), MIC-KBL (Overall Business Oversight &amp; Client Suitability), and MIC-RM (Model Risk Limits &amp; Controls) under SFC Circular 24EC55 §§6–12 and the SFC MIC Regime. Promulgate Board-approved AI Lifecycle Policy and operationalise cross-functional AI Steering Committee (Legal, Risk, Tech).</div>
               </td>
               <td>
                 <ul class="evidence-list">
@@ -1041,7 +1064,7 @@
                 <div class="thrust-ctrls">MOD-001, MOD-002, MOD-003, MOD-004</div>
               </td>
               <td>
-                <div class="statutory-hook"><span style="color: var(--gold-primary); margin-right: 2px;">§</span>SFC 24EC55 §13-17 · SFC Code of Conduct Para 4.3</div>
+                <div class="statutory-hook"><span style="color: var(--gold-primary); margin-right: 2px;">§</span>SFC Circular 24EC55 §13, §16, §§18–19</div>
                 <div class="mandate-narrative">Mandate substantive independent review by licensed representatives (Type 4/9) prior to research dispatch; strictly bar autonomous order dispatch or unverified trade execution. Anchor RAG pipeline to verified financial databases and conduct periodic automated anti-hallucination stress testing.</div>
               </td>
               <td>
@@ -1066,7 +1089,7 @@
                 <div class="thrust-ctrls">DATA-002</div>
               </td>
               <td>
-                <div class="statutory-hook"><span style="color: var(--gold-primary); margin-right: 2px;">§</span>PCPD PDPO DPP 1-6 · SFC 24EC55 §18-20</div>
+                <div class="statutory-hook"><span style="color: var(--gold-primary); margin-right: 2px;">§</span>SFC Circular 24EC55 §§22–25 · PDPO (Cap. 486) DPP 1–6</div>
                 <div class="mandate-narrative">Configure dual-layer input boundary and automated DLP filters to prevent leakage of client Personally Identifiable Information (PII), Material Non-Public Information (MNPI), and restricted securities trading lists. Deliver mandatory analyst safe prompting compliance training.</div>
               </td>
               <td>
@@ -1091,7 +1114,7 @@
                 <div class="thrust-ctrls">TECH-003</div>
               </td>
               <td>
-                <div class="statutory-hook"><span style="color: var(--gold-primary); margin-right: 2px;">§</span>SFC Cloud Circular · SFC 24EC55 §21-24</div>
+                <div class="statutory-hook"><span style="color: var(--gold-primary); margin-right: 2px;">§</span>SFC Circular 24EC55 §§26–29 · SFC Circular 26EC32 §13</div>
                 <div class="mandate-narrative">Execute enterprise commercial agreement legally binding Zero Data Retention (ZDR) and prohibiting vendor training on firm prompts/data. Preserve statutory regulator inspection and audit rights; document fallback models and exit handover protocol.</div>
               </td>
               <td>
@@ -1116,8 +1139,8 @@
                 <div class="thrust-ctrls">TECH-001, TECH-002, TECH-005, TECH-009, TECH-010, TECH-011, TECH-012, TECH-004, TECH-013</div>
               </td>
               <td>
-                <div class="statutory-hook"><span style="color: var(--gold-primary); margin-right: 2px;">§</span>SFC 26EC32 §4-7 · SFO S.114 Record Keeping (7 Years)</div>
-                <div class="mandate-narrative">Conduct recurring adversarial red-team penetration testing against prompt injection and jailbreaking. Maintain immutable 7-year audit logs of prompts, model completions, and reviewer approvals under SFO S.114. Deploy an immediate emergency kill-switch to isolate external API links within seconds during anomalies.</div>
+                <div class="statutory-hook"><span style="color: var(--gold-primary); margin-right: 2px;">§</span>SFC Circular 24EC55 §§20–29 · SFC 26EC32 §§5–7, §§9–12, §§14–18 · Cap. 571O</div>
+                <div class="mandate-narrative">Conduct recurring adversarial red-team penetration testing against prompt injection and jailbreaking. Maintain immutable 7-year audit logs of prompts, model completions, and reviewer approvals under the Securities and Futures (Keeping of Records) Rules (Cap. 571O). Deploy an immediate emergency kill-switch to isolate external API links within seconds during anomalies.</div>
               </td>
               <td>
                 <ul class="evidence-list">
@@ -1150,7 +1173,7 @@
       <div class="exclusions-grid">
         
           <div class="exclusion-card">
-            <div class="exclusion-title">Schedule 7 Algorithmic &amp; High-Frequency Trading (SFC SFO Schedule 7)</div>
+            <div class="exclusion-title">Schedule 7 Algorithmic &amp; Electronic Trading (SFC Code of Conduct Schedule 7)</div>
             <div class="exclusion-desc">System operates purely as an internal investment research assistant with no automated order routing or direct exchange market execution interfaces; excluded from algorithmic trading regulatory perimeter.</div>
           </div>
         
@@ -1166,7 +1189,7 @@
         
       </div>
       <div class="defensive-disclaimer">
-        <strong>Technical Architecture Assessment:</strong> Technical Architecture Assessment: Negative proof evaluations represent deterministic technical condition resolutions based on declared architectural scope. This assessment does not constitute statutory legal exemptions or formal supervisory clearance opinions. Material operational changes require re-evaluation.
+        <strong>Technical Architecture Assessment:</strong> Negative proof evaluations represent deterministic technical condition resolutions based on declared architectural scope. This assessment does not constitute statutory legal exemptions or formal supervisory clearance opinions. Material operational changes require re-evaluation.
       </div>
     </div>
 
@@ -1191,7 +1214,7 @@
 
 
   <!-- Bottom Context Banner -->
-  <div style="width: 100%; max-width: 900px; margin-top: 16px; margin-bottom: 24px; padding: 14px 20px; background: var(--bg-navy); border: 1px solid var(--border-subtle); border-radius: 6px; display: flex; flex-direction: column; sm:flex-row; justify-content: space-between; align-items: center; gap: 10px; font-size: 11px; color: var(--text-muted); font-family: var(--font-mono); text-align: center;">
+  <div class="no-print" style="width: 100%; max-width: 900px; margin-top: 16px; margin-bottom: 24px; padding: 14px 20px; background: var(--bg-navy); border: 1px solid var(--border-subtle); border-radius: 6px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; font-size: 11px; color: var(--text-muted); font-family: var(--font-mono); text-align: center;">
     <div>
       <span style="color: var(--gold-light); font-weight: 700;">Sample Context:</span> Authentic compilation for a Hong Kong SFC Type 4 & 9 Asset Manager deploying an internal GenAI Investment Research Co-Pilot under SFC Circular 24EC55.
     </div>
@@ -1237,9 +1260,9 @@
     {
       "thrustId": "THRUST_1_GOVERNANCE",
       "title": "Governance & Accountability (MIC-IT & Tripartite Leadership)",
-      "statutoryHook": "SFC Circular 24EC55 §9-12 · SFC 26EC32 §3",
+      "statutoryHook": "SFC Circular 24EC55 §§6–12, §30 · SFC Circular 26EC32 §3",
       "internalOwner": "Board of Directors / Senior Management (MIC-IT, MIC-KBL, MIC-RM) / Head of Compliance",
-      "operationalMandate": "Formally assign Senior Management Tripartite Leadership via Board resolution: MIC-IT (Cyber/Tech Infrastructure), MIC-KBL (Overall Business Oversight & Client Suitability), and MIC-RM (Model Risk Limits & Controls) under SFC Circular 24EC55 §3.1. Promulgate Board-approved AI Lifecycle Policy and operationalize cross-functional AI Steering Committee (Legal, Risk, Tech).",
+      "operationalMandate": "Formally assign Senior Management Tripartite Leadership via Board resolution: MIC-IT (Cyber/Tech Infrastructure), MIC-KBL (Overall Business Oversight & Client Suitability), and MIC-RM (Model Risk Limits & Controls) under SFC Circular 24EC55 §§6–12 and the SFC MIC Regime. Promulgate Board-approved AI Lifecycle Policy and operationalise cross-functional AI Steering Committee (Legal, Risk, Tech).",
       "coveredControls": [
         "GOV-001",
         "GOV-002",
@@ -1257,7 +1280,7 @@
     {
       "thrustId": "THRUST_2_MODEL_RISK",
       "title": "Model Risk & HITL Oversight (Type 4/9)",
-      "statutoryHook": "SFC 24EC55 §13-17 · SFC Code of Conduct Para 4.3",
+      "statutoryHook": "SFC Circular 24EC55 §13, §16, §§18–19",
       "internalOwner": "Investment Research Team / Type 4/9 Licensed Representatives",
       "operationalMandate": "Mandate substantive independent review by licensed representatives (Type 4/9) prior to research dispatch; strictly bar autonomous order dispatch or unverified trade execution. Anchor RAG pipeline to verified financial databases and conduct periodic automated anti-hallucination stress testing.",
       "coveredControls": [
@@ -1276,7 +1299,7 @@
     {
       "thrustId": "THRUST_3_DATA_BOUNDARY",
       "title": "Data Boundary & Confidentiality (MNPI & PII)",
-      "statutoryHook": "PCPD PDPO DPP 1-6 · SFC 24EC55 §18-20",
+      "statutoryHook": "SFC Circular 24EC55 §§22–25 · PDPO (Cap. 486) DPP 1–6",
       "internalOwner": "Data Protection Officer (DPO) / Information Security",
       "operationalMandate": "Configure dual-layer input boundary and automated DLP filters to prevent leakage of client Personally Identifiable Information (PII), Material Non-Public Information (MNPI), and restricted securities trading lists. Deliver mandatory analyst safe prompting compliance training.",
       "coveredControls": [
@@ -1292,7 +1315,7 @@
     {
       "thrustId": "THRUST_4_THIRD_PARTY_SUPPLY_CHAIN",
       "title": "Third-Party LLM Supply Chain Governance",
-      "statutoryHook": "SFC Cloud Circular · SFC 24EC55 §21-24",
+      "statutoryHook": "SFC Circular 24EC55 §§26–29 · SFC Circular 26EC32 §13",
       "internalOwner": "Procurement / Legal & Compliance / IT Infrastructure",
       "operationalMandate": "Execute enterprise commercial agreement legally binding Zero Data Retention (ZDR) and prohibiting vendor training on firm prompts/data. Preserve statutory regulator inspection and audit rights; document fallback models and exit handover protocol.",
       "coveredControls": [
@@ -1308,9 +1331,9 @@
     {
       "thrustId": "THRUST_5_CYBER_DEFENCE_KILL_SWITCH",
       "title": "Cyber Defence, Audit Trail & Kill-Switch",
-      "statutoryHook": "SFC 26EC32 §4-7 · SFO S.114 Record Keeping (7 Years)",
+      "statutoryHook": "SFC Circular 24EC55 §§20–29 · SFC 26EC32 §§5–7, §§9–12, §§14–18 · Cap. 571O",
       "internalOwner": "IT Operations / Cyber Security Team / MIC-IT",
-      "operationalMandate": "Conduct recurring adversarial red-team penetration testing against prompt injection and jailbreaking. Maintain immutable 7-year audit logs of prompts, model completions, and reviewer approvals under SFO S.114. Deploy an immediate emergency kill-switch to isolate external API links within seconds during anomalies.",
+      "operationalMandate": "Conduct recurring adversarial red-team penetration testing against prompt injection and jailbreaking. Maintain immutable 7-year audit logs of prompts, model completions, and reviewer approvals under the Securities and Futures (Keeping of Records) Rules (Cap. 571O). Deploy an immediate emergency kill-switch to isolate external API links within seconds during anomalies.",
       "coveredControls": [
         "TECH-001",
         "TECH-002",
@@ -1335,9 +1358,9 @@
     "boundaryStatement": "Conclusively verified that 29 statutory rules (including Algorithmic High-Frequency Trading under SFC Code of Conduct Schedule 7 and Retail Robo-Advisory Advice) are formally excluded via negative proof due to verified non-applicability of client licensing scope and absence of autonomous execution capabilities. This establishes a definitive regulatory defence perimeter against scope creep.",
     "evaluatedExclusions": [
       {
-        "regime": "SFC SFO Schedule 7",
-        "domain": "Algorithmic & High-Frequency Trading",
-        "title": "Schedule 7 Algorithmic & High-Frequency Trading (SFC SFO Schedule 7)",
+        "regime": "SFC Code of Conduct Schedule 7",
+        "domain": "Algorithmic & Electronic Trading",
+        "title": "Schedule 7 Algorithmic & Electronic Trading (SFC Code of Conduct Schedule 7)",
         "technicalReasoning": "System operates purely as an internal investment research assistant with no automated order routing or direct exchange market execution interfaces; excluded from algorithmic trading regulatory perimeter.",
         "applicableStatus": "NOT_APPLICABLE"
       },
@@ -1373,9 +1396,9 @@
     ],
     "evaluatedExclusions": [
       {
-        "regime": "SFC SFO Schedule 7",
-        "domain": "Algorithmic & High-Frequency Trading",
-        "title": "Schedule 7 Algorithmic & High-Frequency Trading (SFC SFO Schedule 7)",
+        "regime": "SFC Code of Conduct Schedule 7",
+        "domain": "Algorithmic & Electronic Trading",
+        "title": "Schedule 7 Algorithmic & Electronic Trading (SFC Code of Conduct Schedule 7)",
         "technicalReasoning": "System operates purely as an internal investment research assistant with no automated order routing or direct exchange market execution interfaces; excluded from algorithmic trading regulatory perimeter.",
         "applicableStatus": "NOT_APPLICABLE"
       },
@@ -1461,7 +1484,7 @@
   "acceptanceCriteria": [
     {
       "mandate": "Senior Management AI Governance & Tripartite Accountability",
-      "regulatoryBasis": "SFC Circular 24EC55 (Section 3.1) & MIC Regime",
+      "regulatoryBasis": "SFC Circular 24EC55 (§§6–12, §30) & SFC MIC Regime",
       "specification": "Named Senior Management (MIC-IT for infrastructure, MIC-KBL for business suitability, MIC-RM for model risk) retain non-delegable individual and collective accountability.",
       "status": "MANDATORY_ASSIGNED"
     },
@@ -1479,7 +1502,7 @@
     },
     {
       "mandate": "Audit Trail & Deterministic Dossier Archival",
-      "regulatoryBasis": "SFC Securities and Futures (Keeping of Records) Rules (Cap. 571V)",
+      "regulatoryBasis": "Securities and Futures (Keeping of Records) Rules (Cap. 571O)",
       "specification": "Complete prompt-response telemetry, versioned model weights/APIs, and this immutable PEARL audit dossier must be preserved for statutory period (minimum 7 years).",
       "status": "COMPLIANT"
     }
@@ -1487,7 +1510,7 @@
   "governanceMandates": [
     {
       "mandate": "Senior Management AI Governance & Tripartite Accountability",
-      "regulatoryBasis": "SFC Circular 24EC55 (Section 3.1) & MIC Regime",
+      "regulatoryBasis": "SFC Circular 24EC55 (§§6–12, §30) & SFC MIC Regime",
       "specification": "Named Senior Management (MIC-IT for infrastructure, MIC-KBL for business suitability, MIC-RM for model risk) retain non-delegable individual and collective accountability.",
       "status": "MANDATORY_ASSIGNED"
     },
@@ -1505,7 +1528,7 @@
     },
     {
       "mandate": "Audit Trail & Deterministic Dossier Archival",
-      "regulatoryBasis": "SFC Securities and Futures (Keeping of Records) Rules (Cap. 571V)",
+      "regulatoryBasis": "Securities and Futures (Keeping of Records) Rules (Cap. 571O)",
       "specification": "Complete prompt-response telemetry, versioned model weights/APIs, and this immutable PEARL audit dossier must be preserved for statutory period (minimum 7 years).",
       "status": "COMPLIANT"
     }

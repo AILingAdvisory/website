@@ -8,9 +8,9 @@
       "date": "2026-11-08",
       "title": "HKMA Circular B1/15C & A.R.T. Framework: Technical Compliance Guide (Principles 1–9)",
       "subtitle": "Deconstructing HKMA Circular B1/15C across Principles 1–9 (Accountability, Resiliency, Trust): operationalising 3LoD model risk governance, automated drift telemetry, and sovereign in-VPC containment before sandbox graduation.",
-      "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-11-08_JFrog-AI-Software-Supply-Chain-Security-ML-BOM-Surge.m4a",
-      "duration": 1380,
-      "durationFormatted": "23:00",
+      "audioUrl": null,
+      "duration": 0,
+      "durationFormatted": "",
       "wordCount": 2950,
       "readTimeMin": 13,
       "tags": [
@@ -59,16 +59,17 @@
           "contentHtml": "<p class=\"text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light\">Before graduating from the HKMA GenAI Sandbox to live production deployment, Authorised Institutions must complete the following comprehensive audit gate:</p>\n<div class=\"my-6 p-5 bg-navy-card/80 border border-cyan-500/30 rounded-sm font-mono text-xs space-y-2.5\">\n  <div class=\"text-cyan-400 font-bold uppercase tracking-wider text-[11px] pb-2 border-b border-white/10\">HKMA Sandbox Graduation Milestone Verification</div>\n  <div class=\"flex items-center gap-2 text-slate-300\"><span class=\"text-emerald-400 font-bold\">✓ Gate 1:</span> Board Governance Pack &amp; Senior Executive Allocation</div>\n  <div class=\"flex items-center gap-2 text-slate-300\"><span class=\"text-emerald-400 font-bold\">✓ Gate 2:</span> Independent 2LoD MRM Validation &amp; Adversarial Pen-Test</div>\n  <div class=\"flex items-center gap-2 text-slate-300\"><span class=\"text-emerald-400 font-bold\">✓ Gate 3:</span> Continuous Concept Drift Telemetry &amp; Circuit Breakers</div>\n  <div class=\"flex items-center gap-2 text-slate-300\"><span class=\"text-emerald-400 font-bold\">✓ Gate 4:</span> Zero-Cloud-Egress In-VPC Architecture &amp; Attested Hash</div>\n  <div class=\"flex items-center gap-2 text-slate-300\"><span class=\"text-emerald-400 font-bold\">✓ Gate 5:</span> PCPD Cap. 486 Privacy Impact Assessment (PIA) Sign-Off</div>\n</div>"
         }
       ],
-      "rawReport": "HKMA Circular B1/15C & A.R.T. Framework: Technical Compliance Guide (Principles 1–9)..."
+      "rawReport": "HKMA Circular B1/15C & A.R.T. Framework: Technical Compliance Guide (Principles 1–9)...",
+      "isCornerstone": true
     },
     {
       "id": "alt-2026-sfc-genai-cyber",
       "date": "2026-11-08",
       "title": "SFC Circulars 24EC55 & 26EC32: GenAI Governance, MIC Accountability & Adversarial Cyber Guardrails",
       "subtitle": "Operationalising SFC circulars 24EC55 and 26EC32 for licensed corporations: Manager-in-Charge (MIC) non-delegable oversight, human-in-the-loop citation pinning, MNPI data loss prevention boundaries, and adversarial cyber containment.",
-      "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-11-08_JFrog-AI-Software-Supply-Chain-Security-ML-BOM-Surge.m4a",
-      "duration": 1340,
-      "durationFormatted": "22:20",
+      "audioUrl": null,
+      "duration": 0,
+      "durationFormatted": "",
       "wordCount": 2880,
       "readTimeMin": 12,
       "tags": [
@@ -117,16 +118,17 @@
           "contentHtml": "<p class=\"text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light\">To ensure production readiness during SFC on-site inspections, Licensed Corporations must maintain the following operational verification pack:</p>\n<div class=\"my-6 overflow-x-auto\">\n  <table class=\"w-full text-left font-mono text-xs border border-white/10 rounded-sm\">\n    <thead class=\"bg-navy-card/80 text-cyan-400 border-b border-white/10\">\n      <tr>\n        <th class=\"p-3\">SFC Mandate</th>\n        <th class=\"p-3\">Technical Control</th>\n        <th class=\"p-3\">Verification Artifact</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-white/5 text-slate-300\">\n      <tr>\n        <td class=\"p-3 text-white font-bold\">24EC55: Grounded Research</td>\n        <td class=\"p-3\">Deterministic Citation Pinning to HKEX filings and audited financials.</td>\n        <td class=\"p-3 text-emerald-400\">Grounding Audit Log</td>\n      </tr>\n      <tr>\n        <td class=\"p-3 text-white font-bold\">24EC55: MNPI Isolation</td>\n        <td class=\"p-3\">Private In-VPC deployment; Zero external API egress; Chinese Wall vector segregation.</td>\n        <td class=\"p-3 text-emerald-400\">VPC Network Routing Proof</td>\n      </tr>\n      <tr>\n        <td class=\"p-3 text-white font-bold\">26EC32: Cyber Robustness</td>\n        <td class=\"p-3\">MCP Schema Registry, read-only tool binding, adversarial injection filtering.</td>\n        <td class=\"p-3 text-emerald-400\">Red-Team Pen-Test Attestation</td>\n      </tr>\n    </tbody>\n  </table>\n</div>"
         }
       ],
-      "rawReport": "SFC Circulars 24EC55 & 26EC32: GenAI Governance, MIC Accountability & Adversarial Cyber Guardrails..."
+      "rawReport": "SFC Circulars 24EC55 & 26EC32: GenAI Governance, MIC Accountability & Adversarial Cyber Guardrails...",
+      "isCornerstone": true
     },
     {
       "id": "alt-2026-sfc-schedule7",
       "date": "2026-11-08",
       "title": "SFC Schedule 7 Demarcation: Mathematical Negative Proof Exemption for Investment Research Copilots",
       "subtitle": "Mathematical negative proof boundary analysis under SFC Code of Conduct Schedule 7: proving why internal LLM investment research copilots fall outside algorithmic order routing and DMA requirements, eliminating Day-1 scope creep.",
-      "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-11-08_JFrog-AI-Software-Supply-Chain-Security-ML-BOM-Surge.m4a",
-      "duration": 1290,
-      "durationFormatted": "21:30",
+      "audioUrl": null,
+      "duration": 0,
+      "durationFormatted": "",
       "wordCount": 2760,
       "readTimeMin": 11,
       "tags": [
@@ -175,16 +177,17 @@
           "contentHtml": "<p class=\"text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light\">The four verification gates required to certify Schedule 7 exemption:</p>\n<div class=\"my-6 p-5 bg-navy-card/80 border border-white/10 rounded-sm font-mono text-xs space-y-2.5\">\n  <div class=\"text-cyan-400 font-bold uppercase tracking-wider text-[11px] pb-2 border-b border-white/10\">Four-Gate Negative Proof Certification Protocol</div>\n  <div class=\"flex items-center gap-2 text-slate-300\"><span class=\"text-emerald-400 font-bold\">✓ Gate 1:</span> Zero FIX / Trading Protocol Library Ingestion</div>\n  <div class=\"flex items-center gap-2 text-slate-300\"><span class=\"text-emerald-400 font-bold\">✓ Gate 2:</span> Isolated Network VPC with Zero Broker Route Connectivity</div>\n  <div class=\"flex items-center gap-2 text-slate-300\"><span class=\"text-emerald-400 font-bold\">✓ Gate 3:</span> Enforced Read-Only Database Role (SELECT-only)</div>\n  <div class=\"flex items-center gap-2 text-slate-300\"><span class=\"text-emerald-400 font-bold\">✓ Gate 4:</span> Mandatory Human-in-the-Loop Discretion Boundary</div>\n</div>"
         }
       ],
-      "rawReport": "SFC Schedule 7 Demarcation: Mathematical Negative Proof Exemption for Investment Research Copilots..."
+      "rawReport": "SFC Schedule 7 Demarcation: Mathematical Negative Proof Exemption for Investment Research Copilots...",
+      "isCornerstone": true
     },
     {
       "id": "alt-2026-pcpd-data-drift",
       "date": "2026-11-08",
       "title": "PCPD Model Personal Data Protection Framework: Mitigating Day-2 Compliance Drift in Financial Desks",
       "subtitle": "Operationalising the PCPD Artificial Intelligence: Model Personal Data Protection Framework under PDPO Cap. 486: automated PII redaction, purpose limitation telemetry, and mitigating Day-2 compliance drift in client-facing LLMs.",
-      "audioUrl": "https://audio.ailingadvisory.com/episodes/2026-11-08_JFrog-AI-Software-Supply-Chain-Security-ML-BOM-Surge.m4a",
-      "duration": 1350,
-      "durationFormatted": "22:30",
+      "audioUrl": null,
+      "duration": 0,
+      "durationFormatted": "",
       "wordCount": 2920,
       "readTimeMin": 12,
       "tags": [
@@ -233,7 +236,8 @@
           "contentHtml": "<p class=\"text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light\">To demonstrate proactive accountability under PCPD guidance, compliance teams must maintain a living Privacy Impact Assessment (PIA) matrix:</p>\n<div class=\"my-6 overflow-x-auto\">\n  <table class=\"w-full text-left font-mono text-xs border border-white/10 rounded-sm\">\n    <thead class=\"bg-navy-card/80 text-cyan-400 border-b border-white/10\">\n      <tr>\n        <th class=\"p-3\">PCPD Pillar</th>\n        <th class=\"p-3\">Required Technical Measure</th>\n        <th class=\"p-3\">Verification Artifact</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-white/5 text-slate-300\">\n      <tr>\n        <td class=\"p-3 text-white font-bold\">Pillar 2: PIA</td>\n        <td class=\"p-3\">Mandatory Privacy Impact Assessment prior to production connection.</td>\n        <td class=\"p-3 text-emerald-400\">Formal PIA Report &amp; Risk Register</td>\n      </tr>\n      <tr>\n        <td class=\"p-3 text-white font-bold\">Pillar 3: Data Protection</td>\n        <td class=\"p-3\">Local sub-2ms PII tokenisation &amp; reversible synthetic masking.</td>\n        <td class=\"p-3 text-emerald-400\">PII Tokenisation Test Benchmark</td>\n      </tr>\n      <tr>\n        <td class=\"p-3 text-white font-bold\">Pillar 3: Drift Telemetry</td>\n        <td class=\"p-3\">Automated prompt and vector index drift monitors with circuit breakers.</td>\n        <td class=\"p-3 text-emerald-400\">Continuous Drift Telemetry Log</td>\n      </tr>\n    </tbody>\n  </table>\n</div>"
         }
       ],
-      "rawReport": "PCPD Model Personal Data Protection Framework: Mitigating Day-2 Compliance Drift in Financial Desks..."
+      "rawReport": "PCPD Model Personal Data Protection Framework: Mitigating Day-2 Compliance Drift in Financial Desks...",
+      "isCornerstone": true
     },
     {
       "id": "alt-2026-12-27",

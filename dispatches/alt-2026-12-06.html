@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>When Your AI Guardrail Proxy Spawns a Shell | AI LING Think Tank</title>
-    <meta name="description" content="When the AI Guardrail Proxy Spawns a Shell: MCP Stdio Execution Risk and Gateway Hardening in Financial Services">
+    <meta name="description" content="Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing generative and agentic AI is the centralized…">
     <meta name="keywords" content="Agentic Security, Financial AI Compliance, Model Risk Management Hong Kong, SFC GenAI, HKMA B1/15C ART Framework, AI LING ADVISORY">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <link rel="canonical" href="https://www.ailingadvisory.com/dispatches/alt-2026-12-06.html">
@@ -15,7 +15,7 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.ailingadvisory.com/dispatches/alt-2026-12-06.html">
     <meta property="og:title" content="When Your AI Guardrail Proxy Spawns a Shell | AI LING Think Tank">
-    <meta property="og:description" content="When the AI Guardrail Proxy Spawns a Shell: MCP Stdio Execution Risk and Gateway Hardening in Financial Services">
+    <meta property="og:description" content="Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing generative and agentic AI is the centralized…">
     <meta property="og:image" content="https://www.ailingadvisory.com/images/og-preview.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://www.ailingadvisory.com/dispatches/alt-2026-12-06.html">
     <meta name="twitter:title" content="When Your AI Guardrail Proxy Spawns a Shell | AI LING Think Tank">
-    <meta name="twitter:description" content="When the AI Guardrail Proxy Spawns a Shell: MCP Stdio Execution Risk and Gateway Hardening in Financial Services">
+    <meta name="twitter:description" content="Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing generative and agentic AI is the centralized…">
     <meta name="twitter:image" content="https://www.ailingadvisory.com/images/og-preview.png">
 
     <!-- JSON-LD Structured Data for Search Engines & LLMs -->
@@ -38,7 +38,7 @@
     {
       "@type": "TechArticle",
       "headline": "When Your AI Guardrail Proxy Spawns a Shell",
-      "description": "When the AI Guardrail Proxy Spawns a Shell: MCP Stdio Execution Risk and Gateway Hardening in Financial Services",
+      "description": "Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing generative and agentic AI is the centralized…",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
       "datePublished": "2026-12-06",
       "dateModified": "2026-12-06",
@@ -91,14 +91,6 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Overview?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "When the AI Guardrail Proxy Spawns a Shell: MCP Stdio Execution Risk and Gateway Hardening in Financial Services"
-          }
-        },
-        {
-          "@type": "Question",
           "name": "What are the key compliance requirements regarding Executive Summary and Core Thesis?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -135,6 +127,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "2. Default-Key and Auth-Fallback Chaining: Even when a vulnerability requires high privileges (PR:H in CVE-2026-136535), real-world enterprise deployments routinely neutralize that barrier via default or weakly rotated master keys (sk-1234), overly broad \"platform admin\" roles shared across ML engineering teams, or fallback authentication bugs…"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the key compliance requirements regarding Unauthenticated Localhost Pivoting via DNS Rebinding and IDE Clients: On quantitative researcher and developer workstations, local MCP servers bound to 127.0.0.1 without Host-header validation or DNS rebinding protection (CVE-2025-66414), or IDE integrations connecting to untrusted remote MCP servers (CVE-2026-120779), turn a browser tab or notification click into code execution inside the bank's development VDI.?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "4. Silent Supply-Chain Inheritance Through Shared MCP SDKs: As arXiv:2611.11104 demonstrates, 20.8% of validated MCP CVEs reside in foundational SDKs (such as the MCP TypeScript SDK) and 33.3% in clients and code generators (such as Orval CVE-2026-22785, where malicious OpenAPI metadata injects code during client generation)."
           }
         }
       ]
@@ -187,6 +187,7 @@
             box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.3);
         }
         html, body { overflow-x: hidden; }
+        audio { color-scheme: dark; }
         .min-w-0 { min-width: 0 !important; }
         .max-w-full { max-width: 100% !important; }
     </style>
@@ -252,77 +253,72 @@
                         
         <li>
           <a href="#sec-1" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            1. Executive Overview
+            1. Executive Summary and Core Thesis
           </a>
         </li>
         <li>
           <a href="#sec-2" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            2. Executive Summary and Core Thesis
+            2. Empirical Evidence and Ecosystem Context
           </a>
         </li>
         <li>
           <a href="#sec-3" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            3. Empirical Evidence and Ecosystem Context
+            3. The LiteLLM MCP Proxy Zero-Day and Disclosure Dispute (CVE-2026-136535): As documented in ZDI-26-1031, researchers reported unsanitized user-supplied strings in LiteLLM&#039;s MCP stdio configuration leading to arbitrary system calls on June 17, 2026. After initially closing the report as a false positive in September, reopening it in October when the prior CVE-2026-42271 allowlist proved incomplete, and then reversing course on November 17 to dispute that admin-configured stdio commands constitute a vulnerability, LiteLLM forced a zero-day publication on November 18, followed by Broadcom/Symantec&#039;s December 3–4 enterprise protection bulletin. Crucially, this was not an isolated LiteLLM MCP flaw: earlier releases also suffered an OAuth2 passthrough authentication bypass (patched in v1.84.0) where a fabricated Authorization header fell back to an empty UserAPIKeyAuth() object, allowing unauthenticated requests to reach MCP tooling without a valid LiteLLM key.
           </a>
         </li>
         <li>
           <a href="#sec-4" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            4. The LiteLLM MCP Proxy Zero-Day and Disclosure Dispute (CVE-2026-136535): As documented in ZDI-26-1031, researchers reported unsanitized user-supplied strings in LiteLLM&#039;s MCP stdio configuration leading to arbitrary system calls on June 17, 2026. After initially closing the report as a false positive in September, reopening it in October when the prior CVE-2026-42271 allowlist proved incomplete, and then reversing course on November 17 to dispute that admin-configured stdio commands constitute a vulnerability, LiteLLM forced a zero-day publication on November 18, followed by Broadcom/Symantec&#039;s December 3–4 enterprise protection bulletin. Crucially, this was not an isolated LiteLLM MCP flaw: earlier releases also suffered an OAuth2 passthrough authentication bypass (patched in v1.84.0) where a fabricated Authorization header fell back to an empty UserAPIKeyAuth() object, allowing unauthenticated requests to reach MCP tooling without a valid LiteLLM key.
+            4. Developer Endpoint and Financial Integration Spillover: On the client side, Microsoft patched CVE-2026-120779 in Visual Studio Code build 1.145.3 (profiled December 2, 2026), where an unauthenticated attacker controlling a remote MCP server could achieve arbitrary code execution with the developer&#039;s permissions via a crafted notification link. Against this brittle substrate, the SFC Large Firm AI Readiness Survey confirms that 90% of Hong Kong&#039;s largest financial groups have already wired AI tools directly into internal messaging platforms, document repositories, customer data stores, and trading-related systems—expanding the blast radius of a single compromised MCP gateway far beyond a standalone chatbot.
           </a>
         </li>
         <li>
           <a href="#sec-5" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            5. Developer Endpoint and Financial Integration Spillover: On the client side, Microsoft patched CVE-2026-120779 in Visual Studio Code build 1.145.3 (profiled December 2, 2026), where an unauthenticated attacker controlling a remote MCP server could achieve arbitrary code execution with the developer&#039;s permissions via a crafted notification link. Against this brittle substrate, the SFC Large Firm AI Readiness Survey confirms that 90% of Hong Kong&#039;s largest financial groups have already wired AI tools directly into internal messaging platforms, document repositories, customer data stores, and trading-related systems—expanding the blast radius of a single compromised MCP gateway far beyond a standalone chatbot.
+            5. Control-Plane / Execution-Plane Collapse (stdio on Shared Gateways): Running stdio MCP servers inside the same container or VM as the enterprise LLM router grants every tool subprocess access to the gateway&#039;s memory space, environment variables, and IAM instance profile. An application-level command allowlist (such as the now-deprecated CVE-2026-42271 mitigation) cannot reliably contain shell metacharacters or argument-injection flags once subprocess spawning is permitted.
           </a>
         </li>
         <li>
           <a href="#sec-6" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            6. Control-Plane / Execution-Plane Collapse (stdio on Shared Gateways): Running stdio MCP servers inside the same container or VM as the enterprise LLM router grants every tool subprocess access to the gateway&#039;s memory space, environment variables, and IAM instance profile. An application-level command allowlist (such as the now-deprecated CVE-2026-42271 mitigation) cannot reliably contain shell metacharacters or argument-injection flags once subprocess spawning is permitted.
+            6. Unauthenticated Localhost Pivoting via DNS Rebinding and IDE Clients: On quantitative researcher and developer workstations, local MCP servers bound to 127.0.0.1 without Host-header validation or DNS rebinding protection (CVE-2025-66414), or IDE integrations connecting to untrusted remote MCP servers (CVE-2026-120779), turn a browser tab or notification click into code execution inside the bank&#039;s development VDI.
           </a>
         </li>
         <li>
           <a href="#sec-7" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            7. Unauthenticated Localhost Pivoting via DNS Rebinding and IDE Clients: On quantitative researcher and developer workstations, local MCP servers bound to 127.0.0.1 without Host-header validation or DNS rebinding protection (CVE-2025-66414), or IDE integrations connecting to untrusted remote MCP servers (CVE-2026-120779), turn a browser tab or notification click into code execution inside the bank&#039;s development VDI.
+            7. Strategic Trade-offs and Counter-Perspectives
           </a>
         </li>
         <li>
           <a href="#sec-8" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            8. Strategic Trade-offs and Counter-Perspectives
+            8. Financial Regulatory and GRC Implications
           </a>
         </li>
         <li>
           <a href="#sec-9" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            9. Financial Regulatory and GRC Implications
+            9. Falsification Signals and 30-Day Executive Playbook
           </a>
         </li>
         <li>
           <a href="#sec-10" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            10. Falsification Signals and 30-Day Executive Playbook
+            10. Normative MCP Specification Hardening: Formal adoption of mandatory authentication (OAuth/mTLS), strict parameter-schema allowlisting, and capability-based sandboxing directly inside the core MCP specification and reference SDKs, eliminating the protocol-level security gaps identified in arXiv:2611.11104.
           </a>
         </li>
         <li>
           <a href="#sec-11" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            11. Normative MCP Specification Hardening: Formal adoption of mandatory authentication (OAuth/mTLS), strict parameter-schema allowlisting, and capability-based sandboxing directly inside the core MCP specification and reference SDKs, eliminating the protocol-level security gaps identified in arXiv:2611.11104.
+            11. Zero-Day Exploitation of Remote Streamable HTTP Transports: A wave of unauthenticated RCEs specifically targeting remote MCP HTTP/SSE servers that proves networked transport introduces a broader external attack surface than strictly isolated local runners.
           </a>
         </li>
         <li>
           <a href="#sec-12" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            12. Zero-Day Exploitation of Remote Streamable HTTP Transports: A wave of unauthenticated RCEs specifically targeting remote MCP HTTP/SSE servers that proves networked transport introduces a broader external attack surface than strictly isolated local runners.
+            12. Audit and Lock Down All LiteLLM &amp; AI Gateway Deployments (Platform Security / CloudSec): Immediately inventory every LiteLLM and open-source AI gateway instance across prod, staging, and dev. Upgrade LiteLLM to v1.104.0+, verify LITELLM_ENABLE_MCP_STDIO is explicitly unset/false, rotate all master keys (ensuring zero default sk-1234 keys), and confirm OAuth2 passthrough auth is patched (&gt;=v1.84.0).
           </a>
         </li>
         <li>
           <a href="#sec-13" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            13. Audit and Lock Down All LiteLLM &amp; AI Gateway Deployments (Platform Security / CloudSec): Immediately inventory every LiteLLM and open-source AI gateway instance across prod, staging, and dev. Upgrade LiteLLM to v1.104.0+, verify LITELLM_ENABLE_MCP_STDIO is explicitly unset/false, rotate all master keys (ensuring zero default sk-1234 keys), and confirm OAuth2 passthrough auth is patched (&gt;=v1.84.0).
+            13. Decouple MCP Tool Execution onto Remote Authenticated Microservices (AI Architecture): Prohibit stdio MCP servers on shared proxies. Migrate approved production MCP tools to isolated, non-root containers exposing Streamable HTTP over mTLS/OAuth, using parameterized library APIs rather than CLI shell wrappers, with full parameter-level audit logging piped to your SIEM.
           </a>
         </li>
         <li>
           <a href="#sec-14" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            14. Decouple MCP Tool Execution onto Remote Authenticated Microservices (AI Architecture): Prohibit stdio MCP servers on shared proxies. Migrate approved production MCP tools to isolated, non-root containers exposing Streamable HTTP over mTLS/OAuth, using parameterized library APIs rather than CLI shell wrappers, with full parameter-level audit logging piped to your SIEM.
-          </a>
-        </li>
-        <li>
-          <a href="#sec-15" class="hover:text-cyan-400 block py-1 border-l-2 border-transparent hover:border-cyan-400 pl-2 transition-colors truncate text-slate-400 text-xs font-mono">
-            15. Segregate AI Gateway Secrets from Downstream Execution Credentials (IAM / BISO): Remove broad database or trading-system credentials from AI gateway environment variables; enforce per-tool, short-lived workload-federated credentials scoped strictly to the individual MCP server&#039;s minimum required API permissions.
+            14. Segregate AI Gateway Secrets from Downstream Execution Credentials (IAM / BISO): Remove broad database or trading-system credentials from AI gateway environment variables; enforce per-tool, short-lived workload-federated credentials scoped strictly to the individual MCP server&#039;s minimum required API permissions.
           </a>
         </li>
                     </ul>
@@ -339,7 +335,7 @@
                     <p class="text-[11px] text-slate-300 font-light leading-relaxed">
                         Complimentary regulatory compilation mapping SFC, HKMA, PCPD &amp; IA requirements to unified controls and negative proofs.
                     </p>
-                    <a href="../contact.html?ref=alt-2026-12-06&focus=Enterprise%20Financial%20AI%20Governance%20%26%20Containment%20Baseline" class="w-full block text-center btn-cyan py-2.5 text-xs font-mono uppercase tracking-wider rounded-sm">
+                    <a href="../contact.html?ref=alt-2026-12-06&focus=Enterprise%20Financial%20AI%20Governance%20%26%20Containment%20Baseline" class="w-full block text-center btn-cyan px-3 py-2.5 text-[11px] leading-snug font-mono uppercase tracking-wide rounded-sm whitespace-normal">
                         Get First Compilation Free →
                     </a>
                 </div>
@@ -382,19 +378,19 @@
                     </div>
                 </header>
 
-                <!-- Answer-First Supervisory Executive Summary (Statutory Ground Truth) — GEO/AEO Optimization -->
+                <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
                 <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
-                        <span>Supervisory Executive Summary (Statutory Ground Truth)</span>
+                        <span>Executive Intelligence Summary</span>
                     </div>
                     <p class="text-xs sm:text-sm md:text-base text-slate-200 leading-relaxed font-sans font-normal">
-                        When the AI Guardrail Proxy Spawns a Shell: MCP Stdio Execution Risk and Gateway Hardening in Financial Services
+                        Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing generative and agentic AI is the centralized AI Gateway—a single proxy layer (frequently built on open-source routers such as LiteLLM) tasked with enforcing model routing, rate limits, PII redaction, audit logging, and API key custody.
                     </p>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3 text-xs font-mono text-slate-400 border-t border-white/10">
-                        <div><span class="text-slate-500">Statutory Framework:</span> <span class="text-cyan-300 font-bold">Agentic Security</span></div>
-                        <div><span class="text-slate-500">Regulatory Focus:</span> <span class="text-white font-bold">Enterprise Financial AI Governance &amp; Containment Baseline</span></div>
-                        <div><span class="text-slate-500">Supervisory Status:</span> <span class="text-emerald-400 font-bold">In-VPC Compliant</span></div>
+                        <div><span class="text-slate-500">Intelligence Domain:</span> <span class="text-cyan-300 font-bold">Agentic Security</span></div>
+                        <div><span class="text-slate-500">HK Supervisory Bridge:</span> <span class="text-white font-bold">Enterprise Financial AI Governance &amp; Containment Baseline</span></div>
+                        <div><span class="text-slate-500">Briefing Format:</span> <span class="text-emerald-400 font-bold">EN Audio + Essay</span></div>
                     </div>
                 </div>
 
@@ -414,7 +410,7 @@
                         </div>
                     </div>
                     
-                    <audio id="audio-briefing-player" controls class="w-full accent-cyan-400" preload="metadata">
+                    <audio id="audio-briefing-player" controls style="color-scheme: dark;" class="w-full h-11 rounded bg-midnight/80 accent-cyan-400" preload="metadata">
                         <source src="https://audio.ailingadvisory.com/episodes/2026-12-06_MCP-Proxy-RCE-Enterprise-AI-Gateway-Risk.m4a" type="audio/mp4">
                         <source src="https://audio.ailingadvisory.com/episodes/2026-12-06_MCP-Proxy-RCE-Enterprise-AI-Gateway-Risk.m4a" type="audio/mpeg">
                         Your browser does not support the audio element.
@@ -428,10 +424,12 @@
         <section id="sec-1" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
             <span class="text-xs font-mono text-cyan-400 font-bold">01</span>
-            <span>Executive Overview</span>
+            <span>Executive Summary and Core Thesis</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
-            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">When the AI Guardrail Proxy Spawns a Shell: MCP Stdio Execution Risk and Gateway Hardening in Financial Services</p>
+            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing generative and agentic AI is the centralized AI Gateway—a single proxy layer (frequently built on open-source routers such as LiteLLM) tasked with enforcing model routing, rate limits, PII redaction, audit logging, and API key custody. Between November 18 and December 4, 2026, a high-profile zero-day disclosure and vendor dispute exposed the structural flaw hidden inside that pattern. Following a five-month disclosure dispute with the Zero Day Initiative (ZDI-26-1031), NIST&#039;s NVD (CVE-2026-136535) and Broadcom Symantec&#039;s December 3–4 Protection Bulletin highlighted a high-severity Remote Code Execution (RCE) vulnerability (CVSS 7.2) in LiteLLM&#039;s Model Context Protocol (MCP) stdio configuration handling.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The core governance tension is sharper than a single software bug. LiteLLM ultimately declined to treat the flaw as a traditional patchable vulnerability, stating candidly that &quot;Stdio MCP servers run admin-chosen host commands... The CVE-2026-42271 allowlist doesn&#039;t limit what admins can run, isn&#039;t a security control, and will be removed&quot;—and instead disabled stdio MCP servers by default starting in v1.104.0 unless explicitly enabled via OS environment variable (LITELLM_ENABLE_MCP_STDIO=true), while blocking startup if the default sk-1234 master key remains in place. In parallel, empirical research published in November 2026 (arXiv:2611.11104) revealed that 87.5% of validated MCP CVEs are Critical or High severity, with 66.7% stemming from classic command injection, remote code execution, and path traversal rather than exotic prompt attacks.</p>
+<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">For financial CISOs, BISOs, CROs, and AI architects, the timing is acute. According to the Hong Kong Securities and Futures Commission&#039;s (SFC) first-ever Large Firm AI Readiness Survey (covering 20 large financial groups and 78 licensed corporations representing over 75% of Hong Kong securities turnover), 90% of firms have already connected AI tools to internal systems and 30% run agentic AI in production. Our core thesis is clear: when an institution attaches MCP stdio tool execution directly to a centralized AI gateway holding every upstream LLM and backend database credential, it collapses the governance control plane and the untrusted execution plane into the same OS process. Securing enterprise agentic finance requires physically decoupling gateway routing from subprocess tool execution—banning local stdio MCP transports on multi-tenant proxies and enforcing OS-level process confinement alongside remote, authenticated MCP isolation.</p>
           </div>
         </section>
         <!-- Inline Hong Kong Supervisory Impact & Conversion Bridge -->
@@ -465,17 +463,6 @@
         <section id="sec-2" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
             <span class="text-xs font-mono text-cyan-400 font-bold">02</span>
-            <span>Executive Summary and Core Thesis</span>
-          </h2>
-          <div class="prose prose-invert max-w-none text-slate-300">
-            <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing generative and agentic AI is the centralized AI Gateway—a single proxy layer (frequently built on open-source routers such as LiteLLM) tasked with enforcing model routing, rate limits, PII redaction, audit logging, and API key custody. Between November 18 and December 4, 2026, a high-profile zero-day disclosure and vendor dispute exposed the structural flaw hidden inside that pattern. Following a five-month disclosure dispute with the Zero Day Initiative (ZDI-26-1031), NIST&#039;s NVD (CVE-2026-136535) and Broadcom Symantec&#039;s December 3–4 Protection Bulletin highlighted a high-severity Remote Code Execution (RCE) vulnerability (CVSS 7.2) in LiteLLM&#039;s Model Context Protocol (MCP) stdio configuration handling.</p>
-<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">The core governance tension is sharper than a single software bug. LiteLLM ultimately declined to treat the flaw as a traditional patchable vulnerability, stating candidly that &quot;Stdio MCP servers run admin-chosen host commands... The CVE-2026-42271 allowlist doesn&#039;t limit what admins can run, isn&#039;t a security control, and will be removed&quot;—and instead disabled stdio MCP servers by default starting in v1.104.0 unless explicitly enabled via OS environment variable (LITELLM_ENABLE_MCP_STDIO=true), while blocking startup if the default sk-1234 master key remains in place. In parallel, empirical research published in November 2026 (arXiv:2611.11104) revealed that 87.5% of validated MCP CVEs are Critical or High severity, with 66.7% stemming from classic command injection, remote code execution, and path traversal rather than exotic prompt attacks.</p>
-<p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">For financial CISOs, BISOs, CROs, and AI architects, the timing is acute. According to the Hong Kong Securities and Futures Commission&#039;s (SFC) first-ever Large Firm AI Readiness Survey (covering 20 large financial groups and 78 licensed corporations representing over 75% of Hong Kong securities turnover), 90% of firms have already connected AI tools to internal systems and 30% run agentic AI in production. Our core thesis is clear: when an institution attaches MCP stdio tool execution directly to a centralized AI gateway holding every upstream LLM and backend database credential, it collapses the governance control plane and the untrusted execution plane into the same OS process. Securing enterprise agentic finance requires physically decoupling gateway routing from subprocess tool execution—banning local stdio MCP transports on multi-tenant proxies and enforcing OS-level process confinement alongside remote, authenticated MCP isolation.</p>
-          </div>
-        </section>
-        <section id="sec-3" class="pt-6 border-t border-white/5 space-y-4">
-          <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">03</span>
             <span>Empirical Evidence and Ecosystem Context</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
@@ -483,9 +470,9 @@
 <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Three converging bodies of evidence illustrate the scale of this exposure:</p>
           </div>
         </section>
-        <section id="sec-4" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-3" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">04</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">03</span>
             <span>The LiteLLM MCP Proxy Zero-Day and Disclosure Dispute (CVE-2026-136535): As documented in ZDI-26-1031, researchers reported unsanitized user-supplied strings in LiteLLM&#039;s MCP stdio configuration leading to arbitrary system calls on June 17, 2026. After initially closing the report as a false positive in September, reopening it in October when the prior CVE-2026-42271 allowlist proved incomplete, and then reversing course on November 17 to dispute that admin-configured stdio commands constitute a vulnerability, LiteLLM forced a zero-day publication on November 18, followed by Broadcom/Symantec&#039;s December 3–4 enterprise protection bulletin. Crucially, this was not an isolated LiteLLM MCP flaw: earlier releases also suffered an OAuth2 passthrough authentication bypass (patched in v1.84.0) where a fabricated Authorization header fell back to an empty UserAPIKeyAuth() object, allowing unauthenticated requests to reach MCP tooling without a valid LiteLLM key.</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
@@ -499,9 +486,9 @@
 </ul>
           </div>
         </section>
-        <section id="sec-5" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-4" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">05</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">04</span>
             <span>Developer Endpoint and Financial Integration Spillover: On the client side, Microsoft patched CVE-2026-120779 in Visual Studio Code build 1.145.3 (profiled December 2, 2026), where an unauthenticated attacker controlling a remote MCP server could achieve arbitrary code execution with the developer&#039;s permissions via a crafted notification link. Against this brittle substrate, the SFC Large Firm AI Readiness Survey confirms that 90% of Hong Kong&#039;s largest financial groups have already wired AI tools directly into internal messaging platforms, document repositories, customer data stores, and trading-related systems—expanding the blast radius of a single compromised MCP gateway far beyond a standalone chatbot.</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
@@ -514,9 +501,9 @@
 <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Four concrete architectural failure modes recur across enterprise MCP deployments in financial services:</p>
           </div>
         </section>
-        <section id="sec-6" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-5" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">06</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">05</span>
             <span>Control-Plane / Execution-Plane Collapse (stdio on Shared Gateways): Running stdio MCP servers inside the same container or VM as the enterprise LLM router grants every tool subprocess access to the gateway&#039;s memory space, environment variables, and IAM instance profile. An application-level command allowlist (such as the now-deprecated CVE-2026-42271 mitigation) cannot reliably contain shell metacharacters or argument-injection flags once subprocess spawning is permitted.</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
@@ -525,9 +512,9 @@
 </ol>
           </div>
         </section>
-        <section id="sec-7" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-6" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">07</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">06</span>
             <span>Unauthenticated Localhost Pivoting via DNS Rebinding and IDE Clients: On quantitative researcher and developer workstations, local MCP servers bound to 127.0.0.1 without Host-header validation or DNS rebinding protection (CVE-2025-66414), or IDE integrations connecting to untrusted remote MCP servers (CVE-2026-120779), turn a browser tab or notification click into code execution inside the bank&#039;s development VDI.</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
@@ -537,9 +524,9 @@
 <div class="my-4 p-4 bg-navy-card/60 border border-white/10 rounded-sm space-y-1.5 text-sm text-slate-200"><div class="font-bold text-white">MCP Layer &amp; Component</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Verified Late-2026 Vulnerability Signal</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Root Cause &amp; Architectural Flaw</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Financial Services Blast Radius</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Deterministic Harness &amp; Remediation Control</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Enterprise AI Gateway / Proxy (stdio Transport)</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">LiteLLM CVE-2026-136535 / ZDI-26-1031 (CVSS 7.2); pre-v1.84.0 OAuth2 bypass</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Local OS subprocess spawning inside multi-tenant LLM router; weak admin/master-key isolation</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Full theft of all upstream LLM keys, RAG database credentials, and internal API lateral pivot</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Upgrade to v1.104.0+; ban stdio MCP on shared proxies (LITELLM_ENABLE_MCP_STDIO unset); enforce OS child-process blocking (AppArmor/seccomp/DCS)</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">MCP Tool Servers (Git, File, DB Wrappers)</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Anthropic mcp-server-git CVE-2025-68143/68144/68145 (arXiv:2611.11104)</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Unsanitized JSON tool arguments forwarded to CLI shells; incomplete path canonicalization (75% IV rate)</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Source-code exfiltration, repository tampering, unauthorized filesystem read/write</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Replace CLI shell wrappers with parameterized library APIs; run each MCP server in an isolated, non-root microVM/container with read-only mounts</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Developer IDE &amp; Desktop MCP Hosts</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">VS Code CVE-2026-120779 (build &lt;1.145.3); Dive CVE-2026-23523</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Remote MCP server notification RCE; deeplink-driven unauthorized MCP server installation</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Compromise of developer/quant VDI, internal git credentials, and CI/CD tokens</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Patch VS Code &gt;=1.145.3; enforce enterprise allowlist of approved MCP servers via MDM/GPO; block ad-hoc remote MCP connections</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Shared MCP SDKs &amp; Code Generators</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">MCP TypeScript SDK CVE-2025-66414 (DNS rebinding) &amp; CVE-2026-0621 (ReDoS); Orval CVE-2026-22785</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Protocol spec gaps (no mandatory transport/Host validation); unescaped OpenAPI metadata</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Browser-to-localhost internal network pivoting; CPU exhaustion DoS; build-pipeline RCE</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Maintain an MCP-BOM in CI/CD; enforce TypeScript SDK &gt;=1.25.1 and Orval &gt;=8.0.2; require mTLS/OAuth on networked MCP transports</div></div>
           </div>
         </section>
-        <section id="sec-8" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-7" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">08</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">07</span>
             <span>Strategic Trade-offs and Counter-Perspectives</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
@@ -553,9 +540,9 @@
 </ul>
           </div>
         </section>
-        <section id="sec-9" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-8" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">09</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">08</span>
             <span>Financial Regulatory and GRC Implications</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
@@ -563,18 +550,18 @@
 <div class="my-4 p-4 bg-navy-card/60 border border-white/10 rounded-sm space-y-1.5 text-sm text-slate-200"><div class="font-bold text-white">Jurisdiction &amp; Framework</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Core Supervisory Signal</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Concrete Compliance &amp; Audit Implications for MCP Gateways &amp; Tool Connectivity</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Hong Kong — SFC Large Firm AI Readiness Survey (Nov 2, 2026, 26PR182) &amp; HKMA ART Framework</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">SFC found 90% of large HK financial firms connect AI to internal systems (messaging, customer data, trading) and 30% run agentic AI in production; SFC&#039;s four priorities center on cybersecurity/operational resilience and human-anchored governance.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Licensed corporations must expand their AI inventory beyond foundation models to include all MCP gateways, tool servers, and connectors. An unhardened LiteLLM stdio gateway connected to client or trading repositories constitutes a direct control-perimeter failure under SFC cybersecurity expectations and HKMA ART Resilience principles.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">United States — OCC Bulletin 2026-54 (Nov 4, 2026) &amp; Fed/OCC/FDIC SR 26-2 (Apr 17, 2026)</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">SR 26-2 superseded SR 11-7 and excluded agentic AI from its model definition, shifting responsibility to bank risk controls. OCC Bulletin 2026-54 instructs examiners to rank AI across 4 tiers by consequence and transfer of agency (Tier 1: payments, credit, market access), treating activity outside approved purpose as a control failure.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Because an MCP gateway mediates the transfer of agency from LLM to internal systems, any proxy capable of executing arbitrary host commands via stdio breaches OCC&#039;s &quot;purpose&quot; and &quot;control&quot; pillars—even if the underlying LLM is only used for Tier 3 summarization—because the gateway&#039;s blast radius reaches Tier 1 infrastructure.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Singapore — MAS TRM Guidelines &amp; SAFR Runtime Safeguards</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">MAS expects least-privilege segregation of duties, strict vulnerability/patch management on internet- and internal-facing middleware, and pre-execution runtime checkpoints for agentic finance (SAFR).</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Running MCP stdio subprocesses inside a shared proxy holding master LLM/DB keys violates MAS TRM privilege-isolation principles. Audit logs must capture full MCP tool invocation parameters and enforce pre-execution policy verification outside the proxy worker process.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">European Union — EU DORA (Articles 8, 9 &amp; 28)</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Mandates continuous ICT asset and dependency inventories, strict network/process segmentation, timely patching of critical/high vulnerabilities, and third-party ICT software supply-chain risk controls.</div><div class="text-slate-300 text-xs sm:text-sm font-light leading-relaxed">Open-source AI gateways (LiteLLM) and MCP SDKs (@modelcontextprotocol/sdk) embedded in critical functions fall squarely under DORA ICT risk management. Institutions must track MCP components in software bills of materials (SBOMs/MCP-BOMs) and enforce OS-level containment against zero-day vendor disputes.</div></div>
           </div>
         </section>
-        <section id="sec-10" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-9" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">10</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">09</span>
             <span>Falsification Signals and 30-Day Executive Playbook</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
             <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Our architectural recommendation—banning stdio MCP on shared enterprise AI gateways and enforcing OS-level process confinement—would require reassessment if any of three falsification signals emerge:</p>
           </div>
         </section>
-        <section id="sec-11" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-10" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">11</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">10</span>
             <span>Normative MCP Specification Hardening: Formal adoption of mandatory authentication (OAuth/mTLS), strict parameter-schema allowlisting, and capability-based sandboxing directly inside the core MCP specification and reference SDKs, eliminating the protocol-level security gaps identified in arXiv:2611.11104.</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
@@ -583,18 +570,18 @@
 </ol>
           </div>
         </section>
-        <section id="sec-12" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-11" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">12</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">11</span>
             <span>Zero-Day Exploitation of Remote Streamable HTTP Transports: A wave of unauthenticated RCEs specifically targeting remote MCP HTTP/SSE servers that proves networked transport introduces a broader external attack surface than strictly isolated local runners.</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
             <p class="text-sm sm:text-base text-slate-200 leading-7 my-3.5 font-light">Over the next 30 days, financial CISOs, BISOs, AI architects, and TPRM teams should execute six concrete, verifiable controls:</p>
           </div>
         </section>
-        <section id="sec-13" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-12" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">13</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">12</span>
             <span>Audit and Lock Down All LiteLLM &amp; AI Gateway Deployments (Platform Security / CloudSec): Immediately inventory every LiteLLM and open-source AI gateway instance across prod, staging, and dev. Upgrade LiteLLM to v1.104.0+, verify LITELLM_ENABLE_MCP_STDIO is explicitly unset/false, rotate all master keys (ensuring zero default sk-1234 keys), and confirm OAuth2 passthrough auth is patched (&gt;=v1.84.0).</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
@@ -603,9 +590,9 @@
 </ol>
           </div>
         </section>
-        <section id="sec-14" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-13" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">14</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">13</span>
             <span>Decouple MCP Tool Execution onto Remote Authenticated Microservices (AI Architecture): Prohibit stdio MCP servers on shared proxies. Migrate approved production MCP tools to isolated, non-root containers exposing Streamable HTTP over mTLS/OAuth, using parameterized library APIs rather than CLI shell wrappers, with full parameter-level audit logging piped to your SIEM.</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">
@@ -614,9 +601,9 @@
 </ol>
           </div>
         </section>
-        <section id="sec-15" class="pt-6 border-t border-white/5 space-y-4">
+        <section id="sec-14" class="pt-6 border-t border-white/5 space-y-4">
           <h2 class="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-baseline gap-2.5 font-sans">
-            <span class="text-xs font-mono text-cyan-400 font-bold">15</span>
+            <span class="text-xs font-mono text-cyan-400 font-bold">14</span>
             <span>Segregate AI Gateway Secrets from Downstream Execution Credentials (IAM / BISO): Remove broad database or trading-system credentials from AI gateway environment variables; enforce per-tool, short-lived workload-federated credentials scoped strictly to the individual MCP server&#039;s minimum required API permissions.</span>
           </h2>
           <div class="prose prose-invert max-w-none text-slate-300">

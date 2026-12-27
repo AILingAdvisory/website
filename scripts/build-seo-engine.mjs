@@ -24,6 +24,7 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const CORNERSTONES_PATH = path.join(ROOT_DIR, 'data', 'cornerstone-dispatches.json');
 const INTELLIGENCE_PATH = path.join(ROOT_DIR, 'intelligence.json');
 const DATA_INTELLIGENCE_PATH = path.join(ROOT_DIR, 'data', 'intelligence.json');
+const DATA_INTELLIGENCE_INDEX_PATH = path.join(ROOT_DIR, 'data', 'intelligence-index.json');
 const INTELLIGENCE_JS_PATH = path.join(ROOT_DIR, 'intelligence.js');
 const DATA_INTELLIGENCE_JS_PATH = path.join(ROOT_DIR, 'data', 'intelligence.js');
 
@@ -54,9 +55,15 @@ try {
 }
 
 const CORNERSTONE_IDS = ['alt-2026-hkma-art', 'alt-2026-sfc-genai-cyber', 'alt-2026-sfc-schedule7', 'alt-2026-pcpd-data-drift'];
-const cornerstones = fs.existsSync(CORNERSTONES_PATH) 
+const cornerstones = (fs.existsSync(CORNERSTONES_PATH) 
   ? JSON.parse(fs.readFileSync(CORNERSTONES_PATH, 'utf8')) 
-  : [];
+  : []).map(c => ({
+    ...c,
+    audioUrl: null,
+    duration: 0,
+    durationFormatted: '',
+    isCornerstone: true
+  }));
 const dailyEpisodes = intelligence.episodes || [];
 
 // Deterministically merge: cornerstones are ALWAYS pinned to the top of catalogue, sitemap & llms.txt
@@ -149,29 +156,65 @@ function truncateClean(str, maxLen) {
   return (lastSpace > 40 ? slice.slice(0, lastSpace) : slice).replace(/[,;:\-–—]+$/, '').trim() + '…';
 }
 
+function isShortDeckSection(sec) {
+  if (!sec || typeof sec.content !== 'string') return false;
+  const trimmed = sec.content.trim();
+  if (!trimmed || trimmed.length > 240) return false;
+  const nonEmptyLines = trimmed.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  return nonEmptyLines.length === 1 && !/[.!?]$/.test(nonEmptyLines[0]);
+}
+
+function getDeckSubtitle(ep) {
+  const isCornerstone = CORNERSTONE_IDS.includes(ep.id);
+  if (isCornerstone && ep.subtitle) {
+    return cleanText(ep.subtitle);
+  }
+  const sections = ep.sections || [];
+  // Case 1: Section 0 is a dedicated 1-line deck/subheadline ("Executive Overview")
+  if (sections.length > 1 && /^Executive Overview$/i.test(sections[0]?.title || '') && isShortDeckSection(sections[0])) {
+    return cleanText(sections[0].content);
+  }
+  // Case 2: Monolithic single-section essay starting with Full Title + AI LING ADVISORY byline
+  if (sections.length === 1 && typeof sections[0]?.content === 'string') {
+    const firstLines = sections[0].content.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+    if (firstLines.length >= 2 && firstLines[0].length >= 20 && firstLines[0].length <= 150 && /AI LING ADVISORY/i.test(firstLines[1])) {
+      return cleanText(firstLines[0]);
+    }
+  }
+  return truncateClean(cleanText(ep.subtitle || ep.title || '').replace(/\.{3,}$/, ''), 200);
+}
+
 function getExecutiveSummary(ep) {
   if (ep.summary && ep.summary.trim()) {
     const cleaned = cleanText(ep.summary);
     if (cleaned.length > 50 && !/^Welcome to/i.test(cleaned)) {
-      return truncateClean(cleaned, 340);
+      return truncateClean(cleaned, 360);
     }
   }
+  const deck = getDeckSubtitle(ep);
   const sections = ep.sections || [];
-  for (const sec of sections) {
+  for (let sIdx = 0; sIdx < sections.length; sIdx++) {
+    const sec = sections[sIdx];
+    // Skip short 1-line deck stubs so the executive summary box contains substantive prose, never repeating the deck verbatim
+    if (sIdx === 0 && sections.length > 1 && isShortDeckSection(sec)) {
+      continue;
+    }
     const rawContent = sec.content || '';
     const lines = rawContent
       .split(/\n+/)
       .map(l => cleanText(l.replace(/^[*•\-]\s+/, '')))
       .filter(l =>
-        l.length > 75 &&
+        l.length > 90 &&
+        l !== deck &&
         !l.includes('____') &&
+        !/^(?:An?\s+AI LING ADVISORY|AI LING ADVISORY\s*\|)/i.test(l) &&
         !/^(?:Publication Date|Classification|Primary|Prepared for|Target Audience|Document Ref|Executive Summary|Executive Overview|Table of Contents)\b/i.test(l) &&
         !/^[A-Za-z0-9\s/&,–-]{1,42}:$/.test(l)
       );
     if (lines.length > 0) {
-      const prose = lines.find(l => l.length >= 100 && /[.!?]$/.test(l)) || lines[0];
-      if (prose && prose.length > 65) {
-        return truncateClean(prose, 340);
+      const prose = lines.find(l => l.length >= 120 && /[.!?]["”’)]?$/.test(l)) || lines[0];
+      if (prose && prose.length > 80) {
+        return truncateClean(prose, 360);
       }
     }
   }
@@ -213,12 +256,79 @@ function buildHtmlTable(headers, rows) {
 </div>`;
 }
 
+function splitMonolithicSection(sec) {
+  const rawLines = (sec.content || '').replace(/\r\n/g, '\n').split('\n');
+  const lines = rawLines.map(l => l.trimEnd());
+  // Strip duplicated headline + AI LING ADVISORY byline at the very top of monolithic essays
+  let startIdx = 0;
+  while (startIdx < lines.length && lines[startIdx].trim() === '') startIdx++;
+  if (startIdx + 1 < lines.length && lines[startIdx].trim().length <= 150 && /AI LING ADVISORY/i.test(lines[startIdx + 1])) {
+    startIdx += 2;
+  } else if (startIdx < lines.length && /AI LING ADVISORY/i.test(lines[startIdx]) && lines[startIdx].trim().length <= 120) {
+    startIdx += 1;
+  }
+
+  const headingIndices = [];
+  for (let i = startIdx; i < lines.length; i++) {
+    const line = lines[i];
+    const t = line.trim();
+    if (!t || /^\t/.test(line) || /^[*•\-]\s+/.test(t) || /^\d+\.\s+/.test(t)) continue;
+    if (t.length < 10 || t.length > 105) continue;
+    // Find next non-empty line
+    let nextIdx = i + 1;
+    while (nextIdx < lines.length && lines[nextIdx].trim() === '') nextIdx++;
+    if (nextIdx >= lines.length) continue;
+    const nextLine = lines[nextIdx];
+    // Never treat a tab-table column header as a section heading
+    if (/^\t/.test(nextLine)) continue;
+    // Must be followed by substantive prose (or another subsection)
+    const isRomanHeading = /^[IVX]+\.\s+\S+/.test(t);
+    const endsLikeSentence = /[.,;!]$/.test(t) && !isRomanHeading;
+    if (endsLikeSentence) continue;
+    if (nextLine.trim().length >= 90 || isRomanHeading) {
+      headingIndices.push(i);
+    }
+  }
+
+  if (headingIndices.length < 2) {
+    return [sec];
+  }
+
+  const result = [];
+  // Any intro prose before the first detected heading
+  const introBody = lines.slice(startIdx, headingIndices[0]).join('\n').trim();
+  if (introBody.length > 80) {
+    result.push({ title: 'Executive Overview', content: introBody });
+  }
+  for (let h = 0; h < headingIndices.length; h++) {
+    const idx = headingIndices[h];
+    const nextHeadingIdx = h + 1 < headingIndices.length ? headingIndices[h + 1] : lines.length;
+    const title = lines[idx].trim().replace(/^[IVX]+\.\s+/, '');
+    const content = lines.slice(idx + 1, nextHeadingIdx).join('\n').trim();
+    if (content.length > 0) {
+      result.push({ title, content });
+    }
+  }
+  return result.length >= 2 ? result : [sec];
+}
+
 function normalizeEpisodeSections(rawSections, preserveCustomHtml = false) {
   if (!Array.isArray(rawSections) || rawSections.length === 0) return [];
+  let workingSections = rawSections.slice();
+  if (!preserveCustomHtml) {
+    // Drop redundant 1-line deck-only "Executive Overview" stub when substantive sections follow
+    if (workingSections.length > 1 && /^Executive Overview$/i.test(workingSections[0]?.title || '') && isShortDeckSection(workingSections[0])) {
+      workingSections = workingSections.slice(1);
+    }
+    // Split monolithic single-section essays (>3,000 chars) into navigable chapters
+    if (workingSections.length === 1 && typeof workingSections[0]?.content === 'string' && workingSections[0].content.length > 3000) {
+      workingSections = splitMonolithicSection(workingSections[0]);
+    }
+  }
   const normalized = [];
   let i = 0;
-  while (i < rawSections.length) {
-    const sec = { ...rawSections[i] };
+  while (i < workingSections.length) {
+    const sec = { ...workingSections[i] };
     if ((!preserveCustomHtml || !sec.contentHtml) && typeof sec.content === 'string') {
       const lines = sec.content.replace(/\r\n/g, '\n').split('\n');
       while (lines.length > 0 && lines[lines.length - 1].trim() === '') lines.pop();
@@ -233,8 +343,8 @@ function normalizeEpisodeSections(rawSections, preserveCustomHtml = false) {
         if (headers.length >= 2 && headers.length <= 6 && headerFirst.length > 0 && headerFirst.length <= 70) {
           const tableRows = [];
           let j = i + 1;
-          while (j < rawSections.length) {
-            const candidate = rawSections[j];
+          while (j < workingSections.length) {
+            const candidate = workingSections[j];
             if ((preserveCustomHtml && candidate.contentHtml) || !candidate.content) break;
             const cLines = candidate.content.replace(/\r\n/g, '\n').split('\n').filter(l => l.trim().length > 0);
             const tabCount = cLines.filter(l => /^\t/.test(l)).length;
@@ -405,6 +515,43 @@ function getPrimaryFocus(ep) {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
+// 0. GENERATE LIGHTWEIGHT INTELLIGENCE INDEX (/data/intelligence-index.json)
+// ─────────────────────────────────────────────────────────────────────────────
+// Keeps homepage hydration ~35 KB instead of downloading the 6+ MB full-text archive.
+try {
+  const lightweightIndex = {
+    series: intelligence.series || 'AI LING Frontier AI Governance Think Tank',
+    updatedAt: intelligence.updatedAt || latestEpisodeDate,
+    totalEpisodes: episodes.length,
+    episodes: episodes.map(ep => {
+      const isCs = CORNERSTONE_IDS.includes(ep.id);
+      return {
+        id: ep.id,
+        date: ep.date || latestEpisodeDate,
+        title: ep.title,
+        subtitle: getDeckSubtitle(ep),
+        summary: getExecutiveSummary(ep),
+        audioUrl: isCs ? null : (ep.audioUrl || null),
+        duration: isCs ? 0 : (ep.duration || 0),
+        durationFormatted: isCs ? '' : (ep.durationFormatted || ''),
+        cnAudioUrl: isCs ? null : (ep.cnAudioUrl || null),
+        cnTitle: isCs ? null : (ep.cnTitle || null),
+        cnDuration: isCs ? 0 : (ep.cnDuration || 0),
+        cnDurationFormatted: isCs ? '' : (ep.cnDurationFormatted || ''),
+        wordCount: ep.wordCount || 0,
+        readTimeMin: ep.readTimeMin || 10,
+        tags: ep.tags || [],
+        isCornerstone: isCs
+      };
+    })
+  };
+  fs.writeFileSync(DATA_INTELLIGENCE_INDEX_PATH, JSON.stringify(lightweightIndex), 'utf8');
+  console.log(`[SEO Engine] Successfully generated lightweight /data/intelligence-index.json (${(fs.statSync(DATA_INTELLIGENCE_INDEX_PATH).size / 1024).toFixed(1)} KB).`);
+} catch (idxErr) {
+  console.warn('[SEO Engine] Note on lightweight index:', idxErr.message);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
 // 1. GENERATE INDIVIDUAL DISPATCH PAGES (/dispatches/[id].html)
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -417,9 +564,10 @@ episodes.forEach((ep, index) => {
 
   const isCornerstone = CORNERSTONE_IDS.includes(ep.id);
   const titleEsc = escapeHtml(ep.title);
+  const deckText = getDeckSubtitle(ep);
   const summaryText = getExecutiveSummary(ep);
   const metaDescText = getMetaDescription(ep);
-  const subtitleEsc = escapeHtml(summaryText);
+  const subtitleEsc = escapeHtml(deckText);
   const metaDescEsc = escapeHtml(metaDescText);
   const summaryEsc = escapeHtml(summaryText);
   const dateStr = ep.date || latestEpisodeDate;
@@ -652,6 +800,7 @@ episodes.forEach((ep, index) => {
             box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.3);
         }
         html, body { overflow-x: hidden; }
+        audio { color-scheme: dark; }
         .min-w-0 { min-width: 0 !important; }
         .max-w-full { max-width: 100% !important; }
     </style>
@@ -729,7 +878,7 @@ episodes.forEach((ep, index) => {
                     <p class="text-[11px] text-slate-300 font-light leading-relaxed">
                         Complimentary regulatory compilation mapping SFC, HKMA, PCPD &amp; IA requirements to unified controls and negative proofs.
                     </p>
-                    <a href="../contact.html?ref=${ep.id}&focus=${focusParam}" class="w-full block text-center btn-cyan py-2.5 text-xs font-mono uppercase tracking-wider rounded-sm">
+                    <a href="../contact.html?ref=${ep.id}&focus=${focusParam}" class="w-full block text-center btn-cyan px-3 py-2.5 text-[11px] leading-snug font-mono uppercase tracking-wide rounded-sm whitespace-normal">
                         Get First Compilation Free →
                     </a>
                 </div>
@@ -772,19 +921,19 @@ episodes.forEach((ep, index) => {
                     </div>
                 </header>
 
-                <!-- Answer-First Supervisory Executive Summary (Statutory Ground Truth) — GEO/AEO Optimization -->
+                <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
                 <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
-                        <span>Supervisory Executive Summary (Statutory Ground Truth)</span>
+                        <span>${isCornerstone ? 'Supervisory Executive Summary (Statutory Ground Truth)' : 'Executive Intelligence Summary'}</span>
                     </div>
                     <p class="text-xs sm:text-sm md:text-base text-slate-200 leading-relaxed font-sans font-normal">
                         ${summaryEsc}
                     </p>
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3 text-xs font-mono text-slate-400 border-t border-white/10">
-                        <div><span class="text-slate-500">Statutory Framework:</span> <span class="text-cyan-300 font-bold">${escapeHtml(tags[0] || 'Hong Kong Financial AI')}</span></div>
-                        <div><span class="text-slate-500">Regulatory Focus:</span> <span class="text-white font-bold">${escapeHtml(primaryFocus)}</span></div>
-                        <div><span class="text-slate-500">Supervisory Status:</span> <span class="text-emerald-400 font-bold">In-VPC Compliant</span></div>
+                        <div><span class="text-slate-500">${isCornerstone ? 'Statutory Framework:' : 'Intelligence Domain:'}</span> <span class="text-cyan-300 font-bold">${escapeHtml(tags[0] || 'Hong Kong Financial AI')}</span></div>
+                        <div><span class="text-slate-500">${isCornerstone ? 'Regulatory Focus:' : 'HK Supervisory Bridge:'}</span> <span class="text-white font-bold">${escapeHtml(primaryFocus)}</span></div>
+                        <div><span class="text-slate-500">${isCornerstone ? 'Supervisory Status:' : 'Briefing Format:'}</span> <span class="text-emerald-400 font-bold">${isCornerstone ? 'In-VPC Deterministic Baseline' : (cnAudioUrl ? 'EN / 中文 Audio + Essay' : 'EN Audio + Essay')}</span></div>
                     </div>
                 </div>
 
@@ -808,7 +957,7 @@ episodes.forEach((ep, index) => {
                         </div>
                     </div>
                     ${cnAudioUrl && cnTitle ? `<div id="audio-briefing-cn-title" class="hidden text-xs text-slate-300 font-sans">${escapeHtml(cnTitle)}</div>` : ''}
-                    <audio id="audio-briefing-player" controls class="w-full accent-cyan-400" preload="metadata">
+                    <audio id="audio-briefing-player" controls style="color-scheme: dark;" class="w-full h-11 rounded bg-midnight/80 accent-cyan-400" preload="metadata">
                         <source src="${audioUrl}" type="audio/mp4">
                         <source src="${audioUrl}" type="audio/mpeg">
                         Your browser does not support the audio element.
@@ -970,21 +1119,25 @@ const directoryItemsHtml = episodes.map((ep, i) => {
   const subtitleEsc = escapeHtml(getExecutiveSummary(ep));
   const tags = (ep.tags || []).slice(0, 3);
   const isCornerstone = CORNERSTONE_IDS.includes(ep.id);
+  const hasCnAudio = !isCornerstone && Boolean(ep.cnAudioUrl);
   const badgeHtml = isCornerstone ? `
-    <span class="px-2 py-0.5 bg-cyan-950/80 border border-cyan-400/50 rounded text-cyan-300 text-[10px] font-mono font-bold uppercase tracking-wider flex items-center gap-1">
-      <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
-      Cornerstone Whitepaper
-    </span>` : '';
+    <span class="px-2 py-0.5 bg-cyan-950/80 border border-cyan-400/50 rounded text-cyan-300 text-[10px] font-mono font-bold uppercase tracking-wider inline-flex items-center gap-1 whitespace-nowrap">
+      <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse shrink-0"></span>
+      Cornerstone
+    </span>` : (hasCnAudio ? `
+    <span class="px-2 py-0.5 bg-emerald-950/70 border border-emerald-500/40 rounded text-emerald-300 text-[10px] font-mono font-bold uppercase tracking-wider whitespace-nowrap">
+      EN / 中文
+    </span>` : '');
 
   return `
     <article class="p-6 bg-navy-card/80 border ${isCornerstone ? 'border-cyan-500/40 shadow-lg shadow-cyan-950/30' : 'border-white/10'} hover:border-cyan-500/60 rounded-sm transition-all group flex flex-col justify-between">
       <div class="space-y-3">
-        <div class="flex items-center justify-between text-xs font-mono">
-          <div class="flex items-center gap-2">
-            <span class="text-cyan-400 font-bold">${ep.date}</span>
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="text-cyan-400 font-bold whitespace-nowrap">${ep.date}</span>
             ${badgeHtml}
           </div>
-          <span class="text-slate-400">${isCornerstone ? 'Technical Guide' : (ep.durationFormatted || '25:00')}</span>
+          <span class="text-slate-400 whitespace-nowrap">${isCornerstone ? 'Technical Guide' : (ep.durationFormatted || '25:00')}</span>
         </div>
         <h2 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug">
           <a href="./${ep.id}.html">${titleEsc}</a>
@@ -1201,12 +1354,13 @@ const llmsTxtContent = `# AI LING ADVISORY — PEARL: Policy Engine for the AI R
    - High-Level Principles on Artificial Intelligence.
 2. **Securities and Futures Commission (SFC)**:
    - Code of Conduct Schedule 7 (Algorithmic Trading & Direct Market Access — including mathematical Negative Proof exemptions).
-   - Circular 24EC55 & 26EC32 (Use of Generative AI by Licensed Corporations).
+   - Circular 24EC55 (Use of Generative AI Language Models) & Circular 26EC32 (Enhanced Cybersecurity Measures for AI-Enabled Cyberattacks).
 3. **Privacy Commissioner for Personal Data (PCPD)**:
-   - Artificial Intelligence: Model Personal Data Protection Framework under the PDPO (Cap. 486) & Data Protection Principles (DPPs).
+   - Artificial Intelligence: Model Personal Data Protection Framework & Agentic AI Guidance under the PDPO (Cap. 486) Schedule 1 Data Protection Principles (DPPs).
 4. **Insurance Authority (IA)**:
-   - Guideline on Enterprise Cybersecurity (GL20).
-   - Guidelines GL14 and GL22.
+   - Guideline on Outsourcing (GL14).
+   - Revised Guideline on Cybersecurity (GL20) & Cyber Resilience Assessment Framework (CRAF).
+   - Guideline on Enterprise Risk Management (GL21).
 
 ## Flagship Hong Kong Regulatory Cornerstone Whitepapers
 ${cornerstoneList}

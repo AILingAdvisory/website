@@ -215,34 +215,41 @@
 
           init() {
               const loadDispatches = async () => {
-                  const urls = ['./data/intelligence.json', './intelligence.json'];
+                  const urls = ['./data/intelligence-index.json', './data/intelligence.json', './intelligence.json'];
                   for (const url of urls) {
                       try {
                           const res = await fetch(url);
                           if (!res.ok) continue;
                           const data = await res.json();
                           if (data && Array.isArray(data.episodes) && data.episodes.length > 0) {
+                              const cornerstoneIds = new Set(['alt-2026-hkma-art', 'alt-2026-sfc-genai-cyber', 'alt-2026-sfc-schedule7', 'alt-2026-pcpd-data-drift']);
                               this.intelligence = {
                                   totalEpisodes: data.totalEpisodes || data.episodes.length,
-                                  episodes: data.episodes.map(ep => ({
-                                      id: ep.id,
-                                      date: ep.date,
-                                      title: ep.title,
-                                      subtitle: ep.subtitle,
-                                      summary: ep.summary,
-                                      audioUrl: ep.audioUrl || null,
-                                      duration: ep.duration || 0,
-                                      durationFormatted: ep.durationFormatted || '',
-                                      cnAudioUrl: ep.cnAudioUrl || null,
-                                      cnTitle: ep.cnTitle || null,
-                                      cnDuration: ep.cnDuration || 0,
-                                      cnDurationFormatted: ep.cnDurationFormatted || '',
-                                      wordCount: ep.wordCount || 0,
-                                      readTimeMin: ep.readTimeMin || 0,
-                                      tags: ep.tags || [],
-                                      sections: ep.sections || []
-                                  }))
+                                  episodes: data.episodes.map(ep => {
+                                      const isCs = Boolean(ep.isCornerstone) || cornerstoneIds.has(ep.id);
+                                      return {
+                                          id: ep.id,
+                                          date: ep.date,
+                                          title: ep.title,
+                                          subtitle: ep.subtitle,
+                                          summary: ep.summary || ep.subtitle || '',
+                                          audioUrl: isCs ? null : (ep.audioUrl || null),
+                                          duration: isCs ? 0 : (ep.duration || 0),
+                                          durationFormatted: isCs ? '' : (ep.durationFormatted || ''),
+                                          cnAudioUrl: isCs ? null : (ep.cnAudioUrl || null),
+                                          cnTitle: isCs ? null : (ep.cnTitle || null),
+                                          cnDuration: isCs ? 0 : (ep.cnDuration || 0),
+                                          cnDurationFormatted: isCs ? '' : (ep.cnDurationFormatted || ''),
+                                          wordCount: ep.wordCount || 0,
+                                          readTimeMin: ep.readTimeMin || 0,
+                                          tags: ep.tags || [],
+                                          isCornerstone: isCs,
+                                          sections: ep.sections || []
+                                      };
+                                  })
                               };
+                              const firstAudioIdx = this.intelligence.episodes.findIndex(e => !e.isCornerstone && Boolean(e.audioUrl));
+                              this.activeEpIndex = firstAudioIdx >= 0 ? firstAudioIdx : 0;
                               return;
                           }
                       } catch (_) {
@@ -364,22 +371,27 @@
               return this.simDualRegime ? p.baseExclusions : [p.standaloneExclusion, ...p.baseExclusions];
           },
 
-          // Think Tank Intelligence & Audio State (Non-Blocking Seed + Idle Hydrated)
+          // Think Tank Intelligence & Audio State (Non-Blocking Seed + Lightweight Index Hydrated)
           intelligence: {
-              totalEpisodes: 71,
+              totalEpisodes: 106,
               episodes: [
                   {
-                      id: 'alt-2026-11-26',
-                      date: '2026-11-26',
-                      title: 'AI Writes the Shield: Inside Cisco-OpenAI Shirudo',
-                      subtitle: 'Signed eBPF runtime security shields, autonomous CVE mitigation, and production change governance.',
-                      summary: 'Strategic executive briefing examining Cisco and OpenAI Shirudo: signed eBPF runtime shields, deterministic guardrail verification, and production AI change governance.',
-                      audioUrl: 'https://audio.ailingadvisory.com/episodes/2026-11-26_Cisco-OpenAI-Shirudo-AI-Security-Shields-eBPF.m4a',
-                      duration: 1356,
-                      durationFormatted: '22:36',
-                      wordCount: 1772,
+                      id: 'alt-2026-12-27',
+                      date: '2026-12-27',
+                      title: '85,077 AI Bug Reports and the Triage Wall',
+                      subtitle: '85,077 Reports, 21,337 Fixes: When AI Solves Bug Discovery Faster Than Open Source Can Merge',
+                      summary: 'Anthropic OSS Scanner empirical telemetry across 594 open-source projects and what shrinking 30-day disclosure windows mean for financial-sector cyber resilience.',
+                      audioUrl: 'https://audio.ailingadvisory.com/episodes/2026-12-27_85077-Reports-21337-Patches-AI-Open-Source-Triage-Bottleneck.m4a',
+                      duration: 1343,
+                      durationFormatted: '22:23',
+                      cnAudioUrl: 'https://audio.ailingadvisory.com/episodes/2026-12-27-cn_85077-Reports-21337-Patches-AI-Open-Source-Triage-Bottleneck.m4a',
+                      cnTitle: '八万五千份 AI 漏洞报告之后：当找虫子免费，谁来替银行修地基',
+                      cnDuration: 648,
+                      cnDurationFormatted: '10:48',
+                      wordCount: 1847,
                       readTimeMin: 7,
-                      tags: ['Agentic Security', 'Cyber Resilience'],
+                      tags: ['Cyber Resilience'],
+                      isCornerstone: false,
                       sections: []
                   }
               ]
@@ -444,10 +456,12 @@
 
           get currentEpisode() {
               const eps = (this.intelligence && Array.isArray(this.intelligence.episodes)) ? this.intelligence.episodes : [];
-              const withAudio = eps.filter(e => Boolean(e && e.audioUrl));
-              if (eps[this.activeEpIndex] && eps[this.activeEpIndex].audioUrl) {
+              const cornerstoneIds = ['alt-2026-hkma-art', 'alt-2026-sfc-genai-cyber', 'alt-2026-sfc-schedule7', 'alt-2026-pcpd-data-drift'];
+              const isValidAudioEp = (e) => Boolean(e && e.audioUrl && !e.isCornerstone && !cornerstoneIds.includes(e.id));
+              if (isValidAudioEp(eps[this.activeEpIndex])) {
                   return eps[this.activeEpIndex];
               }
+              const withAudio = eps.filter(isValidAudioEp);
               return withAudio.length > 0 ? withAudio[0] : null;
           },
 
@@ -868,7 +882,7 @@
                             </span>
                             <span class="text-white/20 hidden sm:inline">|</span>
                             <a href="#intelligence" class="text-slate-300 group-hover:text-cyan-300 transition-colors truncate max-w-[200px] sm:max-w-md font-sans text-xs text-left">
-                                <span x-text="currentEpisode ? currentEpisode.title : 'AI Writes the Shield: Inside Cisco-OpenAI Shirudo'"></span>
+                                <span x-text="currentEpisode ? (audioLang === 'cn' && currentEpisode.cnTitle ? currentEpisode.cnTitle : currentEpisode.title) : '85,077 AI Bug Reports and the Triage Wall'">85,077 AI Bug Reports and the Triage Wall</span>
                             </a>
                             <button @click.stop="togglePlay()" class="w-6 h-6 rounded-full bg-white/10 hover:bg-cyan-500 text-slate-300 hover:text-midnight flex items-center justify-center flex-shrink-0 transition-transform active:scale-95 ml-1" title="Play Today's Audio Dispatch">
                                 <svg x-show="!isPlaying" class="w-3 h-3 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -1815,7 +1829,7 @@
                             <span class="text-white/20">•</span>
                             <span class="text-slate-300">In-Depth Research Papers</span>
                             <span class="text-white/20">•</span>
-                            <span class="text-cyan-400" x-text="(intelligence && intelligence.totalEpisodes ? intelligence.totalEpisodes : 71) + '+ Dispatches in Vault'">71+ Dispatches in Vault</span>
+                            <span class="text-cyan-400" x-text="(intelligence && intelligence.totalEpisodes ? intelligence.totalEpisodes : 106) + '+ Dispatches in Vault'">106+ Dispatches in Vault</span>
                         </div>
                     </div>
 
@@ -2053,7 +2067,7 @@
                         <div class="space-y-1.5 text-center md:text-left">
                             <div class="inline-flex items-center gap-2 text-[11px] font-mono text-cyan-400 uppercase tracking-widest font-bold">
                                 <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
-                                <span x-text="(intelligence && intelligence.totalEpisodes ? intelligence.totalEpisodes : 71) + '+ Supervisory Dispatches & Analytical Papers in Archive'">71+ Supervisory Dispatches &amp; Analytical Papers in Archive</span>
+                                <span x-text="(intelligence && intelligence.totalEpisodes ? intelligence.totalEpisodes : 106) + '+ Supervisory Dispatches & Analytical Papers in Archive'">106+ Supervisory Dispatches &amp; Analytical Papers in Archive</span>
                             </div>
                             <h3 class="text-lg sm:text-xl font-bold text-white font-mono">
                                 Explore the Full AI LING Think Tank Intelligence Vault
@@ -2063,7 +2077,7 @@
                             </p>
                         </div>
                         <a href="./dispatches/index.html" class="btn-cyan px-8 py-3.5 text-xs font-mono uppercase tracking-wider font-bold shrink-0 shadow-lg shadow-cyan-500/20 flex items-center gap-2 group">
-                            <span x-text="'Explore Full Vault (' + (intelligence && intelligence.totalEpisodes ? intelligence.totalEpisodes : 71) + '+ Dispatches)'">Explore Full Vault (71+ Dispatches)</span>
+                            <span x-text="'Explore Full Vault (' + (intelligence && intelligence.totalEpisodes ? intelligence.totalEpisodes : 106) + '+ Dispatches)'">Explore Full Vault (106+ Dispatches)</span>
                             <span class="group-hover:translate-x-1 transition-transform">→</span>
                         </a>
                     </div>
@@ -2954,11 +2968,11 @@
                     </button>
                     <div class="min-w-0">
                         <div class="flex items-center gap-2">
-                            <span class="text-[9px] font-mono px-1.5 py-0.2 rounded bg-cyan-950/80 text-cyan-300 border border-cyan-500/30 font-bold uppercase tracking-wider hidden sm:inline" x-text="currentEpisode?.date || flagshipBrief.date"></span>
-                            <span class="text-xs font-bold text-white truncate max-w-[180px] sm:max-w-md block" x-text="currentEpisode?.title || flagshipBrief.title"></span>
+                            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-cyan-950/80 text-cyan-300 border border-cyan-500/30 font-bold uppercase tracking-wider hidden sm:inline" x-text="currentEpisode?.date || flagshipBrief.date"></span>
+                            <span class="text-xs font-bold text-white truncate max-w-[180px] sm:max-w-md block" x-text="currentEpisode ? (audioLang === 'cn' && currentEpisode.cnTitle ? currentEpisode.cnTitle : currentEpisode.title) : flagshipBrief.title"></span>
                         </div>
                         <div class="text-[10px] font-mono text-slate-400 flex items-center gap-2">
-                            <span x-text="formatTime(currentTime) + ' / ' + (duration ? formatTime(duration) : (currentEpisode?.durationFormatted || flagshipBrief.durationFormatted))"></span>
+                            <span x-text="formatTime(currentTime) + ' / ' + (duration ? formatTime(duration) : (activeAudioDurationFormatted || flagshipBrief.durationFormatted))"></span>
                             <span class="text-white/20 hidden md:inline">•</span>
                             <span class="text-slate-400 hidden md:inline" x-text="(currentEpisode?.readTimeMin || flagshipBrief.readTimeMin) + ' min read'"></span>
                         </div>
@@ -2979,8 +2993,18 @@
                         </button>
                     </div>
                 </div>
-                <!-- Right: Speed, Paper Link, Jump to Think Tank, Close -->
+                <!-- Right: Language, Speed, Paper Link, Jump to Think Tank, Close -->
                 <div class="flex items-center gap-2.5 flex-shrink-0">
+                    <div x-show="currentEpisode && currentEpisode.cnAudioUrl"
+                         class="inline-flex rounded-sm border border-white/15 bg-midnight/80 p-0.5 text-[10px] font-mono shrink-0"
+                         role="group" aria-label="Sticky Audio Language">
+                        <button type="button" @click="switchAudioLang('en')"
+                                :class="audioLang === 'en' ? 'bg-cyan-500 text-midnight font-bold' : 'text-slate-300 hover:text-white'"
+                                class="px-1.5 py-0.5 rounded-sm transition-colors cursor-pointer">EN</button>
+                        <button type="button" @click="switchAudioLang('cn')"
+                                :class="audioLang === 'cn' ? 'bg-cyan-500 text-midnight font-bold' : 'text-slate-300 hover:text-white'"
+                                class="px-1.5 py-0.5 rounded-sm transition-colors cursor-pointer">中文</button>
+                    </div>
                     <button @click="cycleSpeed()" class="text-[10px] font-mono font-bold text-cyan-300 px-2 py-1 rounded bg-white/5 border border-white/10 hover:bg-white/10 transition-colors" x-text="playbackRate + 'x'"></button>
                     <button @click="currentEpisode && currentEpisode.sections && currentEpisode.sections.length ? openWhitepaper(currentEpisode) : (window.location.href = './dispatches/' + (currentEpisode && currentEpisode.id ? currentEpisode.id : 'index') + '.html')" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 bg-white/10 hover:bg-white/15 text-white font-mono text-[11px] rounded-sm border border-white/20 hover:border-cyan-400 transition-colors">
                         <span>Read Paper</span>
