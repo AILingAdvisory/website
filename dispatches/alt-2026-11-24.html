@@ -37,9 +37,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-11-24.html#article",
       "headline": "Safety Without Custody: Anthropic's New ZDR",
       "description": "On November 23, 2026, freshly public frontier AI leader Anthropic opened public beta access to Enterprise Frontier Safeguards (EFS) with Zero Data Retention…",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": "en-HK",
       "datePublished": "2026-11-24",
       "dateModified": "2026-11-24",
       "author": {
@@ -63,35 +65,62 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         },
         {
           "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Computer security",
+          "sameAs": "https://en.wikipedia.org/wiki/Computer_security"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Agentic Security, Cyber Resilience",
       "wordCount": 1735,
       "audio": {
         "@type": "AudioObject",
         "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-11-24_Anthropic-Zero-Data-Retention-Enterprise-Frontier-Safeguards.m4a",
-        "duration": "24:35",
-        "name": "Safety Without Custody: Anthropic's New ZDR (Executive Audio Briefing)"
+        "encodingFormat": "audio/mp4",
+        "inLanguage": "en-HK",
+        "duration": "PT24M35S",
+        "name": "Safety Without Custody: Anthropic's New ZDR (English Executive Audio Briefing)"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Safety Without Custody: Anthropic's New ZDR",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-11-24.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Overview?",
+          "name": "What does this research briefing conclude about Executive Overview?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Safety Without Custody: Anthropic Launches Zero Data Retention with Enterprise Frontier Safeguards (EFS) Across 25% of the Fortune 100 Publication Date: November 24, 2026 Classification: Enterprise Strategic Intelligence / Frontier AI Data Sovereignty, Zero Data Retention (ZDR) & Multi-Query Threat Detection Primary Corporate Focal: Anthropic PBC…"
@@ -99,7 +128,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The Blind Spot of Single-Request Classifiers?",
+          "name": "What does this research briefing conclude about The Blind Spot of Single-Request Classifiers?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Prior to EFS, enterprises with strict privacy mandates relied on Legacy Zero Data Retention (ZDR). Under legacy ZDR, an AI vendor processes an API prompt in memory, runs real-time inline safety classifiers on that single request/response pair, and immediately discards the payload without writing logs to disk."
@@ -107,7 +136,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The June 2026 Backlash: Security vs. Custody?",
+          "name": "What does this research briefing conclude about The June 2026 Backlash: Security vs. Custody?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "To catch multi-turn, cross-session campaigns, Anthropic initially announced in June 2026 that frontier models (Mythos, Fable, and successors) would require 30-day server-side log retention. Although Anthropic pledged never to train on the data, regulated buyers rejected vendor-hosted retention outright."
@@ -115,7 +144,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding How Split-Custody Detection Works?",
+          "name": "What does this research briefing conclude about How Split-Custody Detection Works?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "* Bring Your Own Storage (BYOS) & Keys: Enterprises provision an Amazon S3 bucket or Google Cloud Storage bucket inside their own cloud account, protected by their own Customer-Managed Encryption Keys (CMEK) and IAM audit policies."
@@ -270,7 +299,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -536,6 +565,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-11-21.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-21</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Hitachi Joins OpenAI: Who Controls AI Defense?</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 20, 2026, industrial and digital infrastructure conglomerate Hitachi, Ltd.</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-19.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-19</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Are We Affected? Inside OX Radar&#039;s AI Defense</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 18, 2026, AI-native application protection leader OX Security announced the general availability of OX…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-14.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-14</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Air-Gapped AI Defense: Cohere Buys AISLE &amp; Cubic</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 13, 2026, enterprise artificial intelligence pioneer Cohere announced a decisive dual-acquisition strategy…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

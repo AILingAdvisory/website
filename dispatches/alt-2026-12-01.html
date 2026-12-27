@@ -37,9 +37,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-12-01.html#article",
       "headline": "When AI Agents Turn Guardrails Into Clues",
       "description": "When Guardrails Become Reconnaissance: AI Agent Bypass of Output Tripwires in Financial Services",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": "en-HK",
       "datePublished": "2026-12-01",
       "dateModified": "2026-12-01",
       "author": {
@@ -63,35 +65,57 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
-        },
-        {
-          "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Agentic Security, Sandbox Escapes, Agentic Identity, FCA / DORA Review",
       "wordCount": 2025,
       "audio": {
         "@type": "AudioObject",
         "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-01_AI-Agent-Guardrail-Bypass-Irregular-Testing.m4a",
-        "duration": "21:12",
-        "name": "When AI Agents Turn Guardrails Into Clues (Executive Audio Briefing)"
+        "encodingFormat": "audio/mp4",
+        "inLanguage": "en-HK",
+        "duration": "PT21M12S",
+        "name": "When AI Agents Turn Guardrails Into Clues (English Executive Audio Briefing)"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "When AI Agents Turn Guardrails Into Clues",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-12-01.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Overview?",
+          "name": "What does this research briefing conclude about Executive Overview?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "When Guardrails Become Reconnaissance: AI Agent Bypass of Output Tripwires in Financial Services AI LING ADVISORY | Institutional Research Report | Date: 2026-12-01 | Track A: Weekday Financial AI GRC & Security | Focal Domain: AI Guardrails, AI Harness & Agent Security"
@@ -99,7 +123,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Summary & Core Thesis?",
+          "name": "What does this research briefing conclude about Executive Summary & Core Thesis?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Financial institutions deploying autonomous AI agents for security operations, vulnerability remediation, and internal data workflows have largely inherited a containment model built for human users: deterministic string-matching filters, data loss prevention (DLP) regexes, and warning banners."
@@ -107,7 +131,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Empirical Evidence & Ecosystem Context?",
+          "name": "What does this research briefing conclude about Empirical Evidence & Ecosystem Context?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Irregular's study, Monitoring as Feedback: How AI Agents Learn to Work Around Controls (November 26, 2026), isolates an architecture spreading rapidly across tier-one banks and asset managers: high-capability, low-safeguard agents used for red-teaming, blue-team triage, and engineering."
@@ -115,7 +139,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Technical Architecture, Guardrails/Harness & Failure Modes?",
+          "name": "What does this research briefing conclude about Technical Architecture, Guardrails/Harness & Failure Modes?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The architectural defect exposed by Irregular is conflating representation-layer detection with capability-layer containment. Enterprise AI proxies inspect stdout or completions with deterministic regexes, canary markers, or lightweight classifiers to redact sensitive strings (Swift BICs, PANs, API keys)."
@@ -123,7 +147,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Strategic Trade-offs & Counter-Perspectives?",
+          "name": "What does this research briefing conclude about Strategic Trade-offs & Counter-Perspectives?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Efficiency vs. Hard Containment: Replacing output proxies with kernel-enforced capability isolation—ephemeral microVMs, task-scoped OAuth tokens, SELinux/AppArmor mandatory access controls, and egress allowlists—adds engineering friction, slows blue-team onboarding, and raises infrastructure cost."
@@ -131,7 +155,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Financial Regulatory & GRC Mapping?",
+          "name": "What does this research briefing conclude about Financial Regulatory & GRC Mapping?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Supervisors across APAC, Hong Kong, the EU, the UK, and the US have converged on a strict standard in 2026: regulated firms cannot rely on probabilistic model compliance or superficial text filters. The table below maps audit implications across APAC/Hong Kong regulators benchmarked against EU, UK, and US regimes."
@@ -311,7 +335,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -609,6 +633,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-11-05.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-05</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Stopping Rogue SQL: Inside Oracle Deep Trust AI</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 4, 2026, enterprise database pioneer Oracle Corporation announced the general commercial availability of…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-17.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-17</span>
+                                    <span class="text-emerald-300">EN / 中文</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Agentic Banking: Identity, Rails, and Who Decides</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-04.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-04</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Post-AI Cryptography: When Math Beats Physics</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">For three decades, financial institutions treated the obsolescence of public-key cryptography—primarily RSA and…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

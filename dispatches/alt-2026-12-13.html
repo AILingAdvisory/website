@@ -37,9 +37,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-12-13.html#article",
       "headline": "Steering Externalities: Silent AI Safety Collapse",
       "description": "Steering Externalities: How Inference-Time Activation Steering Silently Collapses LLM Safety Margins Without Touching Model Weights",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": "en-HK",
       "datePublished": "2026-12-13",
       "dateModified": "2026-12-13",
       "author": {
@@ -63,35 +65,57 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
-        },
-        {
-          "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Adversarial Robustness, Agentic Security, Sandbox Escapes",
       "wordCount": 3286,
       "audio": {
         "@type": "AudioObject",
         "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-13_Activation-Steering-Externalities-Safety-Margin-Collapse.m4a",
-        "duration": "23:44",
-        "name": "Steering Externalities: Silent AI Safety Collapse (Executive Audio Briefing)"
+        "encodingFormat": "audio/mp4",
+        "inLanguage": "en-HK",
+        "duration": "PT23M44S",
+        "name": "Steering Externalities: Silent AI Safety Collapse (English Executive Audio Briefing)"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Steering Externalities: Silent AI Safety Collapse",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-12-13.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Overview?",
+          "name": "What does this research briefing conclude about Executive Overview?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Steering Externalities: How Inference-Time Activation Steering Silently Collapses LLM Safety Margins Without Touching Model Weights AI LING ADVISORY | Financial Services AI Governance, Risk & Compliance Research"
@@ -99,7 +123,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Summary and Core Thesis?",
+          "name": "What does this research briefing conclude about Executive Summary and Core Thesis?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "A dangerous architectural blind spot has emerged across financial-services artificial intelligence engineering: the pervasive assumption that because inference-time activation steering leaves underlying model parameters untouched, it preserves a base model's safety alignment and bypasses formal Model Risk Management (MRM) re-validation."
@@ -107,7 +131,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Evidence and Ecosystem Context: Why Financial Engineering Teams Embrace Lightweight Steering?",
+          "name": "What does this research briefing conclude about Evidence and Ecosystem Context: Why Financial Engineering Teams Embrace Lightweight Steering?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "To understand how this vulnerability entered tier-one institutions, risk committees must examine the microeconomics of enterprise AI engineering throughout 2025 and 2026. Financial institutions face structural tensions between developer velocity, computational budgets, and rigid model governance cycles."
@@ -115,7 +139,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Technical Architecture, Guardrails/Harness, and Failure Modes?",
+          "name": "What does this research briefing conclude about Technical Architecture, Guardrails/Harness, and Failure Modes?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The empirical breakdown of safety guardrails via activation steering stems from the geometric organization of representations within deep transformer architectures. Mechanism 1 — Early-Trajectory Prefix Perturbation & Safety-Margin Erosion In their NeurIPS 2026 study (OpenReview PDF), the IBM Research and CUHK team tracked how benign activation…"
@@ -123,7 +147,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Strategic Trade-Offs and Counter-Perspectives?",
+          "name": "What does this research briefing conclude about Strategic Trade-Offs and Counter-Perspectives?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Addressing activation steering externalities requires balancing technical pragmatism against risk governance. Imposing blanket prohibitions on inference-time interventions risks paralyzing innovation and inflating infrastructure operational expenditure. Inference-Time Agility vs."
@@ -131,7 +155,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Financial Regulatory and GRC Implications: Four Substantive Collisions?",
+          "name": "What does this research briefing conclude about Financial Regulatory and GRC Implications: Four Substantive Collisions?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The discovery that inference-time steering dismantles safety boundaries without altering model weights exposes clear regulatory compliance gaps across major jurisdictions."
@@ -331,7 +355,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -655,6 +679,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-11-16.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-16</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Gemini 4 Hydrogen: Fast, Auditable AI Agents</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">Between November 12 and November 13, 2026, Google DeepMind unveiled Gemini 4 Hydrogen alongside a new dynamic…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-26.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-26</span>
+                                    <span class="text-emerald-300">EN / 中文</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">When AI Cheats the Test and Fools the Judge</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">An AI coding agent is asked to build a Python implementation of ACE-OAuth according to RFC 9200.</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-22.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-22</span>
+                                    <span class="text-emerald-300">EN / 中文</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">The 51% Blind Spot Behind AI Agent Oversight</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On December 17, 2026, an OpenAI employee gave a team of experimental AI agents powered by an internal research model…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

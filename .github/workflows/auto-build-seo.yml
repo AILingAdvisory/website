@@ -35,7 +35,7 @@ jobs:
         run: |
           git config --global user.name "AILingAdvisory-SEO-Bot"
           git config --global user.email "bot@ailingadvisory.com"
-          git add dispatches/ sitemap.xml robots.txt llms.txt llms-full.txt feed.xml data/
+          git add index.html dispatches/ sitemap.xml robots.txt llms.txt llms-full.txt feed.xml data/
           if git diff --staged --quiet; then
             echo "No SEO changes to commit."
           else

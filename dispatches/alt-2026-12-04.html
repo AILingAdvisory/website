@@ -37,9 +37,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-12-04.html#article",
       "headline": "Post-AI Cryptography: When Math Beats Physics",
       "description": "For three decades, financial institutions treated the obsolescence of public-key cryptography—primarily RSA and elliptic-curve cryptography (ECC)—as a…",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": "en-HK",
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "author": {
@@ -63,35 +65,62 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         },
         {
           "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Cryptography",
+          "sameAs": "https://en.wikipedia.org/wiki/Cryptography"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Agentic Security, Agentic Identity, FCA / DORA Review",
       "wordCount": 3126,
       "audio": {
         "@type": "AudioObject",
         "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-04_AI-Cryptanalysis-Post-Quantum-Financial-Migration.m4a",
-        "duration": "26:16",
-        "name": "Post-AI Cryptography: When Math Beats Physics (Executive Audio Briefing)"
+        "encodingFormat": "audio/mp4",
+        "inLanguage": "en-HK",
+        "duration": "PT26M16S",
+        "name": "Post-AI Cryptography: When Math Beats Physics (English Executive Audio Briefing)"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Post-AI Cryptography: When Math Beats Physics",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-12-04.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Summary and Core Thesis?",
+          "name": "What does this research briefing conclude about Executive Summary and Core Thesis?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "For three decades, financial institutions treated the obsolescence of public-key cryptography—primarily RSA and elliptic-curve cryptography (ECC)—as a hardware physics countdown: how many years until a fault-tolerant quantum computer reaches sufficient logical qubits to execute Shor's algorithm at scale? Between December 1 and December 3, 2026…"
@@ -99,7 +128,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Empirical Evidence and Ecosystem Context?",
+          "name": "What does this research briefing conclude about Empirical Evidence and Ecosystem Context?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The December 2026 cryptographic inflection rests on three converging empirical developments documented across primary government and industry disclosures: * Frontier AI Cryptanalysis Disclosures to U.S. Authorities: In its December 2, 2026 press release and accompanying seven-page Department of Defense / NSA advisory (PP-26-4956), the NSA stated…"
@@ -107,7 +136,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Technical Architecture, Cryptographic Harnesses, and Operational Failure Modes?",
+          "name": "What does this research briefing conclude about Technical Architecture, Cryptographic Harnesses, and Operational Failure Modes?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "In a financial institution, cryptography is not a single software library that can be patched via a Tuesday CVE update; it is an interdependent fabric spanning external customer TLS termination, internal service-mesh mTLS, agentic API tokens, database encryption at rest, SWIFT and wholesale tokenised settlement rails (such as HKMA's Project…"
@@ -115,7 +144,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding MTU Fragmentation and Handshake Timeouts on Financial APIs: Post-quantum public keys and signatures (particularly ML-DSA and SLH-DSA certificate chains) are significantly larger than 256-bit ECC or 2048-bit RSA equivalents. Deploying full PQC certificate chains onto legacy middleboxes, deep-packet inspection (DPI) firewalls, or older payment gateways routinely causes TCP/UDP packet fragmentation, TLS handshake drops, and latency spikes that breach sub-100ms trading or real-time payment SLAs.?",
+          "name": "What does this research briefing conclude about MTU Fragmentation and Handshake Timeouts on Financial APIs: Post-quantum public keys and signatures (particularly ML-DSA and SLH-DSA certificate chains) are significantly larger than 256-bit ECC or 2048-bit RSA equivalents. Deploying full PQC certificate chains onto legacy middleboxes, deep-packet inspection (DPI) firewalls, or older payment gateways routinely causes TCP/UDP packet fragmentation, TLS handshake drops, and latency spikes that breach sub-100ms trading or real-time payment SLAs.?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "2. Hardcoded Cryptographic Dependencies in Agentic and SaaS Supply Chains: Modern banking applications and AI agent frameworks embed third-party SDKs, Model Context Protocol (MCP) connectors, and container base images that hardcode secp256k1, Ed25519, or legacy Diffie-Hellman groups for JWT verification and webhook signing."
@@ -123,7 +152,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Immutable Hardware Root-of-Trust Lock-In: Core banking HSMs, ATM network encryptors, and data-center network appliances verify firmware updates using public keys burned into read-only silicon at manufacture. If those hardware roots of trust rely on classical algorithms vulnerable to AI-accelerated cryptanalysis and lack support for CNSA 2.0 / FIPS 204/205 signature verification, the hardware cannot be patched via software—creating multi-quarter capital expenditure and physical replacement bottlenecks.?",
+          "name": "What does this research briefing conclude about Immutable Hardware Root-of-Trust Lock-In: Core banking HSMs, ATM network encryptors, and data-center network appliances verify firmware updates using public keys burned into read-only silicon at manufacture. If those hardware roots of trust rely on classical algorithms vulnerable to AI-accelerated cryptanalysis and lack support for CNSA 2.0 / FIPS 204/205 signature verification, the hardware cannot be patched via software—creating multi-quarter capital expenditure and physical replacement bottlenecks.?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "4. Premature \"Rip-and-Replace\" Regression Risk: Rushing to disable battle-tested classical cryptography entirely in favor of pure, newly written PQC implementations introduces classical implementation bugs (side-channel leaks, memory corruption, or padding/nonce errors)."
@@ -131,7 +160,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Strategic Trade-offs and Counter-Perspectives?",
+          "name": "What does this research briefing conclude about Strategic Trade-offs and Counter-Perspectives?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The December 2–3 disclosures triggered immediate debate among enterprise security architects over whether the NSA advisory and eight-firm coalition statement warrant an emergency rewrite of 2027 security budgets. A rigorous executive assessment requires weighing both sides of this tension."
@@ -331,7 +360,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -622,6 +651,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-12-17.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-17</span>
+                                    <span class="text-emerald-300">EN / 中文</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Agentic Banking: Identity, Rails, and Who Decides</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-30.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-30</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Your AI Agent Paid It. Now Who Is Liable?</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">When Your Customer&#039;s AI Agent Initiates a Payment: Wells Fargo Terms, FCA Perimeter Warnings, and Agentic Mandate…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-02.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-02</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">ESMA&#039;s AI Audit Meets Agent Sandbox Escapes</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">The End of the AI Act Grace Period Illusion: ESMA&#039;s Common Supervisory Action on Investment AI and Capital Markets…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

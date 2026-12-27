@@ -37,9 +37,15 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html#article",
       "headline": "Vite CVE-2026-140097: Stealing AI Coding Logins",
+      "alternateName": "生产金库锁死了，开发者的家目录却敞着门：从 Vite 高危漏洞看 AI 编程 CLI 如何沦为金融供应链跳板",
       "description": "The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": [
+        "en-HK",
+        "zh-Hant"
+      ],
       "datePublished": "2026-12-15",
       "dateModified": "2026-12-15",
       "author": {
@@ -63,35 +69,72 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         },
         {
           "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Computer security",
+          "sameAs": "https://en.wikipedia.org/wiki/Computer_security"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Agentic Security, SOC Automation, Sandbox Escapes",
       "wordCount": 5124,
-      "audio": {
-        "@type": "AudioObject",
-        "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-15_AI-Coding-CLI-Credential-Harvesting-Vite-CVE-2026-140097.m4a",
-        "duration": "24:19",
-        "name": "Vite CVE-2026-140097: Stealing AI Coding Logins (Executive Audio Briefing)"
-      }
+      "audio": [
+        {
+          "@type": "AudioObject",
+          "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-15_AI-Coding-CLI-Credential-Harvesting-Vite-CVE-2026-140097.m4a",
+          "encodingFormat": "audio/mp4",
+          "inLanguage": "en-HK",
+          "duration": "PT24M19S",
+          "name": "Vite CVE-2026-140097: Stealing AI Coding Logins (English Executive Audio Briefing)"
+        },
+        {
+          "@type": "AudioObject",
+          "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-15-cn_AI-Coding-CLI-Credential-Harvesting-Vite-CVE-2026-140097.m4a",
+          "encodingFormat": "audio/mp4",
+          "inLanguage": "zh-Hant",
+          "duration": "PT19M49S",
+          "name": "生产金库锁死了，开发者的家目录却敞着门：从 Vite 高危漏洞看 AI 编程 CLI 如何沦为金融供应链跳板 (中文深度播客解读)"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vite CVE-2026-140097: Stealing AI Coding Logins",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Overview?",
+          "name": "What does this research briefing conclude about Executive Overview?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points AI LING ADVISORY | Financial Services AI Governance, Risk & Compliance Research"
@@ -99,7 +142,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Summary and Core Thesis?",
+          "name": "What does this research briefing conclude about Executive Summary and Core Thesis?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "An active in-the-wild exploitation campaign disclosed between December 13 and 15, 2026, has exposed an unmanaged Tier-1 attack surface embedded deep within financial engineering operations: privileged artificial intelligence coding command-line interface (CLI) credentials deposited directly into local developer home directories."
@@ -107,7 +150,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Evidence and Ecosystem Context: Why AI Coding CLIs Changed the Economics of Dev-Server Compromise?",
+          "name": "What does this research briefing conclude about Evidence and Ecosystem Context: Why AI Coding CLIs Changed the Economics of Dev-Server Compromise?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "To understand why this vulnerability triggered emergency intervention from CISA and financial regulators, risk committees must evaluate how the explosive adoption of autonomous and semi-autonomous coding agents has fundamentally transformed the economics of developer-workstation compromise."
@@ -115,7 +158,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Technical Architecture, Kill Chain, and Failure Modes?",
+          "name": "What does this research briefing conclude about Technical Architecture, Kill Chain, and Failure Modes?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "A forensic analysis of the CVE-2026-140097 exploitation chain demonstrates how contemporary application-layer exploits bypass traditional Security Operations Center (SOC) perimeter and endpoint telemetry."
@@ -123,7 +166,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Strategic Trade-Offs and Counter-Perspectives?",
+          "name": "What does this research briefing conclude about Strategic Trade-Offs and Counter-Perspectives?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Addressing the security risks exposed by CVE-2026-140097 requires financial institutions to navigate three fundamental engineering and governance trade-offs. Blunt technical bans often introduce operational friction that can impair developer productivity or incentivize shadow IT workarounds."
@@ -131,7 +174,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Financial Regulatory and GRC Implications: Four Substantive Collisions?",
+          "name": "What does this research briefing conclude about Financial Regulatory and GRC Implications: Four Substantive Collisions?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The exploitation of CVE-2026-140097 and the compromise of local developer AI credentials create direct non-compliance risks across major financial regulatory jurisdictions. These failures expose critical gaps across four primary regulatory regimes: ┌────────────────────────────────────────────────────────────────────────────────────────┐ │…"
@@ -341,7 +384,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -833,6 +876,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-10-08.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-10-08</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">The 28-Second Heist: How Copilot Leaked Secrets</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On October 7, 2026, an alarming cybersecurity disclosure published by security research firm Adversa AI and reported…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-26.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-26</span>
+                                    <span class="text-emerald-300">EN / 中文</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">When AI Cheats the Test and Fools the Judge</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">An AI coding agent is asked to build a Python implementation of ACE-OAuth according to RFC 9200.</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-03.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-03</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">When Your Defensive AI Breaches Production First</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 30, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA), jointly with the Canadian…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

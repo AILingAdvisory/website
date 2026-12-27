@@ -37,9 +37,15 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-12-27.html#article",
       "headline": "85,077 AI Bug Reports and the Triage Wall",
+      "alternateName": "八万五千份 AI 漏洞报告之后：当找虫子免费，谁来替银行修地基",
       "description": "Early on the morning of November 5, 2026, Daniel Stenberg—the Swedish maintainer of curl, the ubiquitous data-transfer library quietly embedded inside…",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": [
+        "en-HK",
+        "zh-Hant"
+      ],
       "datePublished": "2026-12-27",
       "dateModified": "2026-12-27",
       "author": {
@@ -63,35 +69,67 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
-        },
-        {
-          "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Computer security",
+          "sameAs": "https://en.wikipedia.org/wiki/Computer_security"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Cyber Resilience",
       "wordCount": 1847,
-      "audio": {
-        "@type": "AudioObject",
-        "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-27_85077-Reports-21337-Patches-AI-Open-Source-Triage-Bottleneck.m4a",
-        "duration": "22:23",
-        "name": "85,077 AI Bug Reports and the Triage Wall (Executive Audio Briefing)"
-      }
+      "audio": [
+        {
+          "@type": "AudioObject",
+          "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-27_85077-Reports-21337-Patches-AI-Open-Source-Triage-Bottleneck.m4a",
+          "encodingFormat": "audio/mp4",
+          "inLanguage": "en-HK",
+          "duration": "PT22M23S",
+          "name": "85,077 AI Bug Reports and the Triage Wall (English Executive Audio Briefing)"
+        },
+        {
+          "@type": "AudioObject",
+          "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-27-cn_85077-Reports-21337-Patches-AI-Open-Source-Triage-Bottleneck.m4a",
+          "encodingFormat": "audio/mp4",
+          "inLanguage": "zh-Hant",
+          "duration": "PT10M48S",
+          "name": "八万五千份 AI 漏洞报告之后：当找虫子免费，谁来替银行修地基 (中文深度播客解读)"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "85,077 AI Bug Reports and the Triage Wall",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-12-27.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Forty-Five Vulnerabilities Before Breakfast?",
+          "name": "What does this research briefing conclude about Forty-Five Vulnerabilities Before Breakfast?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Early on the morning of November 5, 2026, Daniel Stenberg—the Swedish maintainer of curl, the ubiquitous data-transfer library quietly embedded inside millions of banking APIs, payment gateways, container images, and Linux servers—opened an automated email with a blunt subject line: \"[Anthropic OSS Scanner] Disclosing 45 security vulnerabilities…"
@@ -99,7 +137,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The Economics of a $79 Bug Report?",
+          "name": "What does this research briefing conclude about The Economics of a $79 Bug Report?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "What makes Anthropic's December 22 disclosure unusually valuable for financial-sector CISOs and application-security leaders is that it puts real unit economics on automated defense. Sending an average packet of 103 bugs cost roughly $8,200 in API usage (with 95% of packets ranging between 2 and 308 bugs, costing $190 to $22,000)."
@@ -107,7 +145,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The Triage Wall Inside the Bank's Basement?",
+          "name": "What does this research briefing conclude about The Triage Wall Inside the Bank's Basement?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Put those two realities side by side—genuine root exploits and same-day Drupal attacks on one hand, and Daniel Stenberg wading through 45 mostly low-severity reports on the other—and the real structural dilemma comes into focus. Finding bugs has become cheap, abundant, and tireless."
@@ -115,7 +153,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding When Free Code Meets Binding Operational Resilience?",
+          "name": "What does this research briefing conclude about When Free Code Meets Binding Operational Resilience?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Two regulatory realities turn this open-source triage bottleneck into an immediate governance headache for financial institutions. The first collision sits in Europe under the Digital Operational Resilience Act (DORA), Regulation (EU) 2022/2554."
@@ -270,7 +308,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -518,6 +556,53 @@
                     </div>
                 </section>
 
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-11-10.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-10</span>
+                                    <span class="text-slate-400">Adversarial Robustness</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Policing AI Agents: Vanta&#039;s $150M Pillar Deal</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 9, 2026, automated trust management and compliance leader Vanta announced a definitive agreement to…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-08.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-08</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Securing the AI Supply Chain: JFrog&#039;s 34% Surge</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 6–7, 2026, software supply chain and DevOps platform leader JFrog Ltd.</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-05.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-05</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">The Illusion of Human Oversight in Agentic AI</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">In 1983, cognitive psychologist Lisanne Bainbridge published a quiet, devastating paper titled Ironies of Automation.</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+                    </div>
+                </section>
+
                 <!-- Next / Prev Article Navigation -->
                 <nav class="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 font-mono text-xs w-full min-w-0">
                     
@@ -526,11 +611,7 @@
                         <span class="text-slate-200 group-hover:text-cyan-300 font-bold block truncate">When AI Cheats the Test and Fools the Judge</span>
                     </a>
 
-                    
-                    <a href="./alt-2026-pcpd-data-drift.html" class="p-4 bg-white/[0.02] border border-white/10 hover:border-cyan-400 rounded-sm w-full sm:w-1/2 min-w-0 max-w-full text-right group transition-colors">
-                        <span class="text-slate-500 text-[10px] uppercase block mb-1">Next Briefing →</span>
-                        <span class="text-slate-200 group-hover:text-cyan-300 font-bold block truncate">PCPD Model Personal Data Protection Framework: Mitigating Day-2 Compliance Drift in Financial Desks</span>
-                    </a>
+                    <div class="w-full sm:w-1/2 min-w-0"></div>
                 </nav>
             </article>
         </div>

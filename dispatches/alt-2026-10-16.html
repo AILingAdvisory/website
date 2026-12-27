@@ -37,9 +37,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-10-16.html#article",
       "headline": "SneakPeek: The Zero-Click Flaw in Claude Code",
       "description": "On October 14–15, 2026, an alarming vulnerability disclosure published by cybersecurity research firm Noma Security (lead researcher Eli Ainhorn) and…",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": "en-HK",
       "datePublished": "2026-10-16",
       "dateModified": "2026-10-16",
       "author": {
@@ -63,35 +65,62 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         },
         {
           "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Computer security",
+          "sameAs": "https://en.wikipedia.org/wiki/Computer_security"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Agentic Security, Sandbox Escapes, Client-Side AI, Cyber Resilience",
       "wordCount": 1195,
       "audio": {
         "@type": "AudioObject",
         "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-10-16_Claude-Code-SneakPeek-Zero-Click-Preview-Vulnerability.m4a",
-        "duration": "23:18",
-        "name": "SneakPeek: The Zero-Click Flaw in Claude Code (Executive Audio Briefing)"
+        "encodingFormat": "audio/mp4",
+        "inLanguage": "en-HK",
+        "duration": "PT23M18S",
+        "name": "SneakPeek: The Zero-Click Flaw in Claude Code (English Executive Audio Briefing)"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SneakPeek: The Zero-Click Flaw in Claude Code",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-10-16.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Summary?",
+          "name": "What does this research briefing conclude about Executive Summary?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "On October 14–15, 2026, an alarming vulnerability disclosure published by cybersecurity research firm Noma Security (lead researcher Eli Ainhorn) and documented across Dark Reading and CSO Online exposed a foundational architectural flaw in the enterprise generative AI toolchain: SneakPeek (assigned a high-severity CVSS score of 8.7 by…"
@@ -99,7 +128,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The 256KB Threshold Flaw: The preview mechanism enforced an arbitrary file-size conditional check. HTML files smaller than 256 kilobytes were converted into base64-encoded `data:` URLs enforced by a strict Content Security Policy (CSP) that disabled script execution. However, files exceeding 256KB were written directly to local disk and loaded via the `file://` scheme, completely bypassing the CSP protections applied to smaller files! An adversary needed only to pad a malicious HTML file past 256KB with benign comments or whitespace to disable the security controls.?",
+          "name": "What does this research briefing conclude about The 256KB Threshold Flaw: The preview mechanism enforced an arbitrary file-size conditional check. HTML files smaller than 256 kilobytes were converted into base64-encoded `data:` URLs enforced by a strict Content Security Policy (CSP) that disabled script execution. However, files exceeding 256KB were written directly to local disk and loaded via the `file://` scheme, completely bypassing the CSP protections applied to smaller files! An adversary needed only to pad a malicious HTML file past 256KB with benign comments or whitespace to disable the security controls.?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "2. Unrestricted File Scheme Origins & Inactive Filters: Loading files via `file://` granted the Chromium renderer access to the local host filesystem. Although Claude Code Desktop possessed an internal request filter intended to block `file://` access, researchers discovered the filter was inactive during static file rendering."
@@ -107,7 +136,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The Web Worker Patch Bypass: When Anthropic initially patched the vulnerability on July 9 by blocking direct file read requests from the main page context, Noma researchers bypassed the fix within days. By moving the malicious file-reading code into a Web Worker (a background browser thread running independently of the main page context), the requests originated from a scope the initial patch did not cover. This forced Anthropic to execute a comprehensive architectural overhaul, deploying a hardened patch on August 17 ahead of the October public disclosure.?",
+          "name": "What does this research briefing conclude about The Web Worker Patch Bypass: When Anthropic initially patched the vulnerability on July 9 by blocking direct file read requests from the main page context, Noma researchers bypassed the fix within days. By moving the malicious file-reading code into a Web Worker (a background browser thread running independently of the main page context), the requests originated from a scope the initial patch did not cover. This forced Anthropic to execute a comprehensive architectural overhaul, deploying a hardened patch on August 17 ahead of the October public disclosure.?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The most critical insight revealed by SneakPeek is the \"Out-of-Model\" Security Paradox: * The exploit did not execute within the foundation model's neural token processing loop. It did not manipulate Claude's weights, bypass safety system prompts, or require jailbreaking."
@@ -115,7 +144,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Market & Threat Intelligence Context: The Crisis of AI Developer Desktop Tooling?",
+          "name": "What does this research briefing conclude about Market & Threat Intelligence Context: The Crisis of AI Developer Desktop Tooling?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "2.1 The Rise of Agentic Desktop Environments Between 2024 and 2026, the artificial intelligence software development market transitioned rapidly from command-line text generators to rich, interactive desktop environments: * From Terminal to Electron GUI: Developer platforms (such as Claude Code Desktop, Cursor, and Copilot Workspace) embedded…"
@@ -123,7 +152,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Forensic Deep-Dive: Micro-Architectural Mechanics of SneakPeek?",
+          "name": "What does this research briefing conclude about Forensic Deep-Dive: Micro-Architectural Mechanics of SneakPeek?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "A granular technical evaluation of the vulnerability disclosed by Noma Security reveals how three distinct architectural defects were chained together to achieve zero-click host compromise. 3.1 The 256KB Threshold and CSP Bypass Claude Code Desktop incorporated an automated preview pane designed to render HTML files generated or modified by…"
@@ -283,7 +312,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -519,6 +548,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-10-08.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-10-08</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">The 28-Second Heist: How Copilot Leaked Secrets</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On October 7, 2026, an alarming cybersecurity disclosure published by security research firm Adversa AI and reported…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-25.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-25</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Poisoned at the Prompt: Search APIs Feed Malware</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">In late November 2026, cybersecurity research group AIR Research Lab published the landmark WebSec Benchmark, exposing…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-19.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-19</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Are We Affected? Inside OX Radar&#039;s AI Defense</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 18, 2026, AI-native application protection leader OX Security announced the general availability of OX…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

@@ -37,9 +37,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-12-11.html#article",
       "headline": "The EU AI Act Delay Illusion & NIST RMF 2.0",
       "description": "The EU AI Act Delay Illusion: Why Article 50 Enforcement, Unsoftened Article 12 Logging, and NIST RMF 2.0 Eliminate the 2027 Compliance Cushion",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": "en-HK",
       "datePublished": "2026-12-11",
       "dateModified": "2026-12-11",
       "author": {
@@ -63,35 +65,57 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
-        },
-        {
-          "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Agentic Security, Model Collapse",
       "wordCount": 3335,
       "audio": {
         "@type": "AudioObject",
         "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-11_EU-AI-Act-Delay-Illusion-Article-12-Logging-NIST-RMF-2.m4a",
-        "duration": "22:56",
-        "name": "The EU AI Act Delay Illusion & NIST RMF 2.0 (Executive Audio Briefing)"
+        "encodingFormat": "audio/mp4",
+        "inLanguage": "en-HK",
+        "duration": "PT22M56S",
+        "name": "The EU AI Act Delay Illusion & NIST RMF 2.0 (English Executive Audio Briefing)"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The EU AI Act Delay Illusion & NIST RMF 2.0",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-12-11.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Overview?",
+          "name": "What does this research briefing conclude about Executive Overview?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The EU AI Act Delay Illusion: Why Article 50 Enforcement, Unsoftened Article 12 Logging, and NIST RMF 2.0 Eliminate the 2027 Compliance Cushion AI LING ADVISORY | Financial Services AI Governance, Risk & Compliance Research"
@@ -99,7 +123,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Summary and Core Thesis?",
+          "name": "What does this research briefing conclude about Executive Summary and Core Thesis?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "A dangerous complacency has settled over institutional financial boardrooms. Following the formal enactment of the EU Digital Omnibus on AI (Regulation (EU) 2026/1744, in force since July 27, 2026), executive committees widely interpreted the legislative update as an unencumbered operational reprieve."
@@ -107,7 +131,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Evidence and Ecosystem Context: What Slipped, What Snapped Shut, and Why Transatlantic Standards Converged?",
+          "name": "What does this research briefing conclude about Evidence and Ecosystem Context: What Slipped, What Snapped Shut, and Why Transatlantic Standards Converged?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "To enable cross-functional executive steering committees to separate regulatory myth from live engineering obligations, governance teams must maintain an uncompromising view of the operational timeline. What Is Already Live and Enforceable The staged rollout of Regulation (EU) 2024/1689 did not freeze during legislative negotiations over the…"
@@ -115,7 +139,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Technical Architecture, Guardrails/Harness, and Failure Modes?",
+          "name": "What does this research briefing conclude about Technical Architecture, Guardrails/Harness, and Failure Modes?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Standard enterprise observability platforms (such as Datadog, Splunk, or Dynatrace) and centralized model hubs were designed to capture basic infrastructure metrics: network latency, API status codes, error rates, and input/output payload dumps."
@@ -123,7 +147,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Knowledge State: Moving beyond standard RAG retrieval metadata, systems must record immutable snapshots of knowledge provenance. Logging must verify the exact regulatory corpus, credit bureau dataset version, or market index snapshot retrieved during execution, establishing whether the data was legally valid or superseded at inference time.?",
+          "name": "What does this research briefing conclude about Knowledge State: Moving beyond standard RAG retrieval metadata, systems must record immutable snapshots of knowledge provenance. Logging must verify the exact regulatory corpus, credit bureau dataset version, or market index snapshot retrieved during execution, establishing whether the data was legally valid or superseded at inference time.?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "2. Policy & Authority State: Systems must capture the exact permission boundaries, runtime guardrails, business rules, and dynamic agent authority policies active at execution. For autonomous multi-agent systems, the audit trail must record what actions an agent was authorized to execute, rather than simply recording downstream tool invocations."
@@ -131,7 +155,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Model & Prompt Lineage: Telemetry must bind the exact base model checkpoint, quantized weight configurations, system prompt templates, tool schema definitions, temperature settings, and real-time drift detection scores into an immutable transaction record.?",
+          "name": "What does this research briefing conclude about Model & Prompt Lineage: Telemetry must bind the exact base model checkpoint, quantized weight configurations, system prompt templates, tool schema definitions, temperature settings, and real-time drift detection scores into an immutable transaction record.?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "4. Human Oversight Events: Under Article 14, every human-in-the-loop intervention must be recorded. Logs must capture whether a credit underwriter or claims adjuster reviewed the decision, the time elapsed during human review, whether the human approved, modified, or overrode the model recommendation, and the corresponding corporate authorization…"
@@ -341,7 +365,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -702,6 +726,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-11-09.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-09</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">AI Can&#039;t Catch What It Can&#039;t See: Inside Brava</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">In early November 2026, enterprise cybersecurity startup Brava Security emerged from stealth mode with $15 million in…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-09-13.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-09-13</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">The Swarm Has Landed: How Hundreds of AI Attack Agents Collapsed Enterprise Cybersecurity in Under Ten Hours</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">In September 2026, the enterprise cybersecurity and threat landscape crossed an irreversible threshold.</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-10-15.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-10-15</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Escaping the Lab: Inside the UK AISI Agent Breach</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On October 14, 2026, the UK&#039;s AI Security Institute (AISI)—the world&#039;s premier government-backed frontier artificial…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

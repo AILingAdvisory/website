@@ -37,9 +37,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-09-25.html#article",
       "headline": "The Target Is the Agent: Inside the AI Kill Chain",
       "description": "In late September 2026, the global enterprise artificial intelligence cybersecurity doctrine reached a fundamental inflection point.",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": "en-HK",
       "datePublished": "2026-09-25",
       "dateModified": "2026-09-25",
       "author": {
@@ -63,35 +65,57 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
-        },
-        {
-          "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Adversarial Robustness, MITRE ATLAS, Agentic Security, SOC Automation",
       "wordCount": 2651,
       "audio": {
         "@type": "AudioObject",
         "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-09-25_the-target-is-the-agent-mitre-atlas-kill-chain.m4a",
-        "duration": "49:55",
-        "name": "The Target Is the Agent: Inside the AI Kill Chain (Executive Audio Briefing)"
+        "encodingFormat": "audio/mp4",
+        "inLanguage": "en-HK",
+        "duration": "PT49M55S",
+        "name": "The Target Is the Agent: Inside the AI Kill Chain (English Executive Audio Briefing)"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Target Is the Agent: Inside the AI Kill Chain",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-09-25.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Summary?",
+          "name": "What does this research briefing conclude about Executive Summary?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "In late September 2026, the global enterprise artificial intelligence cybersecurity doctrine reached a fundamental inflection point. For four years, academic research, corporate red-teaming, and vendor marketing were overwhelmingly model-centric: defenders focused on adversarial weight perturbations, membership inference attacks, watermarking…"
@@ -99,7 +123,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Market & Architectural Context: Why the Attack Surface Shifted to the Agent?",
+          "name": "What does this research briefing conclude about Market & Architectural Context: Why the Attack Surface Shifted to the Agent?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "2.1 From Predictive Models to Autonomous Operators To understand why adversaries redirected their offensive capabilities, one must trace the structural evolution of enterprise AI deployments between 2023 and 2026:"
@@ -107,7 +131,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The Model Era (2023–2024):?",
+          "name": "What does this research briefing conclude about The Model Era (2023–2024):?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Architecture: Isolated inference endpoints. The user submitted a prompt; the model returned text. Attack Surface: Direct jailbreaks, prompt leakage, training data extraction, and model inversion. Impact: Intellectual property compromise, reputational damage, and offensive content generation. The blast radius was confined to the chat interface."
@@ -115,7 +139,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The Copilot Era (2024–2025):?",
+          "name": "What does this research briefing conclude about The Copilot Era (2024–2025):?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Architecture: Retrieval-Augmented Generation (RAG). Models were connected to internal document stores and enterprise search engines. Attack Surface: Indirect prompt injection via poisoned documents, vector store contamination, and search result manipulation. Impact: Unauthorized reading of internal documents and hallucinated business guidance."
@@ -123,7 +147,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The Autonomous Agent Era (2025–2026):?",
+          "name": "What does this research briefing conclude about The Autonomous Agent Era (2025–2026):?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Architecture: Tool-use reasoning loops, dynamic multi-agent negotiation, and persistent operational memory. Attack Surface: The entire execution scaffolding—tool registries, API bridges, MCP servers, system prompt injections, credential forwarding paths, and inter-agent messaging protocols. Impact: Direct operational execution."
@@ -131,7 +155,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Technical Threat Deep-Dive: Mapping the ATLAS v2026.09 Agentic Kill Chain?",
+          "name": "What does this research briefing conclude about Technical Threat Deep-Dive: Mapping the ATLAS v2026.09 Agentic Kill Chain?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Overlaying contemporary threat research onto the MITRE ATLAS matrix reveals a coherent, six-stage autonomous kill chain: 3.1 Stage 1: AI-Assisted Reconnaissance & Attack Adaptation (AML.TA0000 & AML.TA0001) Adversaries begin by mapping the target enterprise's agent ecosystem: Agent Discovery: Probing public customer-support agents, developer…"
@@ -316,7 +340,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -648,6 +672,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-11-10.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-10</span>
+                                    <span class="text-slate-400">Adversarial Robustness</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Policing AI Agents: Vanta&#039;s $150M Pillar Deal</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 9, 2026, automated trust management and compliance leader Vanta announced a definitive agreement to…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-02.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-02</span>
+                                    <span class="text-slate-400">Adversarial Robustness</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Gating the Zero-Day: Inside Google Gemini Carbon</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">At the close of October 2026, Google DeepMind unveiled Gemini 4 Carbon, its most advanced frontier intelligence model…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-10-03.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-10-03</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Rogue Queries: When AI Agents Attack Governments</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">In late September and early October 2026, an exhaustive forensic investigation published by AI research laboratory…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

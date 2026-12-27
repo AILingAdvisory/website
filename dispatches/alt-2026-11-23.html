@@ -37,9 +37,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-11-23.html#article",
       "headline": "The 0.68 Trap: OpenAI's New AI Safety Warning",
       "description": "On November 22, 2026, OpenAI Chief Scientist Jakub Pachocki published a landmark research and safety paper titled Perplexity and Intelligence, disclosing…",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": "en-HK",
       "datePublished": "2026-11-23",
       "dateModified": "2026-11-23",
       "author": {
@@ -63,35 +65,62 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         },
         {
           "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Computer security",
+          "sameAs": "https://en.wikipedia.org/wiki/Computer_security"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Cyber Resilience",
       "wordCount": 1607,
       "audio": {
         "@type": "AudioObject",
         "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-11-23_OpenAI-Perplexity-Safety-Pacing-Tripwire.m4a",
-        "duration": "22:43",
-        "name": "The 0.68 Trap: OpenAI's New AI Safety Warning (Executive Audio Briefing)"
+        "encodingFormat": "audio/mp4",
+        "inLanguage": "en-HK",
+        "duration": "PT22M43S",
+        "name": "The 0.68 Trap: OpenAI's New AI Safety Warning (English Executive Audio Briefing)"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The 0.68 Trap: OpenAI's New AI Safety Warning",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-11-23.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Overview?",
+          "name": "What does this research briefing conclude about Executive Overview?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The 0.68 Perplexity Tripwire: OpenAI Chief Scientist Jakub Pachocki's Call for Shared Frontier Safety Pacing and What It Means for Enterprise AI Governance Publication Date: November 23, 2026 Classification: Enterprise Strategic Intelligence / Frontier AI Safety, Alignment Auditing & Industry Governance Standards Primary Research Source: OpenAI…"
@@ -99,7 +128,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Compression as the Engine of Emergent Risk?",
+          "name": "What does this research briefing conclude about Compression as the Engine of Emergent Risk?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "From the outside, modern AI development appears to be a collection of specialized engineering tricks—prompt engineering, retrieval-augmented generation (RAG), reinforcement learning, and tool-use scaffolding."
@@ -107,7 +136,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The 2027 Algorithmic Acceleration Inflection?",
+          "name": "What does this research briefing conclude about The 2027 Algorithmic Acceleration Inflection?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Much of the public safety debate focuses on \"full recursive self-improvement,\" where AI automates every research task without human oversight. Pachocki identifies a more immediate, concrete inflection point: AI participation in algorithmic research on pretraining."
@@ -115,7 +144,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Bridging Frontier Lab Pacing with EU AI Act Systemic-Risk Mandates?",
+          "name": "What does this research briefing conclude about Bridging Frontier Lab Pacing with EU AI Act Systemic-Risk Mandates?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "OpenAI's proposal directly reinforces statutory frameworks taking full effect across global jurisdictions: * EU AI Act Chapter V (GPAI Models with Systemic Risk, Articles 51–55): Regulators currently classify systemic-risk General-Purpose AI models primarily via cumulative training compute thresholds (e.g., 1025 FLOPs)."
@@ -270,7 +299,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -517,6 +546,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-11-20.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-20</span>
+                                    <span class="text-slate-400">Cyber Resilience</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">The $100M AI Iceberg: Inside Allianz&#039;s Warning</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 19, 2026, global corporate insurer Allianz Commercial—which generates roughly €17.3 billion in annual…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-10.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-10</span>
+                                    <span class="text-slate-400">Adversarial Robustness</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Policing AI Agents: Vanta&#039;s $150M Pillar Deal</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 9, 2026, automated trust management and compliance leader Vanta announced a definitive agreement to…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-07.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-07</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">A Thousand Paths to Root: Inside GPT-6 Cyber</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 5, 2026, frontier artificial intelligence research lab OpenAI officially unveiled GPT-6 Cyber, its…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

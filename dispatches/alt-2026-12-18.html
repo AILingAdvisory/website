@@ -37,9 +37,15 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-12-18.html#article",
       "headline": "Skill Rotsquatting: Stale AI Manuals, Live Hacks",
+      "alternateName": "技能腐烂抢注：过期的 AI 智能体说明书，如何撕开企业软件供应链",
       "description": "Over the past decade, financial institutions spent hundreds of millions of dollars hardening software build pipelines.",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": [
+        "en-HK",
+        "zh-Hant"
+      ],
       "datePublished": "2026-12-18",
       "dateModified": "2026-12-18",
       "author": {
@@ -63,35 +69,67 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
-        },
-        {
-          "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Agentic Security, FCA / DORA Review",
       "wordCount": 2250,
-      "audio": {
-        "@type": "AudioObject",
-        "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-18_Skill-Rotsquatting-AI-Agent-Skills-Supply-Chain.m4a",
-        "duration": "14:51",
-        "name": "Skill Rotsquatting: Stale AI Manuals, Live Hacks (Executive Audio Briefing)"
-      }
+      "audio": [
+        {
+          "@type": "AudioObject",
+          "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-18_Skill-Rotsquatting-AI-Agent-Skills-Supply-Chain.m4a",
+          "encodingFormat": "audio/mp4",
+          "inLanguage": "en-HK",
+          "duration": "PT14M51S",
+          "name": "Skill Rotsquatting: Stale AI Manuals, Live Hacks (English Executive Audio Briefing)"
+        },
+        {
+          "@type": "AudioObject",
+          "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-18-cn_Skill-Rotsquatting-AI-Agent-Skills-Supply-Chain.m4a",
+          "encodingFormat": "audio/mp4",
+          "inLanguage": "zh-Hant",
+          "duration": "PT14M11S",
+          "name": "技能腐烂抢注：过期的 AI 智能体说明书，如何撕开企业软件供应链 (中文深度播客解读)"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Skill Rotsquatting: Stale AI Manuals, Live Hacks",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-12-18.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Overview?",
+          "name": "What does this research briefing conclude about Executive Overview?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Skill Rotsquatting: When Stale AI Agent Instructions Hijack Enterprise Supply Chains AI LING ADVISORY | Institutional Research Note | Financial Services AI Harness Security, Agent Skill s & Software Supply Chain GRC"
@@ -99,7 +137,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Summary and Core Thesis?",
+          "name": "What does this research briefing conclude about Executive Summary and Core Thesis?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Over the past decade, financial institutions spent hundreds of millions of dollars hardening software build pipelines. Modern CI/CD environments enforce pinned dependency lockfiles, cryptographic checksum verification, internal artifact mirrors, and automated Software Bills of Materials (SBOMs)."
@@ -107,7 +145,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Evidence and Ecosystem Context: From Stochastic Slopsquatting to Deterministic Rotsquatting?",
+          "name": "What does this research briefing conclude about Evidence and Ecosystem Context: From Stochastic Slopsquatting to Deterministic Rotsquatting?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "To understand why skill rotsquatting changes the enterprise risk calculus, it helps to contrast it with its predecessor: slopsquatting. As analyzed by Versa Networks, slopsquatting exploits the tendency of large language models (LLMs) to hallucinate non-existent software package names during code generation;"
@@ -115,7 +153,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Technical Architecture, Harness Mechanics, and Failure Modes?",
+          "name": "What does this research briefing conclude about Technical Architecture, Harness Mechanics, and Failure Modes?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Why do mature package ecosystems fail to stop an attack that begins inside a Markdown file? The breakdown occurs across four architectural layers of the modern AI agent harness. * Unpinned Natural-Language Execution: Traditional software builds rely on deterministic manifests (package-lock.json, poetry.lock, SHA-256 integrity hashes, and…"
@@ -123,7 +161,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Strategic Trade-Offs and Counter-Perspectives: Velocity vs. Curated Harness Governance?",
+          "name": "What does this research briefing conclude about Strategic Trade-Offs and Counter-Perspectives: Velocity vs. Curated Harness Governance?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Securing agent skills exposes an immediate friction point inside engineering and quantitative research teams at banks and asset managers. * The Productivity Argument for Open Skill Marketplaces: Developer and quant teams adopt community-built agent skills for the same reason they adopted open-source libraries fifteen years ago—speed."
@@ -131,7 +169,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Financial Regulatory and GRC Implications: Three Substantive Collisions?",
+          "name": "What does this research briefing conclude about Financial Regulatory and GRC Implications: Three Substantive Collisions?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Skill rotsquatting collides directly with three active supervisory regimes governing software supply chain provenance, AI inventories, and operational resilience in financial services. * European Union — ECB Software Supply Chain Remediation & EU DORA (Articles 5–16, 17–23 & Register of Information): Under DORA—which applies across more than…"
@@ -301,7 +339,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -580,6 +618,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-12-16.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-16</span>
+                                    <span class="text-emerald-300">EN / 中文</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Heist on Autopilot: Autonomous AI Bank Intrusions</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">For decades, financial institutions have organized defense around a clean organizational boundary.</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-24.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-24</span>
+                                    <span class="text-emerald-300">EN / 中文</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">When the AI Monitor Breaks Before the Model</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">Between September and November 2026, OpenAI halted model output across its mainline frontier reinforcement learning…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-04.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-04</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Post-AI Cryptography: When Math Beats Physics</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">For three decades, financial institutions treated the obsolescence of public-key cryptography—primarily RSA and…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

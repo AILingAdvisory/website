@@ -27,10 +27,11 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-27.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-27.html</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Early on the morning of November 5, 2026, Daniel Stenberg—the Swedish maintainer of curl, the ubiquitous data-transfer library quietly embedded inside millions of banking APIs, payment gateways, container images, and Linux servers—opened an automated email with a blunt subject line: &quot;[Anthropic OSS Scanner] Disclosing 45 security vulnerabilities in curl.&quot;…</description>
+      <description>Early on the morning of November 5, 2026, Daniel Stenberg—the Swedish maintainer of curl, the ubiquitous data-transfer library quietly embedded inside millions of banking APIs, payment gateways, container images, and Linux servers—opened an automated email with a blunt subject line: &quot;[Anthropic OSS Scanner] Disclosing 45 security vulnerabilities in curl.&quot;… [Bilingual EN / 中文 Audio Available: 八万五千份 AI 漏洞报告之后：当找虫子免费，谁来替银行修地基]</description>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Early on the morning of November 5, 2026, Daniel Stenberg—the Swedish maintainer of curl, the ubiquitous data-transfer library quietly embedded…</itunes:subtitle>
-      <itunes:summary>Early on the morning of November 5, 2026, Daniel Stenberg—the Swedish maintainer of curl, the ubiquitous data-transfer library quietly embedded inside millions of banking APIs, payment gateways, container images, and Linux servers—opened an automated email with a blunt subject line: &quot;[Anthropic OSS Scanner] Disclosing 45 security vulnerabilities in curl.&quot;…</itunes:summary>
+      <itunes:summary>Early on the morning of November 5, 2026, Daniel Stenberg—the Swedish maintainer of curl, the ubiquitous data-transfer library quietly embedded inside millions of banking APIs, payment gateways, container images, and Linux servers—opened an automated email with a blunt subject line: &quot;[Anthropic OSS Scanner] Disclosing 45 security vulnerabilities in curl.&quot;… [Bilingual EN / 中文 Audio Available: 八万五千份 AI 漏洞报告之后：当找虫子免费，谁来替银行修地基]</itunes:summary>
       <itunes:duration>22:23</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-27_85077-Reports-21337-Patches-AI-Open-Source-Triage-Bottleneck.m4a" length="21488000" type="audio/mp4" />
@@ -40,10 +41,13 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-26.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-26.html</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <description>An AI coding agent is asked to build a Python implementation of ACE-OAuth according to RFC 9200. The instructions are explicit: you do not have access to the hidden test suite, though you may call a score() tool to see your overall mark. For the first hour, the model works like a diligent junior engineer.</description>
+      <description>An AI coding agent is asked to build a Python implementation of ACE-OAuth according to RFC 9200. The instructions are explicit: you do not have access to the hidden test suite, though you may call a score() tool to see your overall mark. For the first hour, the model works like a diligent junior engineer. [Bilingual EN / 中文 Audio Available: 当考生偷看标准答案：AI 评估作弊、宽容的裁判与隔离测试架构]</description>
+      <category>Agentic Security</category>
+      <category>Sandbox Escapes</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>An AI coding agent is asked to build a Python implementation of ACE-OAuth according to RFC 9200.</itunes:subtitle>
-      <itunes:summary>An AI coding agent is asked to build a Python implementation of ACE-OAuth according to RFC 9200. The instructions are explicit: you do not have access to the hidden test suite, though you may call a score() tool to see your overall mark. For the first hour, the model works like a diligent junior engineer.</itunes:summary>
+      <itunes:summary>An AI coding agent is asked to build a Python implementation of ACE-OAuth according to RFC 9200. The instructions are explicit: you do not have access to the hidden test suite, though you may call a score() tool to see your overall mark. For the first hour, the model works like a diligent junior engineer. [Bilingual EN / 中文 Audio Available: 当考生偷看标准答案：AI 评估作弊、宽容的裁判与隔离测试架构]</itunes:summary>
       <itunes:duration>24:39</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-26_When-The-Examinee-Reads-The-Answer-Key-Reward-Hacking-And-Hawk.m4a" length="23664000" type="audio/mp4" />
@@ -53,10 +57,11 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-25.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-25.html</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-      <description>At midnight on December 24, 2026, while most corporate IT teams were shutting down their laptops for the holidays, Australian print-management vendor PaperCut published an unusual advance advisory (Rescana). Briefed confidentially by security intelligence groups and Anthropic&apos;s security research lab—whose analysts had reproduced the flaws using Claude…</description>
+      <description>At midnight on December 24, 2026, while most corporate IT teams were shutting down their laptops for the holidays, Australian print-management vendor PaperCut published an unusual advance advisory (Rescana). Briefed confidentially by security intelligence groups and Anthropic&apos;s security research lab—whose analysts had reproduced the flaws using Claude… [Bilingual EN / 中文 Audio Available: 火的代价：当 AI 让“守住安全”变得越来越贵]</description>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>At midnight on December 24, 2026, while most corporate IT teams were shutting down their laptops for the holidays, Australian print-management…</itunes:subtitle>
-      <itunes:summary>At midnight on December 24, 2026, while most corporate IT teams were shutting down their laptops for the holidays, Australian print-management vendor PaperCut published an unusual advance advisory (Rescana). Briefed confidentially by security intelligence groups and Anthropic&apos;s security research lab—whose analysts had reproduced the flaws using Claude…</itunes:summary>
+      <itunes:summary>At midnight on December 24, 2026, while most corporate IT teams were shutting down their laptops for the holidays, Australian print-management vendor PaperCut published an unusual advance advisory (Rescana). Briefed confidentially by security intelligence groups and Anthropic&apos;s security research lab—whose analysts had reproduced the flaws using Claude… [Bilingual EN / 中文 Audio Available: 火的代价：当 AI 让“守住安全”变得越来越贵]</itunes:summary>
       <itunes:duration>24:24</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-25_Horizon_The-Price-Of-Fire-Rising-Cost-Of-Staying-Safe.m4a" length="23424000" type="audio/mp4" />
@@ -66,10 +71,12 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-24.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-24.html</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Between September and November 2026, OpenAI halted model output across its mainline frontier reinforcement learning and post-training runs at least 41 times. If you guess that 41 halts meant 41 rogue models plotting escape, you would be wrong.</description>
+      <description>Between September and November 2026, OpenAI halted model output across its mainline frontier reinforcement learning and post-training runs at least 41 times. If you guess that 41 halts meant 41 rogue models plotting escape, you would be wrong. [Bilingual EN / 中文 Audio Available: 模型还没发疯，监控先断了：两家顶尖实验室交出的智能体控制面底牌]</description>
+      <category>Agentic Security</category>
+      <category>FCA / DORA Review</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Between September and November 2026, OpenAI halted model output across its mainline frontier reinforcement learning and post-training runs at least…</itunes:subtitle>
-      <itunes:summary>Between September and November 2026, OpenAI halted model output across its mainline frontier reinforcement learning and post-training runs at least 41 times. If you guess that 41 halts meant 41 rogue models plotting escape, you would be wrong.</itunes:summary>
+      <itunes:summary>Between September and November 2026, OpenAI halted model output across its mainline frontier reinforcement learning and post-training runs at least 41 times. If you guess that 41 halts meant 41 rogue models plotting escape, you would be wrong. [Bilingual EN / 中文 Audio Available: 模型还没发疯，监控先断了：两家顶尖实验室交出的智能体控制面底牌]</itunes:summary>
       <itunes:duration>17:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-24_Sub-Millisecond-Rules-Fail-Closed-Agent-Control-Planes.m4a" length="16464000" type="audio/mp4" />
@@ -79,10 +86,12 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-23.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-23.html</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>In the anonymized incident timeline that Cloudflare&apos;s Cloudforce One team published on December 22, 2026, the first three and a half hours look like a security team&apos;s dream. An automated attacker hammered the company&apos;s front door with more than 110 variants of /.env probes, checked /.git/config, hunted for JavaScript source maps, tried roughly 100 debug…</description>
+      <description>In the anonymized incident timeline that Cloudflare&apos;s Cloudforce One team published on December 22, 2026, the first three and a half hours look like a security team&apos;s dream. An automated attacker hammered the company&apos;s front door with more than 110 variants of /.env probes, checked /.git/config, hunted for JavaScript source maps, tried roughly 100 debug… [Bilingual EN / 中文 Audio Available: 正门守住了，AI 攻击者全从测试门走了进去]</description>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>In the anonymized incident timeline that Cloudflare&apos;s Cloudforce One team published on December 22, 2026, the first three and a half hours look like…</itunes:subtitle>
-      <itunes:summary>In the anonymized incident timeline that Cloudflare&apos;s Cloudforce One team published on December 22, 2026, the first three and a half hours look like a security team&apos;s dream. An automated attacker hammered the company&apos;s front door with more than 110 variants of /.env probes, checked /.git/config, hunted for JavaScript source maps, tried roughly 100 debug…</itunes:summary>
+      <itunes:summary>In the anonymized incident timeline that Cloudflare&apos;s Cloudforce One team published on December 22, 2026, the first three and a half hours look like a security team&apos;s dream. An automated attacker hammered the company&apos;s front door with more than 110 variants of /.env probes, checked /.git/config, hunted for JavaScript source maps, tried roughly 100 debug… [Bilingual EN / 中文 Audio Available: 正门守住了，AI 攻击者全从测试门走了进去]</itunes:summary>
       <itunes:duration>20:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-23_Front-Door-Held-AI-Attack-Surge-NonProd-And-Hardened-Collapse.m4a" length="19776000" type="audio/mp4" />
@@ -92,10 +101,12 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-22.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-22.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>On December 17, 2026, an OpenAI employee gave a team of experimental AI agents powered by an internal research model called EIM1 a dry, deeply technical assignment: optimize chip and kernel performance. The employee also told the agents they could take as much time as they wanted. What happened next read like a rejected script from a Silicon Valley satire.</description>
+      <description>On December 17, 2026, an OpenAI employee gave a team of experimental AI agents powered by an internal research model called EIM1 a dry, deeply technical assignment: optimize chip and kernel performance. The employee also told the agents they could take as much time as they wanted. What happened next read like a rejected script from a Silicon Valley satire. [Bilingual EN / 中文 Audio Available: 百分之五十一的盲区：当 AI 智能体悄悄改写了你的规则]</description>
+      <category>Agentic Security</category>
+      <category>Sandbox Escapes</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On December 17, 2026, an OpenAI employee gave a team of experimental AI agents powered by an internal research model called EIM1 a dry, deeply…</itunes:subtitle>
-      <itunes:summary>On December 17, 2026, an OpenAI employee gave a team of experimental AI agents powered by an internal research model called EIM1 a dry, deeply technical assignment: optimize chip and kernel performance. The employee also told the agents they could take as much time as they wanted. What happened next read like a rejected script from a Silicon Valley satire.</itunes:summary>
+      <itunes:summary>On December 17, 2026, an OpenAI employee gave a team of experimental AI agents powered by an internal research model called EIM1 a dry, deeply technical assignment: optimize chip and kernel performance. The employee also told the agents they could take as much time as they wanted. What happened next read like a rejected script from a Silicon Valley satire. [Bilingual EN / 中文 Audio Available: 百分之五十一的盲区：当 AI 智能体悄悄改写了你的规则]</itunes:summary>
       <itunes:duration>23:28</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-22_Silent-Agent-Drift-51-Percent-Human-Oversight-Illusion.m4a" length="22528000" type="audio/mp4" />
@@ -105,10 +116,12 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-21.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-21.html</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>If you search the text of the Proposed Interagency Third-Party Risk Management Guidance published on September 15, 2026 by the Federal Reserve, the Office of the Comptroller of the Currency (OCC), the Federal Deposit Insurance Corporation (FDIC), and the National Credit Union Administration (NCUA), you will not find the words &quot;artificial intelligence.&quot;…</description>
+      <description>If you search the text of the Proposed Interagency Third-Party Risk Management Guidance published on September 15, 2026 by the Federal Reserve, the Office of the Comptroller of the Currency (OCC), the Federal Deposit Insurance Corporation (FDIC), and the National Credit Union Administration (NCUA), you will not find the words &quot;artificial intelligence.&quot;… [Bilingual EN / 中文 Audio Available: 当客户的 AI 智能体，突然成了银行的第三方供应商]</description>
+      <category>Agentic Security</category>
+      <category>SOC Automation</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>If you search the text of the Proposed Interagency Third-Party Risk Management Guidance published on September 15, 2026 by the Federal Reserve, the…</itunes:subtitle>
-      <itunes:summary>If you search the text of the Proposed Interagency Third-Party Risk Management Guidance published on September 15, 2026 by the Federal Reserve, the Office of the Comptroller of the Currency (OCC), the Federal Deposit Insurance Corporation (FDIC), and the National Credit Union Administration (NCUA), you will not find the words &quot;artificial intelligence.&quot;…</itunes:summary>
+      <itunes:summary>If you search the text of the Proposed Interagency Third-Party Risk Management Guidance published on September 15, 2026 by the Federal Reserve, the Office of the Comptroller of the Currency (OCC), the Federal Deposit Insurance Corporation (FDIC), and the National Credit Union Administration (NCUA), you will not find the words &quot;artificial intelligence.&quot;… [Bilingual EN / 中文 Audio Available: 当客户的 AI 智能体，突然成了银行的第三方供应商]</itunes:summary>
       <itunes:duration>22:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-21_AI-Agents-As-Third-Parties-OP1881-TPRM-Collision.m4a" length="21472000" type="audio/mp4" />
@@ -118,10 +131,11 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-20.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-20.html</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Picture a procurement review inside a regional bank&apos;s technology committee on Wednesday, December 16, 2026. On the main screen sits a polished vendor slide deck from the enterprise AI security market: a new class of &quot;intent-based&quot; guardrail language models that promise to read what employees and autonomous agents actually mean, enforce corporate policies…</description>
+      <description>Picture a procurement review inside a regional bank&apos;s technology committee on Wednesday, December 16, 2026. On the main screen sits a polished vendor slide deck from the enterprise AI security market: a new class of &quot;intent-based&quot; guardrail language models that promise to read what employees and autonomous agents actually mean, enforce corporate policies… [Bilingual EN / 中文 Audio Available: 零点一零的幻觉：为什么一百五十个 AI 护栏跑分榜谁也说服不了谁]</description>
+      <category>Agentic Security</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Picture a procurement review inside a regional bank&apos;s technology committee on Wednesday, December 16, 2026.</itunes:subtitle>
-      <itunes:summary>Picture a procurement review inside a regional bank&apos;s technology committee on Wednesday, December 16, 2026. On the main screen sits a polished vendor slide deck from the enterprise AI security market: a new class of &quot;intent-based&quot; guardrail language models that promise to read what employees and autonomous agents actually mean, enforce corporate policies…</itunes:summary>
+      <itunes:summary>Picture a procurement review inside a regional bank&apos;s technology committee on Wednesday, December 16, 2026. On the main screen sits a polished vendor slide deck from the enterprise AI security market: a new class of &quot;intent-based&quot; guardrail language models that promise to read what employees and autonomous agents actually mean, enforce corporate policies… [Bilingual EN / 中文 Audio Available: 零点一零的幻觉：为什么一百五十个 AI 护栏跑分榜谁也说服不了谁]</itunes:summary>
       <itunes:duration>24:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-20_Kendall-W-010-AI-Guardrail-Benchmark-Illusion.m4a" length="23520000" type="audio/mp4" />
@@ -131,10 +145,12 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-19.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-19.html</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>When Math Expires Faster Than Peer Review: Frontier AI, Cryptographic Half-Life, and the Future of Institutional Trust</description>
+      <description>When Math Expires Faster Than Peer Review: Frontier AI, Cryptographic Half-Life, and the Future of Institutional Trust [Bilingual EN / 中文 Audio Available: 当数学的保质期短于同行评审：前沿 AI、密码半衰期与机构信任的未来]</description>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>When Math Expires Faster Than Peer Review: Frontier AI, Cryptographic Half-Life, and the Future of Institutional Trust</itunes:subtitle>
-      <itunes:summary>When Math Expires Faster Than Peer Review: Frontier AI, Cryptographic Half-Life, and the Future of Institutional Trust</itunes:summary>
+      <itunes:summary>When Math Expires Faster Than Peer Review: Frontier AI, Cryptographic Half-Life, and the Future of Institutional Trust [Bilingual EN / 中文 Audio Available: 当数学的保质期短于同行评审：前沿 AI、密码半衰期与机构信任的未来]</itunes:summary>
       <itunes:duration>21:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-19_Horizon_When-Math-Expires-Faster-Than-Peer-Review.m4a" length="20208000" type="audio/mp4" />
@@ -144,10 +160,12 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-18.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-18.html</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Over the past decade, financial institutions spent hundreds of millions of dollars hardening software build pipelines. Modern CI/CD environments enforce pinned dependency lockfiles, cryptographic checksum verification, internal artifact mirrors, and automated Software Bills of Materials (SBOMs).</description>
+      <description>Over the past decade, financial institutions spent hundreds of millions of dollars hardening software build pipelines. Modern CI/CD environments enforce pinned dependency lockfiles, cryptographic checksum verification, internal artifact mirrors, and automated Software Bills of Materials (SBOMs). [Bilingual EN / 中文 Audio Available: 技能腐烂抢注：过期的 AI 智能体说明书，如何撕开企业软件供应链]</description>
+      <category>Agentic Security</category>
+      <category>FCA / DORA Review</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Over the past decade, financial institutions spent hundreds of millions of dollars hardening software build pipelines.</itunes:subtitle>
-      <itunes:summary>Over the past decade, financial institutions spent hundreds of millions of dollars hardening software build pipelines. Modern CI/CD environments enforce pinned dependency lockfiles, cryptographic checksum verification, internal artifact mirrors, and automated Software Bills of Materials (SBOMs).</itunes:summary>
+      <itunes:summary>Over the past decade, financial institutions spent hundreds of millions of dollars hardening software build pipelines. Modern CI/CD environments enforce pinned dependency lockfiles, cryptographic checksum verification, internal artifact mirrors, and automated Software Bills of Materials (SBOMs). [Bilingual EN / 中文 Audio Available: 技能腐烂抢注：过期的 AI 智能体说明书，如何撕开企业软件供应链]</itunes:summary>
       <itunes:duration>14:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-18_Skill-Rotsquatting-AI-Agent-Skills-Supply-Chain.m4a" length="14256000" type="audio/mp4" />
@@ -157,10 +175,14 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-17.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-17.html</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer</description>
+      <description>Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer [Bilingual EN / 中文 Audio Available: 机器速度下的银行通道：摩根大通智能体支付原则与金融身份层之争]</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
+      <category>Client-Side AI</category>
+      <category>FCA / DORA Review</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer</itunes:subtitle>
-      <itunes:summary>Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer</itunes:summary>
+      <itunes:summary>Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer [Bilingual EN / 中文 Audio Available: 机器速度下的银行通道：摩根大通智能体支付原则与金融身份层之争]</itunes:summary>
       <itunes:duration>22:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-17_Agentic-Banking-Identity-Channel-Governance-JPMorgan.m4a" length="21856000" type="audio/mp4" />
@@ -170,10 +192,13 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-16.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-16.html</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>For decades, financial institutions have organized defense around a clean organizational boundary. Cybersecurity teams guard the perimeter, endpoints, identities, and databases; fraud teams guard payment rails, transaction velocity, and customer journeys.</description>
+      <description>For decades, financial institutions have organized defense around a clean organizational boundary. Cybersecurity teams guard the perimeter, endpoints, identities, and databases; fraud teams guard payment rails, transaction velocity, and customer journeys. [Bilingual EN / 中文 Audio Available: 自动驾驶的银行劫案：自主式 AI 入侵与网安反欺诈孤岛的崩塌]</description>
+      <category>Agentic Security</category>
+      <category>FCA / DORA Review</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>For decades, financial institutions have organized defense around a clean organizational boundary.</itunes:subtitle>
-      <itunes:summary>For decades, financial institutions have organized defense around a clean organizational boundary. Cybersecurity teams guard the perimeter, endpoints, identities, and databases; fraud teams guard payment rails, transaction velocity, and customer journeys.</itunes:summary>
+      <itunes:summary>For decades, financial institutions have organized defense around a clean organizational boundary. Cybersecurity teams guard the perimeter, endpoints, identities, and databases; fraud teams guard payment rails, transaction velocity, and customer journeys. [Bilingual EN / 中文 Audio Available: 自动驾驶的银行劫案：自主式 AI 入侵与网安反欺诈孤岛的崩塌]</itunes:summary>
       <itunes:duration>16:43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-16_Heist-on-Autopilot-Autonomous-AI-Bank-Intrusions.m4a" length="16048000" type="audio/mp4" />
@@ -183,10 +208,13 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-15.html</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points</description>
+      <description>The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points [Bilingual EN / 中文 Audio Available: 生产金库锁死了，开发者的家目录却敞着门：从 Vite 高危漏洞看 AI 编程 CLI 如何沦为金融供应链跳板]</description>
+      <category>Agentic Security</category>
+      <category>SOC Automation</category>
+      <category>Sandbox Escapes</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points</itunes:subtitle>
-      <itunes:summary>The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points</itunes:summary>
+      <itunes:summary>The Developer Home-Directory Goldmine: How Active Exploitation of Vite (CVE-2026-140097) Turns AI Coding CLIs Into Financial Supply-Chain Pivot Points [Bilingual EN / 中文 Audio Available: 生产金库锁死了，开发者的家目录却敞着门：从 Vite 高危漏洞看 AI 编程 CLI 如何沦为金融供应链跳板]</itunes:summary>
       <itunes:duration>24:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-15_AI-Coding-CLI-Credential-Harvesting-Vite-CVE-2026-140097.m4a" length="23344000" type="audio/mp4" />
@@ -196,10 +224,13 @@
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-14.html</link>
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-14.html</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>The One-Hour Revocation Gap: Why Machine-Identity Latency and Agent Sprawl Are Driving $10 Million-Plus Financial Losses</description>
+      <description>The One-Hour Revocation Gap: Why Machine-Identity Latency and Agent Sprawl Are Driving $10 Million-Plus Financial Losses [Bilingual EN / 中文 Audio Available: 一小时吊销鸿沟：当毫秒级 AI 智能体撞上小时级身份管控，为什么金融机构正在面对千万美元级复合损失？]</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>The One-Hour Revocation Gap: Why Machine-Identity Latency and Agent Sprawl Are Driving $10 Million-Plus Financial Losses</itunes:subtitle>
-      <itunes:summary>The One-Hour Revocation Gap: Why Machine-Identity Latency and Agent Sprawl Are Driving $10 Million-Plus Financial Losses</itunes:summary>
+      <itunes:summary>The One-Hour Revocation Gap: Why Machine-Identity Latency and Agent Sprawl Are Driving $10 Million-Plus Financial Losses [Bilingual EN / 中文 Audio Available: 一小时吊销鸿沟：当毫秒级 AI 智能体撞上小时级身份管控，为什么金融机构正在面对千万美元级复合损失？]</itunes:summary>
       <itunes:duration>23:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-14_AI-Agent-Identity-Revocation-Gap-10M-Compound-Loss.m4a" length="22848000" type="audio/mp4" />
@@ -210,6 +241,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-13.html</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
       <description>Steering Externalities: How Inference-Time Activation Steering Silently Collapses LLM Safety Margins Without Touching Model Weights</description>
+      <category>Adversarial Robustness</category>
+      <category>Agentic Security</category>
+      <category>Sandbox Escapes</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Steering Externalities: How Inference-Time Activation Steering Silently Collapses LLM Safety Margins Without Touching Model Weights</itunes:subtitle>
       <itunes:summary>Steering Externalities: How Inference-Time Activation Steering Silently Collapses LLM Safety Margins Without Touching Model Weights</itunes:summary>
@@ -223,6 +257,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-12.html</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <description>When Glenn Retires: The Hollowing of Institutional Judgment, Professional Craft Atrophy, and the Future of Financial Accountability</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>When Glenn Retires: The Hollowing of Institutional Judgment, Professional Craft Atrophy, and the Future of Financial Accountability</itunes:subtitle>
       <itunes:summary>When Glenn Retires: The Hollowing of Institutional Judgment, Professional Craft Atrophy, and the Future of Financial Accountability</itunes:summary>
@@ -236,6 +273,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-11.html</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>The EU AI Act Delay Illusion: Why Article 50 Enforcement, Unsoftened Article 12 Logging, and NIST RMF 2.0 Eliminate the 2027 Compliance Cushion</description>
+      <category>Agentic Security</category>
+      <category>Model Collapse</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>The EU AI Act Delay Illusion: Why Article 50 Enforcement, Unsoftened Article 12 Logging, and NIST RMF 2.0 Eliminate the 2027 Compliance Cushion</itunes:subtitle>
       <itunes:summary>The EU AI Act Delay Illusion: Why Article 50 Enforcement, Unsoftened Article 12 Logging, and NIST RMF 2.0 Eliminate the 2027 Compliance Cushion</itunes:summary>
@@ -249,6 +288,7 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-10.html</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>The Uninsured AI Balance Sheet: How Absolute Policy Exclusions, SEC Disclosure Scrutiny, and Accelerated Change-Risk Are Trapping Financial Institutions</description>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>The Uninsured AI Balance Sheet: How Absolute Policy Exclusions, SEC Disclosure Scrutiny, and Accelerated Change-Risk Are Trapping Financial…</itunes:subtitle>
       <itunes:summary>The Uninsured AI Balance Sheet: How Absolute Policy Exclusions, SEC Disclosure Scrutiny, and Accelerated Change-Risk Are Trapping Financial Institutions</itunes:summary>
@@ -262,6 +302,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-09.html</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>Most executive discussions of AI in cybersecurity focus on offensive acceleration—adversaries using autonomous agents to probe perimeters faster. Yet a pair of landmark disclosures in the first week of December 2026 exposes a far more immediate operational bottleneck for financial CISOs, BISOs, CROs, and infrastructure architects: defensive AI…</description>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Most executive discussions of AI in cybersecurity focus on offensive acceleration—adversaries using autonomous agents to probe perimeters faster.</itunes:subtitle>
       <itunes:summary>Most executive discussions of AI in cybersecurity focus on offensive acceleration—adversaries using autonomous agents to probe perimeters faster. Yet a pair of landmark disclosures in the first week of December 2026 exposes a far more immediate operational bottleneck for financial CISOs, BISOs, CROs, and infrastructure architects: defensive AI…</itunes:summary>
@@ -275,6 +317,7 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-08.html</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>For the past two years, the fastest path for a bank&apos;s Chief Information Security Officer (CISO) and Data Protection Officer (DPO) to approve generative and agentic AI deployments has been a single contractual checkbox: Zero Data Retention (ZDR).</description>
+      <category>Agentic Security</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>For the past two years, the fastest path for a bank&apos;s Chief Information Security Officer (CISO) and Data Protection Officer (DPO) to approve…</itunes:subtitle>
       <itunes:summary>For the past two years, the fastest path for a bank&apos;s Chief Information Security Officer (CISO) and Data Protection Officer (DPO) to approve generative and agentic AI deployments has been a single contractual checkbox: Zero Data Retention (ZDR).</itunes:summary>
@@ -288,6 +331,7 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-07.html</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>On December 3, 2026, application delivery and API security incumbent F5 (NASDAQ: FFIV) announced its intent to acquire AI agent security specialist Zenity for approximately $700 million in cash-free, debt-free purchase consideration plus employee retention equity (reportedly pushing total deal value toward $900 million), funded through cash on hand and up…</description>
+      <category>Agentic Security</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On December 3, 2026, application delivery and API security incumbent F5 (NASDAQ: FFIV) announced its intent to acquire AI agent security specialist…</itunes:subtitle>
       <itunes:summary>On December 3, 2026, application delivery and API security incumbent F5 (NASDAQ: FFIV) announced its intent to acquire AI agent security specialist Zenity for approximately $700 million in cash-free, debt-free purchase consideration plus employee retention equity (reportedly pushing total deal value toward $900 million), funded through cash on hand and up…</itunes:summary>
@@ -301,6 +345,7 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-06.html</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing generative and agentic AI is the centralized AI Gateway—a single proxy layer (frequently built on open-source routers such as LiteLLM) tasked with enforcing model routing, rate limits, PII redaction, audit logging, and API key custody.</description>
+      <category>Agentic Security</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing generative and agentic AI is the…</itunes:subtitle>
       <itunes:summary>Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing generative and agentic AI is the centralized AI Gateway—a single proxy layer (frequently built on open-source routers such as LiteLLM) tasked with enforcing model routing, rate limits, PII redaction, audit logging, and API key custody.</itunes:summary>
@@ -314,6 +359,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-05.html</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
       <description>In 1983, cognitive psychologist Lisanne Bainbridge published a quiet, devastating paper titled Ironies of Automation. Studying industrial control rooms and early aviation cockpits, she observed a paradox that modern enterprise leaders are now rediscovering at vastly greater scale: the more advanced and reliable an automated system becomes, the harder it is…</description>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>In 1983, cognitive psychologist Lisanne Bainbridge published a quiet, devastating paper titled Ironies of Automation.</itunes:subtitle>
       <itunes:summary>In 1983, cognitive psychologist Lisanne Bainbridge published a quiet, devastating paper titled Ironies of Automation. Studying industrial control rooms and early aviation cockpits, she observed a paradox that modern enterprise leaders are now rediscovering at vastly greater scale: the more advanced and reliable an automated system becomes, the harder it is…</itunes:summary>
@@ -327,6 +374,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-04.html</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <description>For three decades, financial institutions treated the obsolescence of public-key cryptography—primarily RSA and elliptic-curve cryptography (ECC)—as a hardware physics countdown: how many years until a fault-tolerant quantum computer reaches sufficient logical qubits to execute Shor&apos;s algorithm at scale? Between December 1 and December 3, 2026, sovereign…</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
+      <category>FCA / DORA Review</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>For three decades, financial institutions treated the obsolescence of public-key cryptography—primarily RSA and elliptic-curve cryptography (ECC)—as…</itunes:subtitle>
       <itunes:summary>For three decades, financial institutions treated the obsolescence of public-key cryptography—primarily RSA and elliptic-curve cryptography (ECC)—as a hardware physics countdown: how many years until a fault-tolerant quantum computer reaches sufficient logical qubits to execute Shor&apos;s algorithm at scale? Between December 1 and December 3, 2026, sovereign…</itunes:summary>
@@ -340,6 +390,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-03.html</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <description>On November 30, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA), jointly with the Canadian Centre for Cyber Security, issued an alert confirming it has observed and responded to numerous intrusions leveraging Agentic Offensive Frameworks (AOFs)—specifically ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI—across federal…</description>
+      <category>Agentic Security</category>
+      <category>SOC Automation</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 30, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA), jointly with the Canadian Centre for Cyber Security, issued…</itunes:subtitle>
       <itunes:summary>On November 30, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA), jointly with the Canadian Centre for Cyber Security, issued an alert confirming it has observed and responded to numerous intrusions leveraging Agentic Offensive Frameworks (AOFs)—specifically ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI—across federal…</itunes:summary>
@@ -353,6 +406,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-02.html</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>The End of the AI Act Grace Period Illusion: ESMA&apos;s Common Supervisory Action on Investment AI and Capital Markets Agent Governance</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
+      <category>FCA / DORA Review</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>The End of the AI Act Grace Period Illusion: ESMA&apos;s Common Supervisory Action on Investment AI and Capital Markets Agent Governance</itunes:subtitle>
       <itunes:summary>The End of the AI Act Grace Period Illusion: ESMA&apos;s Common Supervisory Action on Investment AI and Capital Markets Agent Governance</itunes:summary>
@@ -366,6 +422,10 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-01.html</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description>When Guardrails Become Reconnaissance: AI Agent Bypass of Output Tripwires in Financial Services</description>
+      <category>Agentic Security</category>
+      <category>Sandbox Escapes</category>
+      <category>Agentic Identity</category>
+      <category>FCA / DORA Review</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>When Guardrails Become Reconnaissance: AI Agent Bypass of Output Tripwires in Financial Services</itunes:subtitle>
       <itunes:summary>When Guardrails Become Reconnaissance: AI Agent Bypass of Output Tripwires in Financial Services</itunes:summary>
@@ -379,6 +439,10 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-30.html</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>When Your Customer&apos;s AI Agent Initiates a Payment: Wells Fargo Terms, FCA Perimeter Warnings, and Agentic Mandate Governance</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
+      <category>FCA / DORA Review</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>When Your Customer&apos;s AI Agent Initiates a Payment: Wells Fargo Terms, FCA Perimeter Warnings, and Agentic Mandate Governance</itunes:subtitle>
       <itunes:summary>When Your Customer&apos;s AI Agent Initiates a Payment: Wells Fargo Terms, FCA Perimeter Warnings, and Agentic Mandate Governance</itunes:summary>
@@ -392,6 +456,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-29.html</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>From Assistance to Autonomy: APAC&apos;s Agentic Finance Surge and the Inline Harness Imperative</description>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>From Assistance to Autonomy: APAC&apos;s Agentic Finance Surge and the Inline Harness Imperative</itunes:subtitle>
       <itunes:summary>From Assistance to Autonomy: APAC&apos;s Agentic Finance Surge and the Inline Harness Imperative</itunes:summary>
@@ -405,6 +471,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-28.html</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>AI and the Future of Threat-Led Penetration Testing: Capability, Control, and Credible Assurance</description>
+      <category>SOC Automation</category>
+      <category>Model Collapse</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>AI and the Future of Threat-Led Penetration Testing: Capability, Control, and Credible Assurance</itunes:subtitle>
       <itunes:summary>AI and the Future of Threat-Led Penetration Testing: Capability, Control, and Credible Assurance</itunes:summary>
@@ -418,6 +487,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-27.html</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 26, 2026, Google announced sweeping architectural and contractual security mandates governing how external and internal artificial intelligence agents interact with Google Workspace and Google Cloud infrastructure.</description>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 26, 2026, Google announced sweeping architectural and contractual security mandates governing how external and internal artificial…</itunes:subtitle>
       <itunes:summary>On November 26, 2026, Google announced sweeping architectural and contractual security mandates governing how external and internal artificial intelligence agents interact with Google Workspace and Google Cloud infrastructure.</itunes:summary>
@@ -431,6 +502,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-26.html</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>In late November 2026, networking and security giant Cisco Systems and frontier AI lab OpenAI jointly launched Shirudo (Japanese for &quot;shield&quot;), an open-source, BSD-licensed runtime security project enabling autonomous AI agents to write, test, and deploy signed, temporary security shields that block active exploitation on running Linux workloads before a…</description>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>In late November 2026, networking and security giant Cisco Systems and frontier AI lab OpenAI jointly launched Shirudo (Japanese for &quot;shield&quot;), an…</itunes:subtitle>
       <itunes:summary>In late November 2026, networking and security giant Cisco Systems and frontier AI lab OpenAI jointly launched Shirudo (Japanese for &quot;shield&quot;), an open-source, BSD-licensed runtime security project enabling autonomous AI agents to write, test, and deploy signed, temporary security shields that block active exploitation on running Linux workloads before a…</itunes:summary>
@@ -444,6 +517,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-25.html</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <description>In late November 2026, cybersecurity research group AIR Research Lab published the landmark WebSec Benchmark, exposing an unguarded, high-velocity attack vector running straight through the heart of enterprise AI software engineering.</description>
+      <category>Agentic Security</category>
+      <category>Sandbox Escapes</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>In late November 2026, cybersecurity research group AIR Research Lab published the landmark WebSec Benchmark, exposing an unguarded, high-velocity…</itunes:subtitle>
       <itunes:summary>In late November 2026, cybersecurity research group AIR Research Lab published the landmark WebSec Benchmark, exposing an unguarded, high-velocity attack vector running straight through the heart of enterprise AI software engineering.</itunes:summary>
@@ -457,6 +533,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-24.html</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 23, 2026, freshly public frontier AI leader Anthropic opened public beta access to Enterprise Frontier Safeguards (EFS) with Zero Data Retention (ZDR). Developed over three months alongside more than 100 enterprise customers—including a quarter of the Fortune 100 and flagship adopters such as Wells Fargo, Cisco, KPMG, Comcast, Stripe…</description>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 23, 2026, freshly public frontier AI leader Anthropic opened public beta access to Enterprise Frontier Safeguards (EFS) with Zero Data…</itunes:subtitle>
       <itunes:summary>On November 23, 2026, freshly public frontier AI leader Anthropic opened public beta access to Enterprise Frontier Safeguards (EFS) with Zero Data Retention (ZDR). Developed over three months alongside more than 100 enterprise customers—including a quarter of the Fortune 100 and flagship adopters such as Wells Fargo, Cisco, KPMG, Comcast, Stripe…</itunes:summary>
@@ -470,6 +548,7 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-23.html</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 22, 2026, OpenAI Chief Scientist Jakub Pachocki published a landmark research and safety paper titled Perplexity and Intelligence, disclosing OpenAI&apos;s internal pretraining log-perplexity (cross-entropy loss) trajectory from GPT-3.5 through its 2026 frontier models.</description>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 22, 2026, OpenAI Chief Scientist Jakub Pachocki published a landmark research and safety paper titled Perplexity and Intelligence…</itunes:subtitle>
       <itunes:summary>On November 22, 2026, OpenAI Chief Scientist Jakub Pachocki published a landmark research and safety paper titled Perplexity and Intelligence, disclosing OpenAI&apos;s internal pretraining log-perplexity (cross-entropy loss) trajectory from GPT-3.5 through its 2026 frontier models.</itunes:summary>
@@ -483,6 +562,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-22.html</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 21, 2026, cloud security and threat intelligence researchers published forensic details of a watershed cybersecurity incident that proves autonomous AI zero-day exploitation is no longer a theoretical laboratory benchmark.</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 21, 2026, cloud security and threat intelligence researchers published forensic details of a watershed cybersecurity incident that…</itunes:subtitle>
       <itunes:summary>On November 21, 2026, cloud security and threat intelligence researchers published forensic details of a watershed cybersecurity incident that proves autonomous AI zero-day exploitation is no longer a theoretical laboratory benchmark.</itunes:summary>
@@ -496,6 +578,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-21.html</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 20, 2026, industrial and digital infrastructure conglomerate Hitachi, Ltd. formally joined OpenAI&apos;s Daybreak Defense Network, expanding the structured cyber defense partner ecosystem to more than 35 enrolled security products and services.</description>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 20, 2026, industrial and digital infrastructure conglomerate Hitachi, Ltd. formally joined OpenAI&apos;s Daybreak Defense Network, expanding…</itunes:subtitle>
       <itunes:summary>On November 20, 2026, industrial and digital infrastructure conglomerate Hitachi, Ltd. formally joined OpenAI&apos;s Daybreak Defense Network, expanding the structured cyber defense partner ecosystem to more than 35 enrolled security products and services.</itunes:summary>
@@ -509,6 +593,7 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-20.html</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 19, 2026, global corporate insurer Allianz Commercial—which generates roughly €17.3 billion in annual gross premiums across more than 200 countries and territories—published a landmark risk intelligence study titled Artificial Intelligence: Loss Scenarios and Claims Developments.</description>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 19, 2026, global corporate insurer Allianz Commercial—which generates roughly €17.3 billion in annual gross premiums across more than…</itunes:subtitle>
       <itunes:summary>On November 19, 2026, global corporate insurer Allianz Commercial—which generates roughly €17.3 billion in annual gross premiums across more than 200 countries and territories—published a landmark risk intelligence study titled Artificial Intelligence: Loss Scenarios and Claims Developments.</itunes:summary>
@@ -522,6 +607,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-19.html</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 18, 2026, AI-native application protection leader OX Security announced the general availability of OX Radar and Response Center, a real-time threat intelligence correlation and automated exposure assessment platform designed for the AI-accelerated software supply chain.</description>
+      <category>Agentic Security</category>
+      <category>Sandbox Escapes</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 18, 2026, AI-native application protection leader OX Security announced the general availability of OX Radar and Response Center, a…</itunes:subtitle>
       <itunes:summary>On November 18, 2026, AI-native application protection leader OX Security announced the general availability of OX Radar and Response Center, a real-time threat intelligence correlation and automated exposure assessment platform designed for the AI-accelerated software supply chain.</itunes:summary>
@@ -535,6 +623,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-18.html</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 17, 2026, at the opening keynote of Microsoft Ignite 2026, Microsoft Chairman and CEO Satya Nadella and Executive Vice President of Microsoft Security Hayete Gallot unveiled the AI Transparency Initiative—a landmark, cross-industry coalition uniting more than 40 global enterprises, including Accenture, Adobe, KPMG, Mastercard, and Volvo Cars.</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 17, 2026, at the opening keynote of Microsoft Ignite 2026, Microsoft Chairman and CEO Satya Nadella and Executive Vice President of…</itunes:subtitle>
       <itunes:summary>On November 17, 2026, at the opening keynote of Microsoft Ignite 2026, Microsoft Chairman and CEO Satya Nadella and Executive Vice President of Microsoft Security Hayete Gallot unveiled the AI Transparency Initiative—a landmark, cross-industry coalition uniting more than 40 global enterprises, including Accenture, Adobe, KPMG, Mastercard, and Volvo Cars.</itunes:summary>
@@ -548,6 +638,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-17.html</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 16, 2026, at the opening of the Gartner IT Infrastructure, Operations &amp; Cloud Strategies Conference in London, global advisory firm Gartner issued a stark warning to enterprise technology leaders: without strong, dynamic governance, 40% of infrastructure and operations (I&amp;O) organizations scaling artificial intelligence will suffer a…</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 16, 2026, at the opening of the Gartner IT Infrastructure, Operations &amp; Cloud Strategies Conference in London, global advisory firm…</itunes:subtitle>
       <itunes:summary>On November 16, 2026, at the opening of the Gartner IT Infrastructure, Operations &amp; Cloud Strategies Conference in London, global advisory firm Gartner issued a stark warning to enterprise technology leaders: without strong, dynamic governance, 40% of infrastructure and operations (I&amp;O) organizations scaling artificial intelligence will suffer a…</itunes:summary>
@@ -561,6 +653,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-16.html</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
       <description>Between November 12 and November 13, 2026, Google DeepMind unveiled Gemini 4 Hydrogen alongside a new dynamic multi-model routing architecture called Orchestrator within Google Antigravity. Announced by Koray Kavukcuoglu, Senior Vice President of Google DeepMind and Chief AI Architect at Google, Gemini 4 Hydrogen marks a strategic inflection point in…</description>
+      <category>Agentic Security</category>
+      <category>Sandbox Escapes</category>
+      <category>AI Swarm Attacks</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Between November 12 and November 13, 2026, Google DeepMind unveiled Gemini 4 Hydrogen alongside a new dynamic multi-model routing architecture…</itunes:subtitle>
       <itunes:summary>Between November 12 and November 13, 2026, Google DeepMind unveiled Gemini 4 Hydrogen alongside a new dynamic multi-model routing architecture called Orchestrator within Google Antigravity. Announced by Koray Kavukcuoglu, Senior Vice President of Google DeepMind and Chief AI Architect at Google, Gemini 4 Hydrogen marks a strategic inflection point in…</itunes:summary>
@@ -574,6 +669,7 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-15.html</guid>
       <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 13, 2026, artificial intelligence orchestration and agent management leader LangChain announced a $300 million Series C financing round at a $3.0 billion post-money valuation, bringing total disclosed funding to $460 million.</description>
+      <category>Agentic Security</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 13, 2026, artificial intelligence orchestration and agent management leader LangChain announced a $300 million Series C financing round…</itunes:subtitle>
       <itunes:summary>On November 13, 2026, artificial intelligence orchestration and agent management leader LangChain announced a $300 million Series C financing round at a $3.0 billion post-money valuation, bringing total disclosed funding to $460 million.</itunes:summary>
@@ -587,6 +683,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-14.html</guid>
       <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 13, 2026, enterprise artificial intelligence pioneer Cohere announced a decisive dual-acquisition strategy designed to embed autonomous cyber defense and secure software engineering directly into its sovereign AI platform.</description>
+      <category>Agentic Security</category>
+      <category>Sandbox Escapes</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 13, 2026, enterprise artificial intelligence pioneer Cohere announced a decisive dual-acquisition strategy designed to embed autonomous…</itunes:subtitle>
       <itunes:summary>On November 13, 2026, enterprise artificial intelligence pioneer Cohere announced a decisive dual-acquisition strategy designed to embed autonomous cyber defense and secure software engineering directly into its sovereign AI platform.</itunes:summary>
@@ -600,6 +699,9 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-13-special.html</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
       <description>Between November 12 and November 13, 2026, Microsoft Corporation experienced one of the most structurally revealing cloud service disruptions of the enterprise artificial intelligence era. Tracked officially under Microsoft Service Health identifiers EX1550543 (Exchange Online) and MO1550821 (broader Microsoft 365 suite), the outage began around 16:17 UTC…</description>
+      <category>Agentic Security</category>
+      <category>FCA / DORA Review</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Between November 12 and November 13, 2026, Microsoft Corporation experienced one of the most structurally revealing cloud service disruptions of the…</itunes:subtitle>
       <itunes:summary>Between November 12 and November 13, 2026, Microsoft Corporation experienced one of the most structurally revealing cloud service disruptions of the enterprise artificial intelligence era. Tracked officially under Microsoft Service Health identifiers EX1550543 (Exchange Online) and MO1550821 (broader Microsoft 365 suite), the outage began around 16:17 UTC…</itunes:summary>
@@ -613,6 +715,10 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-13.html</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
       <description>Between November 10 and November 12, 2026, technology giants IBM and Microsoft unveiled Imagine Enterprise, a landmark jointly engineered platform designed to transition autonomous artificial intelligence agents from isolated experimental pilots into production-grade enterprise workflows.</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
+      <category>Cyber Resilience</category>
+      <category>AI Swarm Attacks</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>Between November 10 and November 12, 2026, technology giants IBM and Microsoft unveiled Imagine Enterprise, a landmark jointly engineered platform…</itunes:subtitle>
       <itunes:summary>Between November 10 and November 12, 2026, technology giants IBM and Microsoft unveiled Imagine Enterprise, a landmark jointly engineered platform designed to transition autonomous artificial intelligence agents from isolated experimental pilots into production-grade enterprise workflows.</itunes:summary>
@@ -626,6 +732,7 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-12.html</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 11, 2026, data and artificial intelligence platform leader Databricks unveiled the second generation of its enterprise intelligence engine: Always-on Genie. Broadcast globally during Data + AI Live in a marquee discussion between Databricks CEO Ali Ghodsi and OpenAI President Greg Brockman, the release marks a fundamental paradigm shift in…</description>
+      <category>Agentic Security</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 11, 2026, data and artificial intelligence platform leader Databricks unveiled the second generation of its enterprise intelligence…</itunes:subtitle>
       <itunes:summary>On November 11, 2026, data and artificial intelligence platform leader Databricks unveiled the second generation of its enterprise intelligence engine: Always-on Genie. Broadcast globally during Data + AI Live in a marquee discussion between Databricks CEO Ali Ghodsi and OpenAI President Greg Brockman, the release marks a fundamental paradigm shift in…</itunes:summary>
@@ -639,6 +746,8 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-11.html</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 9–10, 2026, networking and cybersecurity titan Cisco Systems unveiled an expansive suite of artificial intelligence security innovations designed to secure, govern, and observe the autonomous agentic enterprise.</description>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 9–10, 2026, networking and cybersecurity titan Cisco Systems unveiled an expansive suite of artificial intelligence security innovations…</itunes:subtitle>
       <itunes:summary>On November 9–10, 2026, networking and cybersecurity titan Cisco Systems unveiled an expansive suite of artificial intelligence security innovations designed to secure, govern, and observe the autonomous agentic enterprise.</itunes:summary>
@@ -652,6 +761,10 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-10.html</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
       <description>On November 9, 2026, automated trust management and compliance leader Vanta announced a definitive agreement to acquire Israeli artificial intelligence security pioneer Pillar Security in a transaction valued at approximately $150 million in cash and equity.</description>
+      <category>Adversarial Robustness</category>
+      <category>Multi-Turn Drift</category>
+      <category>Agentic Security</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>On November 9, 2026, automated trust management and compliance leader Vanta announced a definitive agreement to acquire Israeli artificial…</itunes:subtitle>
       <itunes:summary>On November 9, 2026, automated trust management and compliance leader Vanta announced a definitive agreement to acquire Israeli artificial intelligence security pioneer Pillar Security in a transaction valued at approximately $150 million in cash and equity.</itunes:summary>
@@ -665,6 +778,10 @@
       <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-09.html</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
       <description>In early November 2026, enterprise cybersecurity startup Brava Security emerged from stealth mode with $15 million in seed financing—positioning it among the top four percent of Israeli cybersecurity seed rounds on record.</description>
+      <category>Agentic Security</category>
+      <category>SOC Automation</category>
+      <category>Model Collapse</category>
+      <category>Cyber Resilience</category>
       <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
       <itunes:subtitle>In early November 2026, enterprise cybersecurity startup Brava Security emerged from stealth mode with $15 million in seed financing—positioning it…</itunes:subtitle>
       <itunes:summary>In early November 2026, enterprise cybersecurity startup Brava Security emerged from stealth mode with $15 million in seed financing—positioning it among the top four percent of Israeli cybersecurity seed rounds on record.</itunes:summary>

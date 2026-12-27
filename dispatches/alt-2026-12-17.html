@@ -37,9 +37,15 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-12-17.html#article",
       "headline": "Agentic Banking: Identity, Rails, and Who Decides",
+      "alternateName": "机器速度下的银行通道：摩根大通智能体支付原则与金融身份层之争",
       "description": "Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": [
+        "en-HK",
+        "zh-Hant"
+      ],
       "datePublished": "2026-12-17",
       "dateModified": "2026-12-17",
       "author": {
@@ -63,35 +69,72 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         },
         {
           "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Financial regulation",
+          "sameAs": "https://en.wikipedia.org/wiki/Financial_regulation"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Agentic Security, Agentic Identity, Client-Side AI, FCA / DORA Review",
       "wordCount": 2441,
-      "audio": {
-        "@type": "AudioObject",
-        "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-17_Agentic-Banking-Identity-Channel-Governance-JPMorgan.m4a",
-        "duration": "22:46",
-        "name": "Agentic Banking: Identity, Rails, and Who Decides (Executive Audio Briefing)"
-      }
+      "audio": [
+        {
+          "@type": "AudioObject",
+          "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-17_Agentic-Banking-Identity-Channel-Governance-JPMorgan.m4a",
+          "encodingFormat": "audio/mp4",
+          "inLanguage": "en-HK",
+          "duration": "PT22M46S",
+          "name": "Agentic Banking: Identity, Rails, and Who Decides (English Executive Audio Briefing)"
+        },
+        {
+          "@type": "AudioObject",
+          "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-12-17-cn_Agentic-Banking-Identity-Channel-Governance-JPMorgan.m4a",
+          "encodingFormat": "audio/mp4",
+          "inLanguage": "zh-Hant",
+          "duration": "PT16M15S",
+          "name": "机器速度下的银行通道：摩根大通智能体支付原则与金融身份层之争 (中文深度播客解读)"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Agentic Banking: Identity, Rails, and Who Decides",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-12-17.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Overview?",
+          "name": "What does this research briefing conclude about Executive Overview?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Banking at Machine Speed: Agentic Payments Principles and the Battle Over the Financial Identity Layer AI LING ADVISORY | Institutional Research Note | Financial Services AI Architecture, Payment s Governance & Agentic Identity"
@@ -99,7 +142,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Summary and Core Thesis?",
+          "name": "What does this research briefing conclude about Executive Summary and Core Thesis?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Digital banking rests on a foundational assumption baked into forty years of security engineering: the entity logging in is a human being. Passwords, biometrics, device fingerprints, behavioral mouse cadence, and step-up one-time passcodes all presuppose flesh-and-blood intent at the end of a browser session."
@@ -107,7 +150,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Evidence and Ecosystem Context: From Retrieval Assistants to Transactional Actors?",
+          "name": "What does this research briefing conclude about Evidence and Ecosystem Context: From Retrieval Assistants to Transactional Actors?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "J.P. Morgan Payments' intervention lands at a moment of rapid institutional transition from passive generative AI assistants to goal-directed autonomous agents. As Villagra and Anderson observe in their December 9 trust framework, the distinction is operationally decisive: \"A generative AI assistant produces content — it answers a question…"
@@ -115,7 +158,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Technical Architecture, Guardrails, and Failure Modes: Deconstructing the Four Principles?",
+          "name": "What does this research briefing conclude about Technical Architecture, Guardrails, and Failure Modes: Deconstructing the Four Principles?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "J.P. Morgan Payments distills its operational experience into four architectural lessons for financial institutions and their corporate clients. Each directly exposes a concrete failure mode in current enterprise AI deployments."
@@ -123,7 +166,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Identity and Authorization Belong Apart: In legacy human portals, authenticating a treasurer's username, password, and hardware token simultaneously establishes both identity and broad session authority. When a corporate treasurer hands those credentials—or an authenticated browser session—to an AI agent, the bank loses visibility into whether a human or an autonomous model is executing instructions. As J.P. Morgan Payments argues, an agent must carry its own distinct cryptographic identity and accountability, tied to its corporate principal, with explicit, scoped authorization delegated by the client. Treating an agent as if it were a human erodes the clarity that lets a bank protect the client in the first place.?",
+          "name": "What does this research briefing conclude about Identity and Authorization Belong Apart: In legacy human portals, authenticating a treasurer's username, password, and hardware token simultaneously establishes both identity and broad session authority. When a corporate treasurer hands those credentials—or an authenticated browser session—to an AI agent, the bank loses visibility into whether a human or an autonomous model is executing instructions. As J.P. Morgan Payments argues, an agent must carry its own distinct cryptographic identity and accountability, tied to its corporate principal, with explicit, scoped authorization delegated by the client. Treating an agent as if it were a human erodes the clarity that lets a bank protect the client in the first place.?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "2. The Channel Matters as Much as the Action: Screen-scraping and headless-browser agents interacting with human web portals break anti-fraud telemetry, bypass structured validation schemas, and collide with bot-mitigation controls."
@@ -131,7 +174,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Autonomy Is a Permission, Not a Destination: Capability does not confer authority. Summarizing yesterday's cash positions across thirty bank accounts is a read-only retrieval task that can safely execute without a human in the loop. Releasing a high-value cross-border wire is irreversible and high-consequence; as Villagra and Anderson emphasize, human approval for high-value payment release may never be retired, regardless of how capable frontier models become. Architecture must enforce a hard technical wall between read/retrieval scopes and write/execution scopes.?",
+          "name": "What does this research briefing conclude about Autonomy Is a Permission, Not a Destination: Capability does not confer authority. Summarizing yesterday's cash positions across thirty bank accounts is a read-only retrieval task that can safely execute without a human in the loop. Releasing a high-value cross-border wire is irreversible and high-consequence; as Villagra and Anderson emphasize, human approval for high-value payment release may never be retired, regardless of how capable frontier models become. Architecture must enforce a hard technical wall between read/retrieval scopes and write/execution scopes.?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "4. Reliability Must Be Earned at Scale (\"Familiarity Is Not Evidence\"): Early enterprise pilots often suffer from automation complacency. An agent that reconciles ten standard invoices accurately stops being scrutinized by the hundredth—until an anomalous invoice, missing remittance field, or prompt-injected supplier email triggers a silent…"
@@ -331,7 +374,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -658,6 +701,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-12-04.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-04</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Post-AI Cryptography: When Math Beats Physics</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">For three decades, financial institutions treated the obsolescence of public-key cryptography—primarily RSA and…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-30.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-30</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Your AI Agent Paid It. Now Who Is Liable?</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">When Your Customer&#039;s AI Agent Initiates a Payment: Wells Fargo Terms, FCA Perimeter Warnings, and Agentic Mandate…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-02.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-02</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">ESMA&#039;s AI Audit Meets Agent Sandbox Escapes</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">The End of the AI Act Grace Period Illusion: ESMA&#039;s Common Supervisory Action on Investment AI and Capital Markets…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

@@ -37,9 +37,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-11-26.html#article",
       "headline": "AI Writes the Shield: Inside Cisco-OpenAI Shirudo",
       "description": "In late November 2026, networking and security giant Cisco Systems and frontier AI lab OpenAI jointly launched Shirudo (Japanese for \"shield\"), an…",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": "en-HK",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -63,35 +65,62 @@
       "about": [
         {
           "@type": "Thing",
-          "name": "Securities and Futures Commission",
-          "sameAs": "https://en.wikipedia.org/wiki/Securities_and_Futures_Commission"
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
         },
         {
           "@type": "Thing",
-          "name": "Hong Kong Monetary Authority",
-          "sameAs": "https://en.wikipedia.org/wiki/Hong_Kong_Monetary_Authority"
-        },
-        {
-          "@type": "Thing",
-          "name": "Privacy Commissioner for Personal Data (Hong Kong)",
-          "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+          "name": "Computer security",
+          "sameAs": "https://en.wikipedia.org/wiki/Computer_security"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "Agentic Security, Cyber Resilience",
       "wordCount": 1772,
       "audio": {
         "@type": "AudioObject",
         "contentUrl": "https://audio.ailingadvisory.com/episodes/2026-11-26_Cisco-OpenAI-Shirudo-AI-Security-Shields-eBPF.m4a",
-        "duration": "22:36",
-        "name": "AI Writes the Shield: Inside Cisco-OpenAI Shirudo (Executive Audio Briefing)"
+        "encodingFormat": "audio/mp4",
+        "inLanguage": "en-HK",
+        "duration": "PT22M36S",
+        "name": "AI Writes the Shield: Inside Cisco-OpenAI Shirudo (English Executive Audio Briefing)"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Writes the Shield: Inside Cisco-OpenAI Shirudo",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-11-26.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Executive Overview?",
+          "name": "What does this research briefing conclude about Executive Overview?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "AI Writes the Shield Before the Patch: Inside Cisco and OpenAI's Shirudo, Signed eBPF Runtimes, and Production Change Governance Publication Date: November 26, 2026 Classification: Enterprise Strategic Intelligence / AI-Assisted Runtime Defense, Linux Kernel eBPF & Production Change Governance Primary Corporate Focals: Cisco Systems, Inc."
@@ -99,7 +128,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The Asymmetric Speed of AI Discovery vs. Enterprise Maintenance?",
+          "name": "What does this research briefing conclude about The Asymmetric Speed of AI Discovery vs. Enterprise Maintenance?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "In late 2026, frontier cyber models from OpenAI (GPT-6 Cyber), Google DeepMind (Gemini 4 Carbon), and Cohere (Cohere Cyber) routinely uncover high-severity zero-days in days rather than months, while autonomous exploitation frameworks weaponize reachable flaws in as little as 11 minutes."
@@ -107,7 +136,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Validated Proof Points: Java4Shell & PHP?",
+          "name": "What does this research briefing conclude about Validated Proof Points: Java4Shell & PHP?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "In controlled testing published alongside the November 23 launch, Cisco and OpenAI demonstrated Shirudo blocking both a recent PHP vulnerability and the high-profile Java4Shell remote code execution flaw in OpenJDK."
@@ -115,7 +144,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding The CrowdStrike July 2024 Lesson: \"Blocking Exploit\" vs. \"Breaking Nothing\"?",
+          "name": "What does this research briefing conclude about The CrowdStrike July 2024 Lesson: \"Blocking Exploit\" vs. \"Breaking Nothing\"?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Enterprise security teams already run third-party code they did not write in production every day—antivirus signatures, IPS rules, and endpoint content updates—and the July 2024 global outage demonstrated the devastating blast radius when an unvetted runtime update goes wrong."
@@ -123,7 +152,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Signed eBPF and the Battle for Kernel Control?",
+          "name": "What does this research briefing conclude about Signed eBPF and the Battle for Kernel Control?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "A critical architectural consequence flagged by Futurum involves kernel eBPF exclusivity. On an enforcing Shirudo host, only signed loaders are permitted to install eBPF programs. As a result, existing Linux runtime security and networking tools—including Falco, Cilium, Sysdig, Aqua Security, CrowdStrike, and Microsoft eBPF sensors—cannot run…"
@@ -131,7 +160,7 @@
         },
         {
           "@type": "Question",
-          "name": "What are the key compliance requirements regarding Disclosures With Shields Attached: A New Supply Chain?",
+          "name": "What does this research briefing conclude about Disclosures With Shields Attached: A New Supply Chain?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "OpenAI signaled an ambitious long-term vision: shipping tested, signed Shirudo shields alongside vulnerability disclosures. If CVE Numbering Authorities (CNAs) or frontier labs begin bundling an advisory, a reproducer, and a ready-to-load shield together, enterprises will face an entirely new software supply chain to govern—deciding which…"
@@ -296,7 +325,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Executive Intelligence Summary</span>
@@ -547,6 +576,53 @@
                         <div class="text-xs font-mono text-slate-400 text-center sm:text-right">
                             Direct Executive Desk: <a href="mailto:contact@AILingAdvisory.com" class="text-cyan-400 hover:underline">contact@AILingAdvisory.com</a>
                         </div>
+                    </div>
+                </section>
+
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-11-21.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-21</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Hitachi Joins OpenAI: Who Controls AI Defense?</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 20, 2026, industrial and digital infrastructure conglomerate Hitachi, Ltd.</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-24.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-24</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Safety Without Custody: Anthropic&#039;s New ZDR</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 23, 2026, freshly public frontier AI leader Anthropic opened public beta access to Enterprise Frontier…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-11-22.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-22</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">11 Minutes to Root: AI Agents Find a Zero-Day</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">On November 21, 2026, cloud security and threat intelligence researchers published forensic details of a watershed…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
                     </div>
                 </section>
 

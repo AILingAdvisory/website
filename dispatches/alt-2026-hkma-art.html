@@ -37,9 +37,11 @@
   "@graph": [
     {
       "@type": "TechArticle",
+      "@id": "https://www.ailingadvisory.com/dispatches/alt-2026-hkma-art.html#article",
       "headline": "HKMA Circular B1/15C & A.R.T. Framework: Technical Compliance Guide (Principles 1–9)",
       "description": "The Hong Kong Monetary Authority (HKMA) Circular B1/15C and the collaborative HKMA-Cyberport Generative AI Sandbox define the definitive supervisory…",
       "image": "https://www.ailingadvisory.com/images/og-preview.png",
+      "inLanguage": "en-HK",
       "datePublished": "2026-11-08",
       "dateModified": "2026-11-08",
       "author": {
@@ -75,10 +77,50 @@
           "@type": "Thing",
           "name": "Privacy Commissioner for Personal Data (Hong Kong)",
           "sameAs": "https://en.wikipedia.org/wiki/Privacy_Commissioner_for_Personal_Data"
+        },
+        {
+          "@type": "Thing",
+          "name": "Artificial intelligence safety",
+          "sameAs": "https://en.wikipedia.org/wiki/AI_safety"
+        },
+        {
+          "@type": "Thing",
+          "name": "Computer security",
+          "sameAs": "https://en.wikipedia.org/wiki/Computer_security"
         }
       ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "article header h1",
+          "#geo-executive-summary"
+        ]
+      },
       "keywords": "HKMA B1/15C, A.R.T. Framework, GenAI Sandbox, Model Risk Management",
       "wordCount": 2950
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ailingadvisory.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Think Tank Vault",
+          "item": "https://www.ailingadvisory.com/dispatches/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "HKMA Circular B1/15C & A.R.T. Framework: Technical Compliance Guide (Principles 1–9)",
+          "item": "https://www.ailingadvisory.com/dispatches/alt-2026-hkma-art.html"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -290,7 +332,7 @@
                 </header>
 
                 <!-- Answer-First Executive Summary — GEO/AEO Optimization -->
-                <div class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
+                <div id="geo-executive-summary" class="my-6 p-5 sm:p-6 bg-cyan-950/40 border-l-4 border-cyan-400 border-y border-r border-white/10 rounded-r-sm space-y-3 font-sans shadow-xl">
                     <div class="flex items-center gap-2 text-cyan-300 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest font-bold">
                         <span>⚡</span>
                         <span>Supervisory Executive Summary (Statutory Ground Truth)</span>
@@ -527,6 +569,53 @@
                     </div>
                 </section>
 
+                <!-- Related Research & Deeper Reading (Semantic Internal Link Graph) -->
+                
+                <section class="pt-8 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-[11px]">Related Research &amp; Deeper Reading</span>
+                        <a href="./index.html" class="text-slate-400 hover:text-cyan-300 transition-colors">Full Vault (106) →</a>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        
+                        <a href="./alt-2026-pcpd-data-drift.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-11-08</span>
+                                    <span class="text-cyan-300 uppercase">Cornerstone</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">PCPD Model Personal Data Protection Framework: Mitigating Day-2 Compliance Drift in Financial Desks</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">The Office of the Privacy Commissioner for Personal Data (PCPD) published the Model Personal Data Protection Framework…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-13.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-13</span>
+                                    <span class="text-slate-400">Adversarial Robustness</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">Steering Externalities: Silent AI Safety Collapse</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">Steering Externalities: How Inference-Time Activation Steering Silently Collapses LLM Safety Margins Without Touching…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+
+                        <a href="./alt-2026-12-06.html" class="p-4 bg-navy-card/60 border border-white/10 hover:border-cyan-400/60 rounded-sm flex flex-col justify-between gap-3 group transition-colors">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between gap-2 text-[10px] font-mono">
+                                    <span class="text-cyan-400 font-bold">2026-12-06</span>
+                                    <span class="text-slate-400">Agentic Security</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">When Your AI Guardrail Proxy Spawns a Shell</h3>
+                                <p class="text-[11px] text-slate-400 font-light line-clamp-2 leading-relaxed">Across global banks, asset managers, and securities firms, the standard enterprise architecture for governing…</p>
+                            </div>
+                            <span class="text-[11px] font-mono text-cyan-400 group-hover:text-white transition-colors">Read Paper →</span>
+                        </a>
+                    </div>
+                </section>
+
                 <!-- Next / Prev Article Navigation -->
                 <nav class="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 font-mono text-xs w-full min-w-0">
                     
@@ -535,7 +624,11 @@
                         <span class="text-slate-200 group-hover:text-cyan-300 font-bold block truncate">SFC Circulars 24EC55 &amp; 26EC32: GenAI Governance, MIC Accountability &amp; Adversarial Cyber Guardrails</span>
                     </a>
 
-                    <div class="w-full sm:w-1/2 min-w-0"></div>
+                    
+                    <a href="./alt-2026-11-08.html" class="p-4 bg-white/[0.02] border border-white/10 hover:border-cyan-400 rounded-sm w-full sm:w-1/2 min-w-0 max-w-full text-right group transition-colors">
+                        <span class="text-slate-500 text-[10px] uppercase block mb-1">Next Briefing →</span>
+                        <span class="text-slate-200 group-hover:text-cyan-300 font-bold block truncate">Securing the AI Supply Chain: JFrog&#039;s 34% Surge</span>
+                    </a>
                 </nav>
             </article>
         </div>
