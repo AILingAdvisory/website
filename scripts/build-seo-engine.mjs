@@ -720,7 +720,7 @@ episodes.forEach((ep, index) => {
   };
 
   const pageHtml = `<!DOCTYPE html>
-<html lang="en-GB" class="scroll-smooth overflow-x-hidden">
+<html lang="en-GB" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -756,56 +756,12 @@ episodes.forEach((ep, index) => {
     ${JSON.stringify(jsonLd, null, 2)}
     </script>
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="stylesheet" href="../assets/pearl.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        midnight: '#070b14',
-                        'navy-card': '#0c1322',
-                        cyan: { 400: '#22d3ee', 500: '#06b6d4', 600: '#0891b2' },
-                        emerald: { 400: '#34d399', 500: '#10b981' }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body { background-color: #070b14; color: #F8FAFC; -webkit-font-smoothing: antialiased; }
-        .bg-regtech-grid {
-            background-image: 
-                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-            background-size: 40px 40px;
-        }
-        .btn-cyan {
-            background-color: #06b6d4;
-            color: #070b14;
-            font-weight: 700;
-            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        .btn-cyan:hover {
-            background-color: #22d3ee;
-            transform: translateY(-1px);
-            box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.3);
-        }
-        html, body { overflow-x: hidden; }
-        audio { color-scheme: dark; }
-        .min-w-0 { min-width: 0 !important; }
-        .max-w-full { max-width: 100% !important; }
-    </style>
 </head>
-<body class="selection:bg-cyan-500 selection:text-midnight overflow-x-hidden bg-regtech-grid font-sans text-slate-100">
+<body class="selection:bg-cyan-500 selection:text-midnight bg-regtech-grid font-sans text-slate-100">
 
     <!-- Global Navigation Header -->
     <header class="h-20 flex items-center border-b border-white/5 bg-midnight/90 backdrop-blur-md sticky top-0 z-[100]">
@@ -827,16 +783,17 @@ episodes.forEach((ep, index) => {
                 </div>
             </a>
 
-            <nav class="hidden md:flex items-center gap-8 text-[11px] font-mono tracking-widest uppercase text-slate-300">
+            <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-[11px] font-mono tracking-widest uppercase text-slate-300 whitespace-nowrap">
                 <a href="../index.html#dilemma" class="hover:text-cyan-400 transition-colors">The Dilemma</a>
+                <a href="../index.html#live-demo" class="hover:text-cyan-400 transition-colors">Live Engine Demo</a>
                 <a href="../index.html#deliverables" class="hover:text-cyan-400 transition-colors">Deliverables</a>
-                <a href="../index.html#comparison" class="hover:text-cyan-400 transition-colors">Comparison</a>
+                <a href="../index.html#comparison" class="hover:text-cyan-400 transition-colors">Benchmark</a>
                 <a href="./index.html" class="text-cyan-400 font-bold">Think Tank Vault</a>
-                <a href="../about.html" class="hover:text-cyan-400 transition-colors">About</a>
+                <a href="../about.html" class="hover:text-cyan-400 transition-colors">Methodology</a>
             </nav>
 
-            <div class="flex items-center gap-3">
-                <a href="../contact.html?ref=${ep.id}&focus=${focusParam}" class="btn-cyan px-5 py-2 text-xs font-mono uppercase tracking-wider rounded-sm shadow-md">
+            <div class="flex items-center gap-3 shrink-0">
+                <a href="../contact.html?ref=${ep.id}&focus=${focusParam}" class="btn-cyan px-4 sm:px-5 py-2 text-xs font-mono uppercase tracking-wider rounded-sm shadow-md whitespace-nowrap">
                     Get First Compilation Free
                 </a>
             </div>
@@ -1114,12 +1071,16 @@ console.log(`[SEO Engine] Successfully generated ${episodes.length} individual d
 // 2. GENERATE DISPATCHES ARCHIVE INDEX (/dispatches/index.html)
 // ─────────────────────────────────────────────────────────────────────────────
 
+const cnCount = episodes.filter(e => !CORNERSTONE_IDS.includes(e.id) && Boolean(e.cnAudioUrl)).length;
+
 const directoryItemsHtml = episodes.map((ep, i) => {
   const titleEsc = escapeHtml(ep.title);
   const subtitleEsc = escapeHtml(getExecutiveSummary(ep));
   const tags = (ep.tags || []).slice(0, 3);
   const isCornerstone = CORNERSTONE_IDS.includes(ep.id);
   const hasCnAudio = !isCornerstone && Boolean(ep.cnAudioUrl);
+  const searchBlob = escapeHtml(`${ep.title} ${ep.cnTitle || ''} ${getExecutiveSummary(ep)} ${(ep.tags || []).join(' ')} ${ep.date}`).toLowerCase();
+  const tagsAttr = escapeHtml((ep.tags || []).join('|').toLowerCase());
   const badgeHtml = isCornerstone ? `
     <span class="px-2 py-0.5 bg-cyan-950/80 border border-cyan-400/50 rounded text-cyan-300 text-[10px] font-mono font-bold uppercase tracking-wider inline-flex items-center gap-1 whitespace-nowrap">
       <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse shrink-0"></span>
@@ -1130,7 +1091,7 @@ const directoryItemsHtml = episodes.map((ep, i) => {
     </span>` : '');
 
   return `
-    <article class="p-6 bg-navy-card/80 border ${isCornerstone ? 'border-cyan-500/40 shadow-lg shadow-cyan-950/30' : 'border-white/10'} hover:border-cyan-500/60 rounded-sm transition-all group flex flex-col justify-between">
+    <article data-vault-card data-index="${i}" data-cornerstone="${isCornerstone ? '1' : '0'}" data-bilingual="${hasCnAudio ? '1' : '0'}" data-tags="${tagsAttr}" data-search="${searchBlob}" class="p-6 bg-navy-card/80 border ${isCornerstone ? 'border-cyan-500/40 shadow-lg shadow-cyan-950/30' : 'border-white/10'} hover:border-cyan-500/60 rounded-sm transition-all group flex flex-col justify-between">
       <div class="space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
           <div class="flex items-center gap-2 min-w-0">
@@ -1203,53 +1164,15 @@ const archivePageHtml = `<!DOCTYPE html>
     }
     </script>
 
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/pearl.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        midnight: '#070b14',
-                        'navy-card': '#0c1322',
-                        cyan: { 400: '#22d3ee', 500: '#06b6d4', 600: '#0891b2' },
-                        emerald: { 400: '#34d399', 500: '#10b981' }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body { background-color: #070b14; color: #F8FAFC; -webkit-font-smoothing: antialiased; }
-        .bg-regtech-grid {
-            background-image: 
-                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-            background-size: 40px 40px;
-        }
-        .btn-cyan {
-            background-color: #06b6d4;
-            color: #070b14;
-            font-weight: 700;
-            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        .btn-cyan:hover {
-            background-color: #22d3ee;
-            transform: translateY(-1px);
-            box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.3);
-        }
-    </style>
 </head>
-<body class="selection:bg-cyan-500 selection:text-midnight overflow-x-hidden bg-regtech-grid font-sans text-slate-100">
+<body class="selection:bg-cyan-500 selection:text-midnight bg-regtech-grid font-sans text-slate-100">
     <header class="h-20 flex items-center border-b border-white/5 bg-midnight/90 backdrop-blur-md sticky top-0 z-[100]">
-        <div class="max-w-[90rem] mx-auto w-full px-6 md:px-12 flex justify-between items-center">
-            <a href="../index.html" class="flex items-center gap-3">
+        <div class="max-w-[90rem] mx-auto w-full px-6 md:px-12 flex justify-between items-center gap-4">
+            <a href="../index.html" class="flex items-center gap-3 shrink-0">
                 <svg class="w-8 h-8 rounded-sm shadow-lg shadow-cyan-500/20" viewBox="0 0 256 256" fill="none">
                     <rect width="256" height="256" rx="56" fill="#070b14" />
                     <rect width="254" height="254" x="1" y="1" rx="55" stroke="rgba(255,255,255,0.12)" stroke-width="2" />
@@ -1261,16 +1184,22 @@ const archivePageHtml = `<!DOCTYPE html>
                     <span class="text-[10px] text-slate-400 block font-mono -mt-1 tracking-wider uppercase">THINK TANK INTELLIGENCE VAULT</span>
                 </div>
             </a>
-            <div class="flex items-center gap-4">
-                <a href="../feed.xml" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-mono uppercase text-emerald-400 hover:text-emerald-300 border border-emerald-500/30 bg-emerald-950/40 px-3 py-1.5 rounded-sm">RSS / Podcast</a>
-                <a href="../index.html" class="text-xs font-mono uppercase text-slate-300 hover:text-cyan-400">← Back to Overview</a>
-                <a href="../contact.html" class="btn-cyan px-5 py-2 text-xs font-mono uppercase tracking-wider rounded-sm">Get First Compilation Free</a>
+            <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-[11px] font-mono tracking-widest uppercase text-slate-300 whitespace-nowrap">
+                <a href="../index.html#dilemma" class="hover:text-cyan-400 transition-colors">The Dilemma</a>
+                <a href="../index.html#live-demo" class="hover:text-cyan-400 transition-colors">Live Engine Demo</a>
+                <a href="../index.html#deliverables" class="hover:text-cyan-400 transition-colors">Deliverables</a>
+                <a href="./index.html" class="text-cyan-400 font-bold">Think Tank Vault</a>
+                <a href="../about.html" class="hover:text-cyan-400 transition-colors">Methodology</a>
+            </nav>
+            <div class="flex items-center gap-3 shrink-0">
+                <a href="../feed.xml" class="hidden md:inline-flex items-center gap-1.5 text-xs font-mono uppercase text-emerald-400 hover:text-emerald-300 border border-emerald-500/30 bg-emerald-950/40 px-3 py-1.5 rounded-sm whitespace-nowrap">RSS / Podcast</a>
+                <a href="../contact.html" class="btn-cyan px-4 sm:px-5 py-2 text-xs font-mono uppercase tracking-wider rounded-sm whitespace-nowrap">Get First Compilation Free</a>
             </div>
         </div>
     </header>
 
-    <main class="max-w-7xl mx-auto px-6 md:px-12 py-16">
-        <div class="max-w-3xl mb-12 space-y-4">
+    <main class="max-w-7xl mx-auto px-6 md:px-12 py-12 md:py-16">
+        <div class="max-w-3xl mb-10 space-y-4">
             <div class="inline-flex items-center gap-2 px-3 py-1 bg-cyan-950/60 border border-cyan-500/40 rounded text-cyan-300 text-xs font-mono font-bold uppercase tracking-wider">
                 <span>AI LING Frontier AI Governance Think Tank</span>
             </div>
@@ -1285,14 +1214,166 @@ const archivePageHtml = `<!DOCTYPE html>
             </p>
         </div>
 
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Zero-Dependency Interactive Search & Topic Filter Toolbar (All 106 Cards Remain Statically Crawlable) -->
+        <div class="mb-8 p-4 sm:p-5 bg-navy-card/80 border border-white/10 rounded-sm space-y-4">
+            <div class="flex flex-col md:flex-row md:items-center gap-3 justify-between">
+                <div class="relative flex-1 max-w-xl">
+                    <span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs font-mono pointer-events-none">⌕</span>
+                    <input id="vault-search" type="search" placeholder="Search HKMA B1/15C, SFC Schedule 7, MCP, jailbreaks, 中文标题..." aria-label="Search dispatches"
+                           class="w-full bg-midnight/90 border border-slate-700 focus:border-cyan-400 focus:outline-none rounded-sm py-2.5 pl-10 pr-4 text-xs sm:text-sm font-mono text-white placeholder:text-slate-500 transition-colors">
+                </div>
+                <div id="vault-count-status" class="text-xs font-mono text-slate-400 whitespace-nowrap">
+                    Showing <span class="text-cyan-400 font-bold" id="vault-shown-count">${Math.min(18, episodes.length)}</span> of <span class="text-white font-bold" id="vault-total-count">${episodes.length}</span> dispatches
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-2 font-mono text-[11px]" id="vault-filters" role="group" aria-label="Filter dispatches">
+                <button type="button" data-filter="all" class="px-3 py-1.5 rounded-sm border border-cyan-400 bg-cyan-500/20 text-cyan-300 font-bold cursor-pointer transition-colors">All (${episodes.length})</button>
+                <button type="button" data-filter="cornerstone" class="px-3 py-1.5 rounded-sm border border-white/10 bg-white/5 text-slate-300 hover:border-cyan-400/50 hover:text-white cursor-pointer transition-colors">HK Regulatory Cornerstones (${CORNERSTONE_IDS.length})</button>
+                <button type="button" data-filter="bilingual" class="px-3 py-1.5 rounded-sm border border-emerald-500/30 bg-emerald-950/30 text-emerald-300 hover:border-emerald-400 cursor-pointer transition-colors">EN / 中文 Audio (${cnCount})</button>
+                <button type="button" data-filter="agentic security" class="px-3 py-1.5 rounded-sm border border-white/10 bg-white/5 text-slate-300 hover:border-cyan-400/50 hover:text-white cursor-pointer transition-colors">Agentic Security</button>
+                <button type="button" data-filter="cyber resilience" class="px-3 py-1.5 rounded-sm border border-white/10 bg-white/5 text-slate-300 hover:border-cyan-400/50 hover:text-white cursor-pointer transition-colors">Cyber Resilience</button>
+                <button type="button" data-filter="sandbox escapes" class="px-3 py-1.5 rounded-sm border border-white/10 bg-white/5 text-slate-300 hover:border-cyan-400/50 hover:text-white cursor-pointer transition-colors">Sandbox Escapes</button>
+                <button type="button" data-filter="model risk" class="px-3 py-1.5 rounded-sm border border-white/10 bg-white/5 text-slate-300 hover:border-cyan-400/50 hover:text-white cursor-pointer transition-colors">Model Risk</button>
+            </div>
+        </div>
+
+        <div id="vault-empty-state" class="hidden p-10 text-center bg-navy-card/60 border border-white/10 rounded-sm font-mono text-xs text-slate-400 mb-8 space-y-3">
+            <div class="text-white text-sm font-bold">No matching dispatches found.</div>
+            <p>Try clearing your keyword or selecting another regulatory topic filter.</p>
+            <button type="button" id="vault-reset-btn" class="px-4 py-2 rounded-sm border border-cyan-500/40 text-cyan-300 hover:text-white cursor-pointer">Reset Filters</button>
+        </div>
+
+        <div id="vault-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             ${directoryItemsHtml}
+        </div>
+
+        <!-- Progressive Reveal Controls (Prevents 34,000px Mobile Scroll Wall While Keeping All HTML Static) -->
+        <div id="vault-pagination" class="mt-10 flex flex-wrap items-center justify-center gap-3 font-mono text-xs">
+            <button type="button" id="vault-load-more" class="px-6 py-3 bg-white/5 hover:bg-white/10 border border-cyan-500/40 hover:border-cyan-400 text-cyan-300 hover:text-white rounded-sm uppercase tracking-wider font-bold cursor-pointer transition-colors">
+                Load 18 More Dispatches ↓
+            </button>
+            <button type="button" id="vault-show-all" class="px-5 py-3 bg-transparent hover:bg-white/5 border border-white/10 text-slate-400 hover:text-white rounded-sm uppercase tracking-wider cursor-pointer transition-colors">
+                Show All (${episodes.length})
+            </button>
         </div>
     </main>
 
+    <script>
+    (function () {
+        var PAGE_SIZE = 18;
+        var limit = PAGE_SIZE;
+        var activeFilter = 'all';
+        var query = '';
+        var cards = Array.prototype.slice.call(document.querySelectorAll('[data-vault-card]'));
+        var searchInput = document.getElementById('vault-search');
+        var filterBtns = Array.prototype.slice.call(document.querySelectorAll('#vault-filters [data-filter]'));
+        var shownEl = document.getElementById('vault-shown-count');
+        var totalEl = document.getElementById('vault-total-count');
+        var emptyEl = document.getElementById('vault-empty-state');
+        var paginationEl = document.getElementById('vault-pagination');
+        var loadMoreBtn = document.getElementById('vault-load-more');
+        var showAllBtn = document.getElementById('vault-show-all');
+        var resetBtn = document.getElementById('vault-reset-btn');
+
+        function matchesCard(card) {
+            if (activeFilter === 'cornerstone' && card.dataset.cornerstone !== '1') return false;
+            if (activeFilter === 'bilingual' && card.dataset.bilingual !== '1') return false;
+            if (activeFilter !== 'all' && activeFilter !== 'cornerstone' && activeFilter !== 'bilingual') {
+                var tags = card.dataset.tags || '';
+                var hay = card.dataset.search || '';
+                if (tags.indexOf(activeFilter) === -1 && hay.indexOf(activeFilter) === -1) return false;
+            }
+            if (query) {
+                if ((card.dataset.search || '').indexOf(query) === -1) return false;
+            }
+            return true;
+        }
+
+        function render() {
+            var matched = cards.filter(matchesCard);
+            var isFiltered = activeFilter !== 'all' || query.length > 0;
+            var visibleLimit = isFiltered ? matched.length : limit;
+            var shown = 0;
+
+            cards.forEach(function (card) {
+                card.classList.add('hidden');
+            });
+            matched.forEach(function (card, idx) {
+                if (idx < visibleLimit) {
+                    card.classList.remove('hidden');
+                    shown++;
+                }
+            });
+
+            if (shownEl) shownEl.textContent = String(shown);
+            if (totalEl) totalEl.textContent = String(matched.length);
+            if (emptyEl) emptyEl.classList.toggle('hidden', matched.length > 0);
+            if (paginationEl) paginationEl.classList.toggle('hidden', shown >= matched.length);
+            if (loadMoreBtn && shown < matched.length) {
+                var remaining = matched.length - shown;
+                loadMoreBtn.textContent = 'Load ' + Math.min(PAGE_SIZE, remaining) + ' More Dispatches ↓';
+            }
+        }
+
+        function setFilter(next) {
+            activeFilter = next;
+            limit = PAGE_SIZE;
+            filterBtns.forEach(function (btn) {
+                var isActive = btn.dataset.filter === activeFilter;
+                if (btn.dataset.filter === 'bilingual') {
+                    btn.className = isActive
+                        ? 'px-3 py-1.5 rounded-sm border border-emerald-400 bg-emerald-500/20 text-emerald-200 font-bold cursor-pointer transition-colors'
+                        : 'px-3 py-1.5 rounded-sm border border-emerald-500/30 bg-emerald-950/30 text-emerald-300 hover:border-emerald-400 cursor-pointer transition-colors';
+                } else {
+                    btn.className = isActive
+                        ? 'px-3 py-1.5 rounded-sm border border-cyan-400 bg-cyan-500/20 text-cyan-300 font-bold cursor-pointer transition-colors'
+                        : 'px-3 py-1.5 rounded-sm border border-white/10 bg-white/5 text-slate-300 hover:border-cyan-400/50 hover:text-white cursor-pointer transition-colors';
+                }
+            });
+            render();
+        }
+
+        filterBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () { setFilter(btn.dataset.filter); });
+        });
+        if (searchInput) {
+            searchInput.addEventListener('input', function () {
+                query = (searchInput.value || '').trim().toLowerCase();
+                render();
+            });
+        }
+        if (loadMoreBtn) {
+            loadMoreBtn.addEventListener('click', function () {
+                limit += PAGE_SIZE;
+                render();
+            });
+        }
+        if (showAllBtn) {
+            showAllBtn.addEventListener('click', function () {
+                limit = cards.length;
+                render();
+            });
+        }
+        if (resetBtn) {
+            resetBtn.addEventListener('click', function () {
+                if (searchInput) searchInput.value = '';
+                query = '';
+                setFilter('all');
+            });
+        }
+        render();
+    })();
+    </script>
+
     <footer class="mt-20 py-12 border-t border-white/10 bg-[#050811] font-mono text-xs text-slate-400">
-        <div class="max-w-7xl mx-auto px-6 md:px-12 text-center">
-            © 2026 AI LING ADVISORY LIMITED. Unit 2904-05, 29/F, Universal Trade Centre, Central, Hong Kong SAR.
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div>© 2026 AI LING ADVISORY LIMITED. Unit 2904-05, 29/F, Universal Trade Centre, Central, Hong Kong SAR.</div>
+            <div class="flex gap-6">
+                <a href="../index.html" class="hover:text-cyan-400 transition-colors">Home</a>
+                <a href="../about.html" class="hover:text-cyan-400 transition-colors">Methodology</a>
+                <a href="../feed.xml" class="hover:text-cyan-400 transition-colors">RSS / Podcast</a>
+                <a href="../contact.html" class="hover:text-cyan-400 transition-colors">Contact</a>
+            </div>
         </div>
     </footer>
 </body>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-GB" class="scroll-smooth overflow-x-hidden">
+<html lang="en-GB" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -143,56 +143,12 @@
 }
     </script>
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="stylesheet" href="../assets/pearl.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        midnight: '#070b14',
-                        'navy-card': '#0c1322',
-                        cyan: { 400: '#22d3ee', 500: '#06b6d4', 600: '#0891b2' },
-                        emerald: { 400: '#34d399', 500: '#10b981' }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body { background-color: #070b14; color: #F8FAFC; -webkit-font-smoothing: antialiased; }
-        .bg-regtech-grid {
-            background-image: 
-                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-            background-size: 40px 40px;
-        }
-        .btn-cyan {
-            background-color: #06b6d4;
-            color: #070b14;
-            font-weight: 700;
-            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        .btn-cyan:hover {
-            background-color: #22d3ee;
-            transform: translateY(-1px);
-            box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.3);
-        }
-        html, body { overflow-x: hidden; }
-        audio { color-scheme: dark; }
-        .min-w-0 { min-width: 0 !important; }
-        .max-w-full { max-width: 100% !important; }
-    </style>
 </head>
-<body class="selection:bg-cyan-500 selection:text-midnight overflow-x-hidden bg-regtech-grid font-sans text-slate-100">
+<body class="selection:bg-cyan-500 selection:text-midnight bg-regtech-grid font-sans text-slate-100">
 
     <!-- Global Navigation Header -->
     <header class="h-20 flex items-center border-b border-white/5 bg-midnight/90 backdrop-blur-md sticky top-0 z-[100]">
@@ -214,16 +170,17 @@
                 </div>
             </a>
 
-            <nav class="hidden md:flex items-center gap-8 text-[11px] font-mono tracking-widest uppercase text-slate-300">
+            <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-[11px] font-mono tracking-widest uppercase text-slate-300 whitespace-nowrap">
                 <a href="../index.html#dilemma" class="hover:text-cyan-400 transition-colors">The Dilemma</a>
+                <a href="../index.html#live-demo" class="hover:text-cyan-400 transition-colors">Live Engine Demo</a>
                 <a href="../index.html#deliverables" class="hover:text-cyan-400 transition-colors">Deliverables</a>
-                <a href="../index.html#comparison" class="hover:text-cyan-400 transition-colors">Comparison</a>
+                <a href="../index.html#comparison" class="hover:text-cyan-400 transition-colors">Benchmark</a>
                 <a href="./index.html" class="text-cyan-400 font-bold">Think Tank Vault</a>
-                <a href="../about.html" class="hover:text-cyan-400 transition-colors">About</a>
+                <a href="../about.html" class="hover:text-cyan-400 transition-colors">Methodology</a>
             </nav>
 
-            <div class="flex items-center gap-3">
-                <a href="../contact.html?ref=alt-2026-10-02&focus=Enterprise%20Financial%20AI%20Governance%20%26%20Containment%20Baseline" class="btn-cyan px-5 py-2 text-xs font-mono uppercase tracking-wider rounded-sm shadow-md">
+            <div class="flex items-center gap-3 shrink-0">
+                <a href="../contact.html?ref=alt-2026-10-02&focus=Enterprise%20Financial%20AI%20Governance%20%26%20Containment%20Baseline" class="btn-cyan px-4 sm:px-5 py-2 text-xs font-mono uppercase tracking-wider rounded-sm shadow-md whitespace-nowrap">
                     Get First Compilation Free
                 </a>
             </div>
