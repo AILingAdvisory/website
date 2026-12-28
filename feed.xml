@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,21 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>8 Billion Judgments, 15% Blocked: AI Oversight</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-29.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-29.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>In early November 2026, an automated monitoring pipeline inside Anthropic made roughly eight billion judgments in a single month. That first-stage classifier—an AI watching other AIs—flagged between fifteen million and twenty-five million agent actions as suspicious. [Bilingual EN / 中文 Audio Available: 八十亿次判断零告警：Anthropic 自动化监控的拦截率困局]</description>
+      <category>Agentic Security</category>
+      <category>Agentic Identity</category>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>In early November 2026, an automated monitoring pipeline inside Anthropic made roughly eight billion judgments in a single month.</itunes:subtitle>
+      <itunes:summary>In early November 2026, an automated monitoring pipeline inside Anthropic made roughly eight billion judgments in a single month. That first-stage classifier—an AI watching other AIs—flagged between fifteen million and twenty-five million agent actions as suspicious. [Bilingual EN / 中文 Audio Available: 八十亿次判断零告警：Anthropic 自动化监控的拦截率困局]</itunes:summary>
+      <itunes:duration>24:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-29_8-Billion-Judgments-15-Percent-Blocked-AI-Watching-AI-Control-Gap.m4a" length="23280000" type="audio/mp4" />
+    </item>
     <item>
       <title>When Bank Exemptions Fail the State AI Cliff</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-28.html</link>
@@ -770,23 +785,6 @@
       <itunes:duration>15:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-11_Cisco-Frontier-AI-Red-Teaming-Claude-Mythos-Agent-Observability.m4a" length="14528000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Policing AI Agents: Vanta&apos;s $150M Pillar Deal</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-10.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-10.html</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>On November 9, 2026, automated trust management and compliance leader Vanta announced a definitive agreement to acquire Israeli artificial intelligence security pioneer Pillar Security in a transaction valued at approximately $150 million in cash and equity.</description>
-      <category>Adversarial Robustness</category>
-      <category>Multi-Turn Drift</category>
-      <category>Agentic Security</category>
-      <category>Cyber Resilience</category>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>On November 9, 2026, automated trust management and compliance leader Vanta announced a definitive agreement to acquire Israeli artificial…</itunes:subtitle>
-      <itunes:summary>On November 9, 2026, automated trust management and compliance leader Vanta announced a definitive agreement to acquire Israeli artificial intelligence security pioneer Pillar Security in a transaction valued at approximately $150 million in cash and equity.</itunes:summary>
-      <itunes:duration>22:22</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-10_Vanta-Acquires-Pillar-Security-150M-Agent-Governance-Runtime.m4a" length="21472000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
