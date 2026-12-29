@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,21 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>Fifty Days Late, Zero Logs: Ephemeral AI Risk</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-30.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-30.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On December 24, 2026, engineering and security teams at organizations using Mistral AI&apos;s Vibe assistant received a quiet holiday email. Fifty days earlier—on November 3 and 4—an unidentified intruder had gained unauthorized access to a limited number of cloud-based Vibe sandboxes active during the attack (The Hacker News, Dec. 28, 2026; [Bilingual EN / 中文 Audio Available: 五十天后才通知、零日志可查：云端AI沙箱的取证盲区]</description>
+      <category>Agentic Security</category>
+      <category>Sandbox Escapes</category>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>On December 24, 2026, engineering and security teams at organizations using Mistral AI&apos;s Vibe assistant received a quiet holiday email.</itunes:subtitle>
+      <itunes:summary>On December 24, 2026, engineering and security teams at organizations using Mistral AI&apos;s Vibe assistant received a quiet holiday email. Fifty days earlier—on November 3 and 4—an unidentified intruder had gained unauthorized access to a limited number of cloud-based Vibe sandboxes active during the attack (The Hacker News, Dec. 28, 2026; [Bilingual EN / 中文 Audio Available: 五十天后才通知、零日志可查：云端AI沙箱的取证盲区]</itunes:summary>
+      <itunes:duration>21:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-30_Mistral-Vibe-Sandbox-Breach-Ephemeral-Cloud-Forensics.m4a" length="20576000" type="audio/mp4" />
+    </item>
     <item>
       <title>8 Billion Judgments, 15% Blocked: AI Oversight</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-29.html</link>
@@ -770,21 +785,6 @@
       <itunes:duration>24:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-12_Databricks-Always-On-Genie-Agentic-Ontology-Unity-Governance.m4a" length="23856000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Mythos in the Network: Inside Cisco&apos;s AI Defense</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-11.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-11.html</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description>On November 9–10, 2026, networking and cybersecurity titan Cisco Systems unveiled an expansive suite of artificial intelligence security innovations designed to secure, govern, and observe the autonomous agentic enterprise.</description>
-      <category>Agentic Security</category>
-      <category>Cyber Resilience</category>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>On November 9–10, 2026, networking and cybersecurity titan Cisco Systems unveiled an expansive suite of artificial intelligence security innovations…</itunes:subtitle>
-      <itunes:summary>On November 9–10, 2026, networking and cybersecurity titan Cisco Systems unveiled an expansive suite of artificial intelligence security innovations designed to secure, govern, and observe the autonomous agentic enterprise.</itunes:summary>
-      <itunes:duration>15:08</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-11_Cisco-Frontier-AI-Red-Teaming-Claude-Mythos-Agent-Observability.m4a" length="14528000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
