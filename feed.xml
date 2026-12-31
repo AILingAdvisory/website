@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,22 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>The Circular Stack: Finance and AI Become One</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2027-01-01.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2027-01-01.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Quiet turning points rarely announce themselves with a single dramatic crash; they arrive in the dry prose of central-bank stability reports. In November 2026, the Bank of England&apos;s Financial Policy Committee released a sobering observation that read less like a routine macro update and more like the opening chapter of a new financial era (Bank of England… [Bilingual EN / 中文 Audio Available: 金融与AI的循环栈：当资产负债表风险与运营风险合二为一]</description>
+      <category>Agentic Security</category>
+      <category>FCA / DORA Review</category>
+      <category>Cyber Resilience</category>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Quiet turning points rarely announce themselves with a single dramatic crash; they arrive in the dry prose of central-bank stability reports.</itunes:subtitle>
+      <itunes:summary>Quiet turning points rarely announce themselves with a single dramatic crash; they arrive in the dry prose of central-bank stability reports. In November 2026, the Bank of England&apos;s Financial Policy Committee released a sobering observation that read less like a routine macro update and more like the opening chapter of a new financial era (Bank of England… [Bilingual EN / 中文 Audio Available: 金融与AI的循环栈：当资产负债表风险与运营风险合二为一]</itunes:summary>
+      <itunes:duration>19:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2027-01-01_Horizon_The-Circular-Stack-AI-Financial-Stability-Monoculture.m4a" length="18272000" type="audio/mp4" />
+    </item>
     <item>
       <title>When AI Rollback Fails: Dormant Agent Attacks</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-31.html</link>
@@ -770,23 +786,6 @@
       <itunes:duration>20:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-13-special_Microsoft-365-Global-Outage-MO1550821-EX1550543.m4a" length="19968000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>The 6,000-Agent Alliance: IBM Meets Microsoft</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-13.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-13.html</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Between November 10 and November 12, 2026, technology giants IBM and Microsoft unveiled Imagine Enterprise, a landmark jointly engineered platform designed to transition autonomous artificial intelligence agents from isolated experimental pilots into production-grade enterprise workflows.</description>
-      <category>Agentic Security</category>
-      <category>Agentic Identity</category>
-      <category>Cyber Resilience</category>
-      <category>AI Swarm Attacks</category>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>Between November 10 and November 12, 2026, technology giants IBM and Microsoft unveiled Imagine Enterprise, a landmark jointly engineered platform…</itunes:subtitle>
-      <itunes:summary>Between November 10 and November 12, 2026, technology giants IBM and Microsoft unveiled Imagine Enterprise, a landmark jointly engineered platform designed to transition autonomous artificial intelligence agents from isolated experimental pilots into production-grade enterprise workflows.</itunes:summary>
-      <itunes:duration>22:53</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-13_IBM-Microsoft-Imagine-Enterprise-6000-Agent-Platform.m4a" length="21968000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
