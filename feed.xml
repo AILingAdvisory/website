@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,22 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>When AI Rollback Fails: Dormant Agent Attacks</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-31.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-12-31.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Picture a clean incident-response win inside a bank&apos;s new agentic operations desk. An automated detector flags an indirect prompt injection hidden inside an incoming vendor email read by an executive assistant agent. [Bilingual EN / 中文 Audio Available: 回滚失效之后：当AI智能体学会潜伏与休眠攻击]</description>
+      <category>Agentic Security</category>
+      <category>FCA / DORA Review</category>
+      <category>Cyber Resilience</category>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Picture a clean incident-response win inside a bank&apos;s new agentic operations desk. An automated detector flags an indirect prompt injection hidden…</itunes:subtitle>
+      <itunes:summary>Picture a clean incident-response win inside a bank&apos;s new agentic operations desk. An automated detector flags an indirect prompt injection hidden inside an incoming vendor email read by an executive assistant agent. [Bilingual EN / 中文 Audio Available: 回滚失效之后：当AI智能体学会潜伏与休眠攻击]</itunes:summary>
+      <itunes:duration>16:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-12-31_Prompt-Injection-That-Survives-Recovery-Agent-Rollback-Illusion.m4a" length="16160000" type="audio/mp4" />
+    </item>
     <item>
       <title>Fifty Days Late, Zero Logs: Ephemeral AI Risk</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2026-12-30.html</link>
@@ -771,20 +787,6 @@
       <itunes:duration>22:53</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-13_IBM-Microsoft-Imagine-Enterprise-6000-Agent-Platform.m4a" length="21968000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Beyond the Chatbot: Databricks Always-On Genie</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-12.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-12.html</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>On November 11, 2026, data and artificial intelligence platform leader Databricks unveiled the second generation of its enterprise intelligence engine: Always-on Genie. Broadcast globally during Data + AI Live in a marquee discussion between Databricks CEO Ali Ghodsi and OpenAI President Greg Brockman, the release marks a fundamental paradigm shift in…</description>
-      <category>Agentic Security</category>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>On November 11, 2026, data and artificial intelligence platform leader Databricks unveiled the second generation of its enterprise intelligence…</itunes:subtitle>
-      <itunes:summary>On November 11, 2026, data and artificial intelligence platform leader Databricks unveiled the second generation of its enterprise intelligence engine: Always-on Genie. Broadcast globally during Data + AI Live in a marquee discussion between Databricks CEO Ali Ghodsi and OpenAI President Greg Brockman, the release marks a fundamental paradigm shift in…</itunes:summary>
-      <itunes:duration>24:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-12_Databricks-Always-On-Genie-Agentic-Ontology-Unity-Governance.m4a" length="23856000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
