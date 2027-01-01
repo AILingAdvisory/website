@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,22 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>1 in 10,000 Blocked: Why Advice Prompts Fold</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2027-01-02.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Picture a retail banking customer chatting with a bank&apos;s digital assistant late on a Tuesday evening. She asks a direct question: between two mutual funds on the bank&apos;s platform, which one should she buy for her retirement account? The assistant responds with exemplary compliance etiquette. [Bilingual EN / 中文 Audio Available: 每一万次拦截一次：金融建议提示为何普遍失效]</description>
+      <category>Multi-Turn Drift</category>
+      <category>Agentic Security</category>
+      <category>FCA / DORA Review</category>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>Picture a retail banking customer chatting with a bank&apos;s digital assistant late on a Tuesday evening.</itunes:subtitle>
+      <itunes:summary>Picture a retail banking customer chatting with a bank&apos;s digital assistant late on a Tuesday evening. She asks a direct question: between two mutual funds on the bank&apos;s platform, which one should she buy for her retirement account? The assistant responds with exemplary compliance etiquette. [Bilingual EN / 中文 Audio Available: 每一万次拦截一次：金融建议提示为何普遍失效]</itunes:summary>
+      <itunes:duration>22:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2027-01-02_One-In-Ten-Thousand-Blocked-Financial-Advice-Prompt-Failure.m4a" length="21632000" type="audio/mp4" />
+    </item>
     <item>
       <title>The Circular Stack: Finance and AI Become One</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2027-01-01.html</link>
@@ -770,22 +786,6 @@
       <itunes:duration>22:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-14_Cohere-Acquires-AISLE-Cubic-Sovereign-Cyber-Defense.m4a" length="21168000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>[Special Edition] Inside the M365 Outage: MO1550821</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-13-special.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-13-special.html</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Between November 12 and November 13, 2026, Microsoft Corporation experienced one of the most structurally revealing cloud service disruptions of the enterprise artificial intelligence era. Tracked officially under Microsoft Service Health identifiers EX1550543 (Exchange Online) and MO1550821 (broader Microsoft 365 suite), the outage began around 16:17 UTC…</description>
-      <category>Agentic Security</category>
-      <category>FCA / DORA Review</category>
-      <category>Cyber Resilience</category>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>Between November 12 and November 13, 2026, Microsoft Corporation experienced one of the most structurally revealing cloud service disruptions of the…</itunes:subtitle>
-      <itunes:summary>Between November 12 and November 13, 2026, Microsoft Corporation experienced one of the most structurally revealing cloud service disruptions of the enterprise artificial intelligence era. Tracked officially under Microsoft Service Health identifiers EX1550543 (Exchange Online) and MO1550821 (broader Microsoft 365 suite), the outage began around 16:17 UTC…</itunes:summary>
-      <itunes:duration>20:48</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-13-special_Microsoft-365-Global-Outage-MO1550821-EX1550543.m4a" length="19968000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
