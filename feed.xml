@@ -8,7 +8,7 @@
     <atom:link href="https://www.ailingadvisory.com/feed.xml" rel="self" type="application/rss+xml" />
     <language>en-hk</language>
     <copyright>© 2026 AI LING ADVISORY LIMITED. Hong Kong SAR.</copyright>
-    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 03 Jan 2027 00:00:00 GMT</lastBuildDate>
     <description>Daily executive audio briefings and technical whitepapers on frontier AI security, Model Risk Management, and Hong Kong SFC, HKMA (A.R.T. Framework), IA, and PCPD compliance.</description>
     <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
     <itunes:summary>Deterministic AI regulatory intelligence and executive cybersecurity briefings for Hong Kong financial institutions, CROs, CISOs, and General Counsel.</itunes:summary>
@@ -22,6 +22,23 @@
     </itunes:category>
     <itunes:category text="Technology" />
     <itunes:image href="https://www.ailingadvisory.com/images/og-preview.png" />
+    <item>
+      <title>When Banks Fight AI With AI Under HKMA Rules</title>
+      <link>https://www.ailingadvisory.com/dispatches/alt-2027-01-03.html</link>
+      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2027-01-03.html</guid>
+      <pubDate>Sun, 03 Jan 2027 00:00:00 GMT</pubDate>
+      <description>In late December, while most banking executives were closing year-end books, Hong Kong Monetary Authority Deputy Chief Executive Arthur Yuen published an unusually candid inSight note detailing the early results of a sector-wide cybersecurity scanning exercise across Hong Kong banks. [Bilingual EN / 中文 Audio Available: 当监管开始鼓励“以 AI 抗 AI”：香港银行防线反转背后的审批死结]</description>
+      <category>Agentic Security</category>
+      <category>SOC Automation</category>
+      <category>Agentic Identity</category>
+      <category>Cyber Resilience</category>
+      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
+      <itunes:subtitle>In late December, while most banking executives were closing year-end books, Hong Kong Monetary Authority Deputy Chief Executive Arthur Yuen…</itunes:subtitle>
+      <itunes:summary>In late December, while most banking executives were closing year-end books, Hong Kong Monetary Authority Deputy Chief Executive Arthur Yuen published an unusually candid inSight note detailing the early results of a sector-wide cybersecurity scanning exercise across Hong Kong banks. [Bilingual EN / 中文 Audio Available: 当监管开始鼓励“以 AI 抗 AI”：香港银行防线反转背后的审批死结]</itunes:summary>
+      <itunes:duration>23:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://audio.ailingadvisory.com/episodes/2027-01-03_T3-RegFriction_HKMA-AI-vs-AI-Cyber-Defense.m4a" length="22224000" type="audio/mp4" />
+    </item>
     <item>
       <title>1 in 10,000 Blocked: Why Advice Prompts Fold</title>
       <link>https://www.ailingadvisory.com/dispatches/alt-2027-01-02.html</link>
@@ -770,22 +787,6 @@
       <itunes:duration>26:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-15_LangChain-300M-Series-C-LangSmith-Agent-Governance.m4a" length="25904000" type="audio/mp4" />
-    </item>
-    <item>
-      <title>Air-Gapped AI Defense: Cohere Buys AISLE &amp; Cubic</title>
-      <link>https://www.ailingadvisory.com/dispatches/alt-2026-11-14.html</link>
-      <guid isPermaLink="true">https://www.ailingadvisory.com/dispatches/alt-2026-11-14.html</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <description>On November 13, 2026, enterprise artificial intelligence pioneer Cohere announced a decisive dual-acquisition strategy designed to embed autonomous cyber defense and secure software engineering directly into its sovereign AI platform.</description>
-      <category>Agentic Security</category>
-      <category>Sandbox Escapes</category>
-      <category>Cyber Resilience</category>
-      <itunes:author>AI LING ADVISORY LIMITED</itunes:author>
-      <itunes:subtitle>On November 13, 2026, enterprise artificial intelligence pioneer Cohere announced a decisive dual-acquisition strategy designed to embed autonomous…</itunes:subtitle>
-      <itunes:summary>On November 13, 2026, enterprise artificial intelligence pioneer Cohere announced a decisive dual-acquisition strategy designed to embed autonomous cyber defense and secure software engineering directly into its sovereign AI platform.</itunes:summary>
-      <itunes:duration>22:03</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://audio.ailingadvisory.com/episodes/2026-11-14_Cohere-Acquires-AISLE-Cubic-Sovereign-Cyber-Defense.m4a" length="21168000" type="audio/mp4" />
     </item>
   </channel>
 </rss>
